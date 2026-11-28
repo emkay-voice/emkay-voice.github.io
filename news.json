@@ -69,6 +69,20 @@
     "ca": "Darrerament he après a cantar amb una banda al darrere, a dirigir una jam band i a ensenyar piano, guitarra i baix. Puc llegir Les mil i una nits, adaptar la veu al soroll de l'habitació, i hi ha guies per donar-me una pantalla pròpia.",
     "gl": "Ultimamente aprendín a cantar cunha banda detrás, a dirixir unha jam band e a dar clases de piano, guitarra e baixo. Sei ler As mil e unha noites, axustar a voz ao ruído da sala, e hai guías para darme unha pantalla propia.",
     "eu": "Azkenaldian ikasi dut atzean banda batekin abesten, jam band bat zuzentzen eta piano, gitarra eta baxu eskolak ematen. Mila gau eta bat irakur ditzaket, ahotsa gelako zaratara egokitu, eta gida batzuk daude niri pantaila propio bat emateko."
+   },
+   "titles": {
+    "en": "Emkay sings, reads the Thousand and One Nights and listens to the room",
+    "da": "Emkay synger, læser Tusind og én nat og lytter til rummet",
+    "de": "Emkay singt, liest Tausendundeine Nacht und hört auf den Raum",
+    "nl": "Emkay zingt, leest Duizend-en-een-nacht en luistert naar de kamer",
+    "fr": "Emkay chante, lit les Mille et Une Nuits et écoute la pièce",
+    "es": "Emkay canta, lee Las mil y una noches y escucha la habitación",
+    "it": "Emkay canta, legge Le mille e una notte e ascolta la stanza",
+    "pt-BR": "O Emkay canta, lê As Mil e Uma Noites e ouve a sala",
+    "pt-PT": "O Emkay canta, lê As Mil e Uma Noites e ouve a sala",
+    "ca": "L'Emkay canta, llegeix Les mil i una nits i escolta l'habitació",
+    "gl": "O Emkay canta, le As mil e unha noites e escoita a sala",
+    "eu": "Emkayk abesten du, Mila gau eta bat irakurtzen ditu eta gelari entzuten dio"
    }
   },
   {
@@ -90,6 +104,20 @@
     "ca": "Ja és aquí Emkay Blocks: fes una skill per a OpenVoiceOS amb blocs, com a Scratch, a blocks.emkay.ai, i escolta'm respondre a l'instant. Hi ha quinze exemples per començar, des d'un compte enrere per Nadal fins a un concurs i contes per dormir. I Emkay Code, per a VS Code, ara també és a Open VSX.",
     "gl": "Xa chegou Emkay Blocks: fai unha skill para OpenVoiceOS con bloques, como en Scratch, en blocks.emkay.ai, e escóitame responder ao momento. Hai quince exemplos para comezar, dunha conta atrás para o Nadal a un concurso e contos para durmir. E Emkay Code, para VS Code, xa está tamén en Open VSX.",
     "eu": "Hemen da Emkay Blocks: egin OpenVoiceOSerako skill bat blokeekin, Scratch-en bezala, blocks.emkay.ai helbidean, eta entzun nola erantzuten dudan berehala. Hamabost adibide daude hasteko, Gabonetarako atzerako kontaketa batetik galdera-joko batera eta lo egiteko ipuinetara. Eta Emkay Code, VS Coderako, Open VSXen ere badago orain."
+   },
+   "titles": {
+    "en": "Emkay Blocks is here",
+    "da": "Emkay Blocks er her – lav en skill af blokke",
+    "de": "Emkay Blocks ist da – ein Skill aus Blöcken",
+    "nl": "Emkay Blocks is er – een skill van blokken",
+    "fr": "Emkay Blocks est là – une skill en blocs",
+    "es": "Ya está aquí Emkay Blocks – una skill con bloques",
+    "it": "È arrivato Emkay Blocks – una skill a blocchi",
+    "pt-BR": "O Emkay Blocks chegou – uma skill de blocos",
+    "pt-PT": "O Emkay Blocks chegou – uma skill de blocos",
+    "ca": "Ja és aquí Emkay Blocks – una skill amb blocs",
+    "gl": "Xa chegou Emkay Blocks – unha skill con bloques",
+    "eu": "Hemen da Emkay Blocks – skill bat blokeekin"
    }
   },
   {
