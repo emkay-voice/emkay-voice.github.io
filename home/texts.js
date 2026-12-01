@@ -165,6 +165,8 @@ TEXTS.en = {
   ha_title: "Emkay Home and Home Assistant",
   ha_description: "Connect Emkay Home and Home Assistant: the house and every Emkay as devices in Home Assistant, and lights and heating by voice from every room.",
   pc_disk_h: "A stick or a disk",
+  pi_wifi: "Forgot the Wi-Fi in Imager? Then the Pi opens a Wi-Fi of its own, <b>Emkay Home setup</b>: join it with your phone, and its sign-in page lets you pick your own Wi-Fi.",
+  pc_usb: "Started from a USB stick in a PC with a disk inside? The first page asks where the house should live: on the stick, or <b>copied to the PC's own disk</b>. After the copy, pull out the stick – the PC restarts from its disk by itself.",
 };
 
 TEXTS.da = {
@@ -327,6 +329,8 @@ TEXTS.da = {
   ha_title: "Emkay Home og Home Assistant",
   ha_description: "Forbind Emkay Home og Home Assistant: huset og hver Emkay som enheder i Home Assistant, og lys og varme med stemmen fra alle rum.",
   pc_disk_h: "En nøgle eller en disk",
+  pi_wifi: "Glemte du wi-fi i Imager? Så åbner Pi'en sit eget wi-fi, <b>Emkay Home setup</b>: gå på det med din telefon, og dets login-side lader dig vælge dit eget wi-fi.",
+  pc_usb: "Startet fra en USB-nøgle i en pc med en disk indeni? Første side spørger, hvor huset skal bo: på nøglen, eller <b>kopieret til pc'ens egen disk</b>. Efter kopieringen tager du nøglen ud – pc'en genstarter selv fra sin disk.",
 };
 
 TEXTS.de = {
@@ -489,6 +493,8 @@ TEXTS.de = {
   ha_title: "Emkay Home und Home Assistant",
   ha_description: "Emkay Home und Home Assistant verbinden: das Haus und jeder Emkay als Geräte in Home Assistant, und Licht und Heizung per Stimme aus jedem Raum.",
   pc_disk_h: "Stick oder Festplatte",
+  pi_wifi: "Das WLAN im Imager vergessen? Dann öffnet der Pi ein eigenes WLAN, <b>Emkay Home setup</b>: verbinde dein Handy damit, und seine Anmeldeseite lässt dich dein eigenes WLAN wählen.",
+  pc_usb: "Von einem USB-Stick in einem PC mit Festplatte gestartet? Die erste Seite fragt, wo das Haus wohnen soll: auf dem Stick, oder <b>auf die Festplatte des PCs kopiert</b>. Nach dem Kopieren ziehst du den Stick ab – der PC startet von selbst von seiner Festplatte neu.",
 };
 
 TEXTS.nl = {
@@ -651,6 +657,8 @@ TEXTS.nl = {
   ha_title: "Emkay Home en Home Assistant",
   ha_description: "Verbind Emkay Home en Home Assistant: het huis en elke Emkay als apparaten in Home Assistant, en licht en verwarming met je stem vanuit elke kamer.",
   pc_disk_h: "Een stick of een schijf",
+  pi_wifi: "Wifi vergeten in Imager? Dan opent de Pi een eigen wifi, <b>Emkay Home setup</b>: maak er verbinding mee met je telefoon, en de aanmeldpagina laat je je eigen wifi kiezen.",
+  pc_usb: "Gestart van een USB-stick in een pc met een schijf erin? De eerste pagina vraagt waar het huis moet wonen: op de stick, of <b>gekopieerd naar de schijf van de pc</b>. Haal na het kopiëren de stick eruit – de pc start vanzelf opnieuw van zijn schijf.",
 };
 
 TEXTS.fr = {
@@ -813,6 +821,8 @@ TEXTS.fr = {
   ha_title: "Emkay Home et Home Assistant",
   ha_description: "Relie Emkay Home et Home Assistant : la maison et chaque Emkay comme appareils dans Home Assistant, et lumières et chauffage à la voix depuis chaque pièce.",
   pc_disk_h: "Une clé ou un disque",
+  pi_wifi: "Oublié le Wi-Fi dans Imager ? Le Pi ouvre alors son propre Wi-Fi, <b>Emkay Home setup</b> : connecte-y ton téléphone, et sa page de connexion te laisse choisir ton Wi-Fi.",
+  pc_usb: "Démarré sur une clé USB dans un PC avec un disque ? La première page demande où la maison doit vivre : sur la clé, ou <b>copiée sur le disque du PC</b>. Après la copie, retire la clé – le PC redémarre tout seul sur son disque.",
 };
 
 TEXTS.es = {
@@ -975,6 +985,8 @@ TEXTS.es = {
   ha_title: "Emkay Home y Home Assistant",
   ha_description: "Conecta Emkay Home y Home Assistant: la casa y cada Emkay como dispositivos en Home Assistant, y luces y calefacción con la voz desde cada habitación.",
   pc_disk_h: "Un USB o un disco",
+  pi_wifi: "¿Olvidaste el wifi en Imager? La Pi abre entonces su propio wifi, <b>Emkay Home setup</b>: conéctate con el móvil y su página de acceso te deja elegir tu wifi.",
+  pc_usb: "¿Arrancado desde un USB en un PC con disco? La primera página pregunta dónde debe vivir la casa: en el USB, o <b>copiada al disco del PC</b>. Tras la copia, saca el USB: el PC se reinicia solo desde su disco.",
 };
 
 TEXTS.it = {
@@ -1137,6 +1149,8 @@ TEXTS.it = {
   ha_title: "Emkay Home e Home Assistant",
   ha_description: "Collega Emkay Home e Home Assistant: la casa e ogni Emkay come dispositivi in Home Assistant, e luci e riscaldamento con la voce da ogni stanza.",
   pc_disk_h: "Chiavetta o disco",
+  pi_wifi: "Dimenticato il Wi-Fi in Imager? Allora il Pi apre un suo Wi-Fi, <b>Emkay Home setup</b>: collegati col telefono, e la sua pagina di accesso ti fa scegliere il tuo Wi-Fi.",
+  pc_usb: "Avviato da una chiavetta USB in un PC con un disco? La prima pagina chiede dove deve vivere la casa: sulla chiavetta, o <b>copiata sul disco del PC</b>. Dopo la copia togli la chiavetta: il PC si riavvia da solo dal suo disco.",
 };
 
 TEXTS["pt-BR"] = {
@@ -1299,6 +1313,8 @@ TEXTS["pt-BR"] = {
   ha_title: "Emkay Home e Home Assistant",
   ha_description: "Conecte o Emkay Home e o Home Assistant: a casa e cada Emkay como dispositivos no Home Assistant, e luzes e aquecimento por voz de cada cômodo.",
   pc_disk_h: "Pendrive ou disco",
+  pi_wifi: "Esqueceu o Wi-Fi no Imager? Então o Pi abre um Wi-Fi próprio, <b>Emkay Home setup</b>: entre nele com o celular, e a página de login deixa você escolher o seu Wi-Fi.",
+  pc_usb: "Iniciou por um pendrive num PC com disco? A primeira página pergunta onde a casa deve morar: no pendrive, ou <b>copiada para o disco do PC</b>. Depois da cópia, tire o pendrive – o PC reinicia sozinho pelo próprio disco.",
 };
 
 TEXTS["pt-PT"] = {
@@ -1448,6 +1464,8 @@ TEXTS["pt-PT"] = {
   ha_title: "Emkay Home e Home Assistant",
   ha_description: "Liga o Emkay Home e o Home Assistant: a casa e cada Emkay como dispositivos no Home Assistant, e luzes e aquecimento por voz em cada divisão.",
   pc_disk_h: "Pen ou disco",
+  pi_wifi: "Esqueceste o Wi-Fi no Imager? Então o Pi abre um Wi-Fi seu, <b>Emkay Home setup</b>: liga-te a ele com o telemóvel, e a página de início de sessão deixa-te escolher o teu Wi-Fi.",
+  pc_usb: "Arrancaste por uma pen USB num PC com disco? A primeira página pergunta onde deve viver a casa: na pen, ou <b>copiada para o disco do PC</b>. Depois da cópia, tira a pen – o PC reinicia sozinho a partir do seu disco.",
 };
 
 TEXTS.ca = {
@@ -1610,6 +1628,8 @@ TEXTS.ca = {
   ha_title: "Emkay Home i Home Assistant",
   ha_description: "Connecta l’Emkay Home i el Home Assistant: la casa i cada Emkay com a dispositius al Home Assistant, i llums i calefacció amb la veu des de cada habitació.",
   pc_disk_h: "Un USB o un disc",
+  pi_wifi: "Has oblidat la wifi a l’Imager? Llavors la Pi obre una wifi pròpia, <b>Emkay Home setup</b>: connecta-t’hi amb el mòbil, i la seva pàgina d’inici de sessió et deixa triar la teva wifi.",
+  pc_usb: "Engegat des d’un USB en un PC amb disc? La primera pàgina pregunta on ha de viure la casa: a l’USB, o <b>copiada al disc del PC</b>. Després de la còpia, treu l’USB: el PC es reinicia sol des del seu disc.",
 };
 
 TEXTS.gl = {
@@ -1772,6 +1792,8 @@ TEXTS.gl = {
   ha_title: "Emkay Home e Home Assistant",
   ha_description: "Conecta o Emkay Home e Home Assistant: a casa e cada Emkay como dispositivos en Home Assistant, e luces e calefacción coa voz desde cada cuarto.",
   pc_disk_h: "Un USB ou un disco",
+  pi_wifi: "Esqueciches a wifi no Imager? Entón a Pi abre unha wifi propia, <b>Emkay Home setup</b>: conéctate co móbil, e a súa páxina de acceso déixache escoller a túa wifi.",
+  pc_usb: "Arrincado desde un USB nun PC con disco? A primeira páxina pregunta onde debe vivir a casa: no USB, ou <b>copiada ao disco do PC</b>. Despois da copia, saca o USB: o PC reiníciase só desde o seu disco.",
 };
 
 TEXTS.eu = {
@@ -1934,4 +1956,6 @@ TEXTS.eu = {
   ha_title: "Emkay Home eta Home Assistant",
   ha_description: "Konektatu Emkay Home eta Home Assistant: etxea eta Emkay bakoitza Home Assistant-eko gailu gisa, eta argiak eta berogailua ahotsez gela guztietatik.",
   pc_disk_h: "USB bat edo disko bat",
+  pi_wifi: "Imager-en wifia ahaztu duzu? Orduan Pi-ak bere wifi propioa irekitzen du, <b>Emkay Home setup</b>: konektatu mugikorrarekin, eta saio-hasierako orriak zure wifia aukeratzen utziko dizu.",
+  pc_usb: "Disko bat duen PC batean USB batetik abiarazi duzu? Lehen orriak galdetzen du non bizi behar duen etxeak: USBan, edo <b>PCaren diskora kopiatuta</b>. Kopiatu ondoren, atera USBa: PCa bere diskotik berrabiaraziko da berez.",
 };
