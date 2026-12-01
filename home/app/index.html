@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emkay Home</title>
+<meta name="description" content="">
+<meta name="theme-color" content="#05070a">
+<meta property="og:title" content="Emkay Home – the OpenVoiceOS for your house">
+<meta property="og:image" content="https://emkay.ai/emkay.png">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<!--
+  A guide on emkay.ai/home/: one way to get Emkay Home, step by step.
+  Every text is in home/texts.js, in Emkay's twelve languages (an element
+  shows the text of its data-t key); home/site.js picks the language and
+  fills them in, home/site.css is the look – shared by every page under home/.
+-->
+<link rel="stylesheet" href="../site.css">
+</head>
+<body data-page="app">
+<main>
+<div class="top">
+  <a href="../" data-t="nav_home"></a>
+  <select id="lang" aria-label="Language"></select>
+</div>
+
+<section class="hero small">
+  <img src="../icon.svg" alt="">
+  <h1 data-t="app_title"></h1>
+  <p class="tag" data-t="app_lead"></p>
+</section>
+<h2 data-t="need_h"></h2>
+<div class="card pad"><p data-t="app_need"></p></div>
+<h2 data-t="steps_h"></h2>
+<div class="card pad">
+  <ol class="steps">
+    <li data-t="app_1"></li>
+    <li data-t="app_2"></li>
+    <li data-t="app_3"></li>
+    <li data-t="start_3"></li>
+    <li data-t="start_4"></li>
+    <li data-t="start_5"></li>
+  </ol>
+</div>
+<p class="note left" data-t="app_note"></p>
+
+<!-- What each system asks the first time: files from the internet aren't
+     trusted (emkay-home-portable's README.txt says the same) -->
+<div class="os" style="margin-top: 22px">
+  <div class="card"><h3 data-t="app_win_h"></h3><p data-t="app_win_p"></p></div>
+  <div class="card"><h3 data-t="app_mac_h"></h3><p data-t="app_mac_p"></p></div>
+  <div class="card"><h3 data-t="app_linux_h"></h3><p data-t="app_linux_p"></p></div>
+</div>
+
+<footer>
+  <p><a href="https://github.com/emkay-voice/emkay-home" data-t="f_source"></a> ·
+     <a href="../../">emkay.ai</a> ·
+     <a href="https://openvoiceos.org">OpenVoiceOS</a> ·
+     <a href="https://github.com/JarbasHiveMind/HiveMind-core">HiveMind</a></p>
+  <p data-t="f_note"></p>
+</footer>
+</main>
+
+<script src="../texts.js"></script>
+<script src="../site.js"></script>
+</body>
+</html>

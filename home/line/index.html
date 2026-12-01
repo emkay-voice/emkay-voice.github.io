@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emkay Home</title>
+<meta name="description" content="">
+<meta name="theme-color" content="#05070a">
+<meta property="og:title" content="Emkay Home – the OpenVoiceOS for your house">
+<meta property="og:image" content="https://emkay.ai/emkay.png">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<!--
+  A guide on emkay.ai/home/: one way to get Emkay Home, step by step.
+  Every text is in home/texts.js, in Emkay's twelve languages (an element
+  shows the text of its data-t key); home/site.js picks the language and
+  fills them in, home/site.css is the look – shared by every page under home/.
+-->
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../asciinema-player/asciinema-player.css">
+</head>
+<body data-page="line">
+<main>
+<div class="top">
+  <a href="../" data-t="nav_home"></a>
+  <select id="lang" aria-label="Language"></select>
+</div>
+
+<section class="hero small">
+  <img src="../icon.svg" alt="">
+  <h1 data-t="line_title"></h1>
+  <p class="tag" data-t="line_lead"></p>
+</section>
+
+<div class="cmd">
+  <code><span class="p">$ </span><span id="cmd">curl -fsSL https://emkay.ai/home.sh | bash</span></code>
+  <button id="copy" data-t="copy"></button>
+</div>
+<p class="note" data-t="cmd_note"></p>
+<!-- the installer needs curl (and bash, sudo unless root); many server
+     images have no curl: folded away, for those who need it -->
+<details class="prereq">
+  <summary data-t="prereq_sum"></summary>
+  <p data-t="prereq_p"></p>
+  <table>
+    <tr><td>Debian · Ubuntu · Raspberry Pi OS · Proxmox</td><td><code>sudo apt update &amp;&amp; sudo apt install -y curl</code></td></tr>
+    <tr><td>Fedora · RHEL · Rocky · Alma</td><td><code>sudo dnf install -y curl</code></td></tr>
+    <tr><td>Arch · Manjaro</td><td><code>sudo pacman -Sy --needed curl</code></td></tr>
+    <tr><td>openSUSE</td><td><code>sudo zypper install -y curl</code></td></tr>
+    <tr><td>Alpine</td><td><code>apk add curl bash</code></td></tr>
+  </table>
+  <p class="small" data-t="prereq_root"></p>
+</details>
+
+<h2 data-t="need_h"></h2>
+<div class="card">
+  <ul>
+    <li data-t="need_1"></li>
+    <li data-t="need_2"></li>
+    <li data-t="need_3"></li>
+    <li data-t="need_4"></li>
+  </ul>
+</div>
+
+<!-- Which Linux: the families the installer knows, each tested every week
+     by emkay-home's .github/workflows/distros.yml (keep the two in step).
+     The names are names – not translated; no logos. -->
+<h2 data-t="distros_h"></h2>
+<p class="lead" data-t="distros_lead"></p>
+<div class="distros">
+  <div class="distro"><b>Debian</b><span>12 · 13</span></div>
+  <div class="distro"><b>Raspberry Pi OS</b><span>64-bit · Pi 4 / 5</span></div>
+  <div class="distro"><b>Ubuntu</b><span>24.04 · x86_64 + arm64</span></div>
+  <div class="distro"><b>Linux Mint · Pop!_OS</b><span>Mint 22</span></div>
+  <div class="distro"><b>Fedora</b><span>latest</span></div>
+  <div class="distro"><b>RHEL · Rocky · AlmaLinux</b><span>Rocky 9 · AlmaLinux 9</span></div>
+  <div class="distro"><b>Arch · Manjaro · EndeavourOS</b><span>Arch · Manjaro</span></div>
+  <div class="distro"><b>openSUSE</b><span>Tumbleweed · Leap 15</span></div>
+  <div class="distro"><b>Alpine</b><span>OpenRC</span></div>
+</div>
+<p class="note left" data-t="distros_other"></p>
+
+<h2 data-t="steps_h"></h2>
+<div class="card pad">
+  <ol class="steps">
+    <li data-t="start_1"></li>
+    <li data-t="start_2"></li>
+    <li data-t="start_3"></li>
+    <li data-t="start_4"></li>
+    <li data-t="start_5"></li>
+  </ol>
+</div>
+
+<!-- A recording of the installer on a fresh machine (asciinema; made by
+     emkay-home's .github/workflows/record.yml – install-<lang>.cast in home/,
+     English for a language without its own) -->
+<h2 data-t="rec_h"></h2>
+<p class="lead" data-t="rec_lead"></p>
+<div id="rec"></div>
+
+<!-- The emkay-home command (emkay-home's install/emkay-home) and the
+     installer's options (install/home.sh) – keep these in step with them -->
+<h2 data-t="cli_h"></h2>
+<p class="lead" data-t="cli_lead"></p>
+<div class="card">
+  <table class="cli">
+    <tr><td><code class="inline">emkay-home</code></td><td data-t="cli_status"></td></tr>
+    <tr><td><code class="inline">emkay-home update</code></td><td data-t="cli_update"></td></tr>
+    <tr><td><code class="inline">emkay-home logs</code></td><td data-t="cli_logs"></td></tr>
+    <tr><td><code class="inline">emkay-home restart</code></td><td data-t="cli_restart"></td></tr>
+    <tr><td><code class="inline">emkay-home start</code> · <code class="inline">stop</code></td><td data-t="cli_startstop"></td></tr>
+    <tr><td><code class="inline">emkay-home uninstall</code></td><td data-t="cli_uninstall"></td></tr>
+  </table>
+</div>
+
+<h2 data-t="opt_h"></h2>
+<p class="lead" data-t="opt_lead"></p>
+<div class="card">
+  <table class="cli">
+    <tr><td><code class="inline">--http-port 8080 --https-port 8443</code></td><td data-t="opt_ports"></td></tr>
+    <tr><td><code class="inline">--dir /srv/emkay-home</code></td><td data-t="opt_dir"></td></tr>
+    <tr><td><code class="inline">--lang da</code></td><td data-t="opt_lang"></td></tr>
+    <tr><td><code class="inline">EMKAY_HOME_BUILD=1 bash</code></td><td data-t="opt_build"></td></tr>
+  </table>
+</div>
+
+<h2 data-t="more_h"></h2>
+<div class="cards">
+  <div class="card"><h3 data-t="lxc_h"></h3><p data-t="lxc_p"></p></div>
+  <div class="card"><h3 data-t="docker_h"></h3><p data-t="docker_p"></p></div>
+  <div class="card"><h3 data-t="update_h"></h3><p data-t="update_p"></p></div>
+</div>
+
+<footer>
+  <p><a href="https://github.com/emkay-voice/emkay-home" data-t="f_source"></a> ·
+     <a href="../../">emkay.ai</a> ·
+     <a href="https://openvoiceos.org">OpenVoiceOS</a> ·
+     <a href="https://github.com/JarbasHiveMind/HiveMind-core">HiveMind</a></p>
+  <p data-t="f_note"></p>
+</footer>
+</main>
+
+<script src="../texts.js"></script>
+<script src="../site.js"></script>
+<script src="../asciinema-player/asciinema-player.min.js"></script>
+<script>
+// The installer, recorded (asciinema-player, Apache-2.0, in home/asciinema-player/):
+// the page's language where there is a recording in it, else English.
+const CASTS = ["en", "da"];
+let shown = null;
+function recording() {
+  const want = CASTS.includes(lang.split("-")[0]) ? lang.split("-")[0] : "en";
+  if (want === shown || !window.AsciinemaPlayer) return;
+  shown = want;
+  const box = document.getElementById("rec");
+  box.replaceChildren();
+  AsciinemaPlayer.create(`../install-${want}.cast`, box, {
+    fit: "width", idleTimeLimit: 2, poster: "npt:9:59", theme: "asciinema",
+    terminalFontFamily: 'ui-monospace, "SF Mono", Menlo, Consolas, monospace',
+  });
+}
+onLang.push(recording);
+recording();
+</script>
+</body>
+</html>
