@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emkay Home</title>
+<meta name="description" content="">
+<meta name="theme-color" content="#05070a">
+<meta property="og:title" content="Emkay Home – the OpenVoiceOS for your house">
+<meta property="og:image" content="https://emkay.ai/emkay.png">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<!--
+  A guide on emkay.ai/home/: one way to get Emkay Home, step by step.
+  Every text is in home/texts.js, in Emkay's twelve languages (an element
+  shows the text of its data-t key); home/site.js picks the language and
+  fills them in, home/site.css is the look – shared by every page under home/.
+-->
+<link rel="stylesheet" href="../site.css">
+</head>
+<body data-page="pi">
+<main>
+<div class="top">
+  <a href="../" data-t="nav_home"></a>
+  <select id="lang" aria-label="Language"></select>
+</div>
+
+<section class="hero small">
+  <img src="../icon.svg" alt="">
+  <h1 data-t="pi_title"></h1>
+  <p class="tag" data-t="pi_lead"></p>
+</section>
+<h2 data-t="need_h"></h2>
+<div class="card pad"><p data-t="pi_need"></p></div>
+<h2 data-t="steps_h"></h2>
+<div class="card pad">
+  <ol class="steps">
+    <li data-t="pi_1"></li>
+    <li data-t="pi_2"></li>
+    <li data-t="pi_3"></li>
+    <li data-t="pi_4"></li>
+    <li data-t="pi_5"></li>
+    <li data-t="start_3"></li>
+    <li data-t="start_4"></li>
+    <li data-t="start_5"></li>
+  </ol>
+</div>
+<p class="note left" data-t="pi_wifi"></p>
+<p class="note left" data-t="pi_note"></p>
+
+<footer>
+  <p><a href="https://github.com/emkay-voice/emkay-home" data-t="f_source"></a> ·
+     <a href="../../">emkay.ai</a> ·
+     <a href="https://openvoiceos.org">OpenVoiceOS</a> ·
+     <a href="https://github.com/JarbasHiveMind/HiveMind-core">HiveMind</a></p>
+  <p data-t="f_note"></p>
+</footer>
+</main>
+
+<script src="../texts.js"></script>
+<script src="../site.js"></script>
+</body>
+</html>

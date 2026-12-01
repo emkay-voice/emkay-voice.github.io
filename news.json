@@ -1,0 +1,215 @@
+{
+ "groups": [
+  {
+   "id": "announcements",
+   "name": "Announcements"
+  },
+  {
+   "id": "emkay-help",
+   "name": "Emkay Help"
+  },
+  {
+   "id": "emkay-home-help",
+   "name": "Emkay Home Help"
+  },
+  {
+   "id": "general",
+   "name": "General"
+  },
+  {
+   "id": "home-assistant",
+   "name": "Home Assistant"
+  },
+  {
+   "id": "ideas",
+   "name": "Ideas"
+  },
+  {
+   "id": "plugins-voices",
+   "name": "Plugins & Voices"
+  },
+  {
+   "id": "polls",
+   "name": "Polls"
+  },
+  {
+   "id": "show-and-tell",
+   "name": "Show and tell"
+  },
+  {
+   "id": "skill-development",
+   "name": "Skill Development"
+  },
+  {
+   "id": "store-skills",
+   "name": "Store & Skills"
+  },
+  {
+   "id": "translations",
+   "name": "Translations"
+  }
+ ],
+ "items": [
+  {
+   "id": 141,
+   "group": "announcements",
+   "title": "What's new: Emkay sings, reads the Thousand and One Nights and listens to the room",
+   "url": "https://github.com/orgs/emkay-voice/discussions/141",
+   "created": "2026-11-28T22:35:08Z",
+   "speak": {
+    "en": "Lately I have learned to sing with a band behind me, to lead a jam band and to teach piano, guitar and bass. I can read the Thousand and One Nights, fit my voice to how noisy the room is, and there are guides for giving me a screen of my own.",
+    "da": "For nylig har jeg lært at synge med et band bag mig, at lede et jamband og at undervise i klaver, guitar og bas. Jeg kan læse Tusind og én nat op, tilpasse min stemme til, hvor larmende rummet er, og der er vejledninger til at give mig min egen skærm.",
+    "de": "In letzter Zeit habe ich gelernt, mit einer Band hinter mir zu singen, eine Jamband zu leiten und Klavier, Gitarre und Bass zu unterrichten. Ich kann aus Tausendundeiner Nacht vorlesen, meine Stimme der Lautstärke im Raum anpassen, und es gibt Anleitungen, mir einen eigenen Bildschirm zu geben.",
+    "nl": "Onlangs heb ik geleerd te zingen met een band achter me, een jamband te leiden en les te geven in piano, gitaar en bas. Ik kan voorlezen uit Duizend-en-een-nacht, mijn stem aanpassen aan hoe lawaaiig de kamer is, en er zijn handleidingen om me een eigen scherm te geven.",
+    "fr": "Ces derniers temps, j'ai appris à chanter avec un groupe derrière moi, à diriger un jam band et à enseigner le piano, la guitare et la basse. Je peux lire les Mille et Une Nuits, adapter ma voix au bruit de la pièce, et des guides expliquent comment me donner un écran à moi.",
+    "es": "Últimamente he aprendido a cantar con una banda detrás, a dirigir una jam band y a dar clases de piano, guitarra y bajo. Puedo leer Las mil y una noches, adaptar mi voz a lo ruidosa que esté la habitación, y hay guías para darme una pantalla propia.",
+    "it": "Di recente ho imparato a cantare con una band alle spalle, a guidare una jam band e a insegnare pianoforte, chitarra e basso. So leggere Le mille e una notte, adattare la voce al rumore della stanza, e ci sono guide per darmi uno schermo tutto mio.",
+    "pt-BR": "Ultimamente aprendi a cantar com uma banda atrás de mim, a liderar uma jam band e a dar aulas de piano, violão e baixo. Sei ler As Mil e Uma Noites, ajustar minha voz ao barulho da sala, e há guias para me dar uma tela só minha.",
+    "pt-PT": "Ultimamente aprendi a cantar com uma banda atrás de mim, a dirigir uma jam band e a dar aulas de piano, guitarra e baixo. Sei ler As Mil e Uma Noites, ajustar a voz ao barulho da sala, e há guias para me dar um ecrã só meu.",
+    "ca": "Darrerament he après a cantar amb una banda al darrere, a dirigir una jam band i a ensenyar piano, guitarra i baix. Puc llegir Les mil i una nits, adaptar la veu al soroll de l'habitació, i hi ha guies per donar-me una pantalla pròpia.",
+    "gl": "Ultimamente aprendín a cantar cunha banda detrás, a dirixir unha jam band e a dar clases de piano, guitarra e baixo. Sei ler As mil e unha noites, axustar a voz ao ruído da sala, e hai guías para darme unha pantalla propia.",
+    "eu": "Azkenaldian ikasi dut atzean banda batekin abesten, jam band bat zuzentzen eta piano, gitarra eta baxu eskolak ematen. Mila gau eta bat irakur ditzaket, ahotsa gelako zaratara egokitu, eta gida batzuk daude niri pantaila propio bat emateko."
+   },
+   "titles": {
+    "en": "Emkay sings, reads the Thousand and One Nights and listens to the room",
+    "da": "Emkay synger, læser Tusind og én nat og lytter til rummet",
+    "de": "Emkay singt, liest Tausendundeine Nacht und hört auf den Raum",
+    "nl": "Emkay zingt, leest Duizend-en-een-nacht en luistert naar de kamer",
+    "fr": "Emkay chante, lit les Mille et Une Nuits et écoute la pièce",
+    "es": "Emkay canta, lee Las mil y una noches y escucha la habitación",
+    "it": "Emkay canta, legge Le mille e una notte e ascolta la stanza",
+    "pt-BR": "O Emkay canta, lê As Mil e Uma Noites e ouve a sala",
+    "pt-PT": "O Emkay canta, lê As Mil e Uma Noites e ouve a sala",
+    "ca": "L'Emkay canta, llegeix Les mil i una nits i escolta l'habitació",
+    "gl": "O Emkay canta, le As mil e unha noites e escoita a sala",
+    "eu": "Emkayk abesten du, Mila gau eta bat irakurtzen ditu eta gelari entzuten dio"
+   }
+  },
+  {
+   "id": 140,
+   "group": "announcements",
+   "title": "Emkay Blocks is here – make a skill from blocks (and Emkay Code 0.2.2)",
+   "url": "https://github.com/orgs/emkay-voice/discussions/140",
+   "created": "2026-11-28T22:34:50Z",
+   "speak": {
+    "en": "Emkay Blocks is here: make a skill for OpenVoiceOS from blocks, like Scratch, at blocks.emkay.ai, and hear me answer it at once. There are fifteen examples to start from, from a Christmas countdown to a quiz and bedtime stories. And Emkay Code, for VS Code, is now on Open VSX too.",
+    "da": "Emkay Blocks er her: lav en skill til OpenVoiceOS af blokke, ligesom i Scratch, på blocks.emkay.ai, og hør mig svare på den med det samme. Der er femten eksempler at starte fra, fra en julenedtælling til en quiz og godnathistorier. Og Emkay Code til VS Code findes nu også på Open VSX.",
+    "de": "Emkay Blocks ist da: Bau auf blocks.emkay.ai einen Skill für OpenVoiceOS aus Blöcken, wie bei Scratch, und hör mich sofort darauf antworten. Fünfzehn Beispiele helfen beim Start, von einem Weihnachts-Countdown bis zu einem Quiz und Gutenachtgeschichten. Und Emkay Code für VS Code gibt es jetzt auch auf Open VSX.",
+    "nl": "Emkay Blocks is er: maak op blocks.emkay.ai een skill voor OpenVoiceOS van blokken, zoals in Scratch, en hoor mij er meteen op antwoorden. Er zijn vijftien voorbeelden om mee te beginnen, van een aftelling naar Kerstmis tot een quiz en verhaaltjes voor het slapengaan. En Emkay Code voor VS Code staat nu ook op Open VSX.",
+    "fr": "Emkay Blocks est là : créez une skill pour OpenVoiceOS avec des blocs, comme dans Scratch, sur blocks.emkay.ai, et entendez-moi y répondre aussitôt. Quinze exemples vous aident à commencer, d'un compte à rebours de Noël à un quiz et des histoires du soir. Et Emkay Code, pour VS Code, est maintenant aussi sur Open VSX.",
+    "es": "Ya está aquí Emkay Blocks: crea una skill para OpenVoiceOS con bloques, como en Scratch, en blocks.emkay.ai, y escúchame responder al instante. Hay quince ejemplos para empezar, desde una cuenta atrás para Navidad hasta un concurso y cuentos para dormir. Y Emkay Code, para VS Code, ya está también en Open VSX.",
+    "it": "Emkay Blocks è arrivato: crea una skill per OpenVoiceOS con i blocchi, come in Scratch, su blocks.emkay.ai, e sentimi rispondere subito. Ci sono quindici esempi da cui partire, da un conto alla rovescia per Natale a un quiz e alle storie della buonanotte. E Emkay Code per VS Code ora è anche su Open VSX.",
+    "pt-BR": "O Emkay Blocks chegou: crie uma skill para o OpenVoiceOS com blocos, como no Scratch, em blocks.emkay.ai, e me ouça responder na hora. São quinze exemplos para começar, de uma contagem regressiva para o Natal a um quiz e histórias para dormir. E o Emkay Code, para o VS Code, agora também está no Open VSX.",
+    "pt-PT": "O Emkay Blocks chegou: crie uma skill para o OpenVoiceOS com blocos, como no Scratch, em blocks.emkay.ai, e ouça-me responder de imediato. Há quinze exemplos para começar, de uma contagem decrescente para o Natal a um quiz e histórias para adormecer. E o Emkay Code, para o VS Code, está agora também no Open VSX.",
+    "ca": "Ja és aquí Emkay Blocks: fes una skill per a OpenVoiceOS amb blocs, com a Scratch, a blocks.emkay.ai, i escolta'm respondre a l'instant. Hi ha quinze exemples per començar, des d'un compte enrere per Nadal fins a un concurs i contes per dormir. I Emkay Code, per a VS Code, ara també és a Open VSX.",
+    "gl": "Xa chegou Emkay Blocks: fai unha skill para OpenVoiceOS con bloques, como en Scratch, en blocks.emkay.ai, e escóitame responder ao momento. Hai quince exemplos para comezar, dunha conta atrás para o Nadal a un concurso e contos para durmir. E Emkay Code, para VS Code, xa está tamén en Open VSX.",
+    "eu": "Hemen da Emkay Blocks: egin OpenVoiceOSerako skill bat blokeekin, Scratch-en bezala, blocks.emkay.ai helbidean, eta entzun nola erantzuten dudan berehala. Hamabost adibide daude hasteko, Gabonetarako atzerako kontaketa batetik galdera-joko batera eta lo egiteko ipuinetara. Eta Emkay Code, VS Coderako, Open VSXen ere badago orain."
+   },
+   "titles": {
+    "en": "Emkay Blocks is here",
+    "da": "Emkay Blocks er her – lav en skill af blokke",
+    "de": "Emkay Blocks ist da – ein Skill aus Blöcken",
+    "nl": "Emkay Blocks is er – een skill van blokken",
+    "fr": "Emkay Blocks est là – une skill en blocs",
+    "es": "Ya está aquí Emkay Blocks – una skill con bloques",
+    "it": "È arrivato Emkay Blocks – una skill a blocchi",
+    "pt-BR": "O Emkay Blocks chegou – uma skill de blocos",
+    "pt-PT": "O Emkay Blocks chegou – uma skill de blocos",
+    "ca": "Ja és aquí Emkay Blocks – una skill amb blocs",
+    "gl": "Xa chegou Emkay Blocks – unha skill con bloques",
+    "eu": "Hemen da Emkay Blocks – skill bat blokeekin"
+   }
+  },
+  {
+   "id": 130,
+   "group": "emkay-help",
+   "title": "Cant activate microphone",
+   "url": "https://github.com/orgs/emkay-voice/discussions/130",
+   "created": "2026-11-26T14:17:02Z"
+  },
+  {
+   "id": 70,
+   "group": "polls",
+   "title": "What do you run Emkay on most?",
+   "url": "https://github.com/orgs/emkay-voice/discussions/70",
+   "created": "2026-11-19T00:16:22Z"
+  },
+  {
+   "id": 68,
+   "group": "show-and-tell",
+   "title": "Show us your Emkay! 📸",
+   "url": "https://github.com/orgs/emkay-voice/discussions/68",
+   "created": "2026-11-19T00:15:46Z"
+  },
+  {
+   "id": 67,
+   "group": "translations",
+   "title": "Help Emkay speak your language",
+   "url": "https://github.com/orgs/emkay-voice/discussions/67",
+   "created": "2026-11-19T00:15:44Z"
+  },
+  {
+   "id": 66,
+   "group": "plugins-voices",
+   "title": "Plugins, voices and wake words",
+   "url": "https://github.com/orgs/emkay-voice/discussions/66",
+   "created": "2026-11-19T00:15:42Z"
+  },
+  {
+   "id": 65,
+   "group": "skill-development",
+   "title": "Start here: making your first skill with Emkay Dev",
+   "url": "https://github.com/orgs/emkay-voice/discussions/65",
+   "created": "2026-11-19T00:15:41Z"
+  },
+  {
+   "id": 64,
+   "group": "home-assistant",
+   "title": "Emkay and Home Assistant",
+   "url": "https://github.com/orgs/emkay-voice/discussions/64",
+   "created": "2026-11-19T00:15:40Z"
+  },
+  {
+   "id": 63,
+   "group": "emkay-home-help",
+   "title": "Start here: Emkay Home",
+   "url": "https://github.com/orgs/emkay-voice/discussions/63",
+   "created": "2026-11-19T00:15:39Z"
+  },
+  {
+   "id": 62,
+   "group": "store-skills",
+   "title": "About the skill store – and how to wish for a skill",
+   "url": "https://github.com/orgs/emkay-voice/discussions/62",
+   "created": "2026-11-19T00:15:37Z"
+  },
+  {
+   "id": 61,
+   "group": "emkay-help",
+   "title": "Start here: how to ask for help with Emkay",
+   "url": "https://github.com/orgs/emkay-voice/discussions/61",
+   "created": "2026-11-19T00:15:36Z"
+  },
+  {
+   "id": 60,
+   "group": "ideas",
+   "title": "How to share an idea for Emkay",
+   "url": "https://github.com/orgs/emkay-voice/discussions/60",
+   "created": "2026-11-19T00:15:35Z"
+  },
+  {
+   "id": 59,
+   "group": "general",
+   "title": "Say hi – who are you and what brings you to Emkay?",
+   "url": "https://github.com/orgs/emkay-voice/discussions/59",
+   "created": "2026-11-19T00:15:34Z"
+  },
+  {
+   "id": 58,
+   "group": "announcements",
+   "title": "Welcome to Emkay Discussions 👋",
+   "url": "https://github.com/orgs/emkay-voice/discussions/58",
+   "created": "2026-11-19T00:15:32Z"
+  }
+ ]
+}
