@@ -161,7 +161,7 @@ TEXTS.en = {
   sk_pix_p: "<i class=\"say\">“Left”</i> – a maze game, turn by turn: Pixman eats the golden dots, then the ghosts take their steps. <i class=\"say\">“Where are the ghosts?”</i>",
   sk_star_h: "Star Patrol",
   sk_star_p: "<i class=\"say\">“Shields 500”</i>, <i class=\"say\">“torpedo course 3”</i> – the 1971 space game by voice: command the starship Emkay against the Krakons.",
-  sk_note: "Built in too: the exercise coach, the fairy tales of Andersen, Grimm and the Thousand and One Nights, karaoke and the jam band, Guardian, Wikidata and the offline wiki. All open source on <a href=\"https://github.com/emkay-voice\">GitHub</a>.",
+  sk_note: "Built in too: the exercise coach, the fairy tales of Andersen, Grimm and the Thousand and One Nights, karaoke and the jam band, Guardian, Wikidata and the offline wiki. All open source on <a href=\"https://github.com/emkay-voice\">GitHub</a>. And in <a href=\"https://store.emkay.ai\">the store</a> there are many, many more – draw and guess, board games, quizzes, a music teacher and lots more, made by Emkay and by the rest of the OpenVoiceOS community.",
   f_source: "Source code",
   f_note: "Emkay is a community project built on OpenVoiceOS. Apache-2.0.",
   dialogues: [
@@ -331,7 +331,7 @@ TEXTS.da = {
   sk_pix_p: "<i class=\"say\">“Venstre”</i> – et labyrintspil, tur for tur: Pixman spiser de gyldne prikker, så tager spøgelserne deres skridt. <i class=\"say\">“Hvor er spøgelserne?”</i>",
   sk_star_h: "Star Patrol",
   sk_star_p: "<i class=\"say\">“Skjold 500”</i>, <i class=\"say\">“torpedo kurs 3”</i> – rumspillet fra 1971 med stemmen: du har kommandoen over rumskibet Emkay mod krakonerne.",
-  sk_note: "Indbygget er også: træningscoachen, Andersens og Grimms eventyr og Tusind og én nat, karaoke og jambandet, Guardian, Wikidata og offline-leksikonet. Alt er åben kildekode på <a href=\"https://github.com/emkay-voice\">GitHub</a>.",
+  sk_note: "Indbygget er også: træningscoachen, Andersens og Grimms eventyr og Tusind og én nat, karaoke og jambandet, Guardian, Wikidata og offline-leksikonet. Alt er åben kildekode på <a href=\"https://github.com/emkay-voice\">GitHub</a>. Og i <a href=\"https://store.emkay.ai\">storen</a> er der mange, mange flere – tegn og gæt, brætspil, quizzer, en musiklærer og meget mere, lavet af Emkay og af resten af OpenVoiceOS-fællesskabet.",
   f_source: "Kildekode",
   f_note: "Emkay er et fællesskabsprojekt bygget på OpenVoiceOS. Apache-2.0.",
   dialogues: [
@@ -493,7 +493,7 @@ TEXTS.de = {
   sk_pix_p: "<i class=\"say\">„Links“</i> – ein Labyrinthspiel, Zug um Zug: Pixman frisst die goldenen Perlen, dann ziehen die Geister. <i class=\"say\">„Wo sind die Geister?“</i>",
   sk_star_h: "Star Patrol",
   sk_star_p: "<i class=\"say\">„Schilde 500“</i>, <i class=\"say\">„Torpedo Kurs 3“</i> – das Weltraumspiel von 1971 mit der Stimme: du kommandierst das Raumschiff Emkay gegen die Krakonen.",
-  sk_note: "Ebenfalls eingebaut: der Trainingscoach, die Märchen von Andersen, Grimm und aus Tausendundeiner Nacht, Karaoke und die Jamband, Guardian, Wikidata und das Offline-Lexikon. Alles Open Source auf <a href=\"https://github.com/emkay-voice\">GitHub</a>.",
+  sk_note: "Ebenfalls eingebaut: der Trainingscoach, die Märchen von Andersen, Grimm und aus Tausendundeiner Nacht, Karaoke und die Jamband, Guardian, Wikidata und das Offline-Lexikon. Alles Open Source auf <a href=\"https://github.com/emkay-voice\">GitHub</a>. Und im <a href=\"https://store.emkay.ai\">Store</a> gibt es noch viele, viele mehr – Zeichnen und Raten, Brettspiele, Quiz, einen Musiklehrer und vieles mehr, von Emkay und vom Rest der OpenVoiceOS-Community.",
   f_source: "Quellcode",
   f_note: "Emkay ist ein Community-Projekt auf Basis von OpenVoiceOS. Apache-2.0.",
   dialogues: [
@@ -655,7 +655,7 @@ TEXTS.nl = {
   sk_pix_p: "<i class=\"say\">“Links”</i> – een doolhofspel, beurt om beurt: Pixman eet de gouden bolletjes, dan zetten de spoken hun stappen. <i class=\"say\">“Waar zijn de spoken?”</i>",
   sk_star_h: "Star Patrol",
   sk_star_p: "<i class=\"say\">“Schilden 500”</i>, <i class=\"say\">“torpedo koers 3”</i> – het ruimtespel uit 1971 met je stem: jij voert het bevel over het ruimteschip Emkay tegen de Krakonen.",
-  sk_note: "Ook ingebouwd: de trainingscoach, de sprookjes van Andersen, Grimm en Duizend-en-een-nacht, karaoke en de jamband, Guardian, Wikidata en de offline encyclopedie. Allemaal open source op <a href=\"https://github.com/emkay-voice\">GitHub</a>.",
+  sk_note: "Ook ingebouwd: de trainingscoach, de sprookjes van Andersen, Grimm en Duizend-en-een-nacht, karaoke en de jamband, Guardian, Wikidata en de offline encyclopedie. Allemaal open source op <a href=\"https://github.com/emkay-voice\">GitHub</a>. En in <a href=\"https://store.emkay.ai\">de winkel</a> staan er nog veel, veel meer – tekenen en raden, bordspellen, quizzen, een muziekleraar en nog veel meer, gemaakt door Emkay en door de rest van de OpenVoiceOS-gemeenschap.",
   f_source: "Broncode",
   f_note: "Emkay is een communityproject gebouwd op OpenVoiceOS. Apache-2.0.",
   dialogues: [
@@ -817,7 +817,7 @@ TEXTS.fr = {
   sk_pix_p: "<i class=\"say\">« Gauche »</i> – un jeu de labyrinthe, tour par tour : Pixman mange les perles dorées, puis les fantômes avancent. <i class=\"say\">« Où sont les fantômes ? »</i>",
   sk_star_h: "Star Patrol",
   sk_star_p: "<i class=\"say\">« Boucliers 500 »</i>, <i class=\"say\">« torpille cap 3 »</i> – le jeu spatial de 1971 à la voix : tu commandes le vaisseau Emkay contre les Krakons.",
-  sk_note: "Aussi intégrés : le coach sportif, les contes d'Andersen, de Grimm et des Mille et Une Nuits, le karaoké et le jam band, Guardian, Wikidata et l'encyclopédie hors ligne. Tout est open source sur <a href=\"https://github.com/emkay-voice\">GitHub</a>.",
+  sk_note: "Aussi intégrés : le coach sportif, les contes d'Andersen, de Grimm et des Mille et Une Nuits, le karaoké et le jam band, Guardian, Wikidata et l'encyclopédie hors ligne. Tout est open source sur <a href=\"https://github.com/emkay-voice\">GitHub</a>. Et dans <a href=\"https://store.emkay.ai\">la boutique</a>, il y en a beaucoup, beaucoup d'autres – dessine et devine, des jeux de société, des quiz, un professeur de musique et bien plus, faits par Emkay et par le reste de la communauté OpenVoiceOS.",
   f_source: "Code source",
   f_note: "Emkay est un projet communautaire construit sur OpenVoiceOS. Apache-2.0.",
   dialogues: [
@@ -979,7 +979,7 @@ TEXTS.es = {
   sk_pix_p: "<i class=\"say\">«Izquierda»</i>: un juego de laberinto por turnos. Pixman se come las perlas doradas y luego se mueven los fantasmas. <i class=\"say\">«¿Dónde están los fantasmas?»</i>",
   sk_star_h: "Star Patrol",
   sk_star_p: "<i class=\"say\">«Escudos 500»</i>, <i class=\"say\">«torpedo rumbo 3»</i>: el juego espacial de 1971 con la voz. Mandas la nave Emkay contra los Kracones.",
-  sk_note: "También incluidos: el entrenador, los cuentos de Andersen, Grimm y Las mil y una noches, el karaoke y la jam band, Guardian, Wikidata y la enciclopedia sin conexión. Todo es código abierto en <a href=\"https://github.com/emkay-voice\">GitHub</a>.",
+  sk_note: "También incluidos: el entrenador, los cuentos de Andersen, Grimm y Las mil y una noches, el karaoke y la jam band, Guardian, Wikidata y la enciclopedia sin conexión. Todo es código abierto en <a href=\"https://github.com/emkay-voice\">GitHub</a>. Y en <a href=\"https://store.emkay.ai\">la tienda</a> hay muchas, muchas más: dibuja y adivina, juegos de mesa, concursos, un profesor de música y mucho más, hechas por Emkay y por el resto de la comunidad de OpenVoiceOS.",
   f_source: "Código fuente",
   f_note: "Emkay es un proyecto comunitario basado en OpenVoiceOS. Apache-2.0.",
   dialogues: [
@@ -1141,7 +1141,7 @@ TEXTS.it = {
   sk_pix_p: "<i class=\"say\">«Sinistra»</i>: un gioco del labirinto a turni. Pixman mangia le perle dorate, poi si muovono i fantasmi. <i class=\"say\">«Dove sono i fantasmi?»</i>",
   sk_star_h: "Star Patrol",
   sk_star_p: "<i class=\"say\">«Scudi 500»</i>, <i class=\"say\">«siluro rotta 3»</i>: il gioco spaziale del 1971 con la voce. Comandi l'astronave Emkay contro i Kraconi.",
-  sk_note: "Inclusi anche: l'allenatore, le fiabe di Andersen, dei Grimm e delle Mille e una notte, il karaoke e la jam band, Guardian, Wikidata e l'enciclopedia offline. Tutto open source su <a href=\"https://github.com/emkay-voice\">GitHub</a>.",
+  sk_note: "Inclusi anche: l'allenatore, le fiabe di Andersen, dei Grimm e delle Mille e una notte, il karaoke e la jam band, Guardian, Wikidata e l'enciclopedia offline. Tutto open source su <a href=\"https://github.com/emkay-voice\">GitHub</a>. E nello <a href=\"https://store.emkay.ai\">store</a> ce ne sono tante, tante altre: disegna e indovina, giochi da tavolo, quiz, un insegnante di musica e molto altro, fatte da Emkay e dal resto della comunità OpenVoiceOS.",
   f_source: "Codice sorgente",
   f_note: "Emkay è un progetto della comunità basato su OpenVoiceOS. Apache-2.0.",
   dialogues: [
@@ -1303,7 +1303,7 @@ TEXTS["pt-BR"] = {
   sk_pix_p: "<i class=\"say\">“Esquerda”</i>: um jogo de labirinto em turnos. O Pixman come as pérolas douradas, depois os fantasmas andam. <i class=\"say\">“Onde estão os fantasmas?”</i>",
   sk_star_h: "Star Patrol",
   sk_star_p: "<i class=\"say\">“Escudos 500”</i>, <i class=\"say\">“torpedo rumo 3”</i>: o jogo espacial de 1971 com a voz. Você comanda a nave Emkay contra os Kracons.",
-  sk_note: "Também embutidos: o treinador, os contos de Andersen, Grimm e d'As mil e uma noites, o karaokê e a jam band, o Guardian, o Wikidata e a enciclopédia offline. Tudo código aberto no <a href=\"https://github.com/emkay-voice\">GitHub</a>.",
+  sk_note: "Também embutidos: o treinador, os contos de Andersen, Grimm e d'As mil e uma noites, o karaokê e a jam band, o Guardian, o Wikidata e a enciclopédia offline. Tudo código aberto no <a href=\"https://github.com/emkay-voice\">GitHub</a>. E na <a href=\"https://store.emkay.ai\">loja</a> há muitas, muitas outras: desenhe e adivinhe, jogos de tabuleiro, quizzes, um professor de música e muito mais, feitas pelo Emkay e pelo resto da comunidade OpenVoiceOS.",
   f_source: "Código-fonte",
   f_note: "O Emkay é um projeto comunitário feito sobre o OpenVoiceOS. Apache-2.0.",
   dialogues: [
@@ -1465,7 +1465,7 @@ TEXTS["pt-PT"] = {
   sk_pix_p: "<i class=\"say\">“Esquerda”</i>: um jogo de labirinto por turnos. O Pixman come as pérolas douradas, depois os fantasmas andam. <i class=\"say\">“Onde estão os fantasmas?”</i>",
   sk_star_h: "Star Patrol",
   sk_star_p: "<i class=\"say\">“Escudos 500”</i>, <i class=\"say\">“torpedo rumo 3”</i>: o jogo espacial de 1971 com a voz. Comandas a nave Emkay contra os Kracons.",
-  sk_note: "Também incluídos: o treinador, os contos de Andersen, Grimm e d'As mil e uma noites, o karaoke e a jam band, o Guardian, o Wikidata e a enciclopédia offline. Tudo código aberto no <a href=\"https://github.com/emkay-voice\">GitHub</a>.",
+  sk_note: "Também incluídos: o treinador, os contos de Andersen, Grimm e d'As mil e uma noites, o karaoke e a jam band, o Guardian, o Wikidata e a enciclopédia offline. Tudo código aberto no <a href=\"https://github.com/emkay-voice\">GitHub</a>. E na <a href=\"https://store.emkay.ai\">loja</a> há muitas, muitas outras: desenha e adivinha, jogos de tabuleiro, quizzes, um professor de música e muito mais, feitas pelo Emkay e pelo resto da comunidade OpenVoiceOS.",
   f_source: "Código-fonte",
   f_note: "O Emkay é um projeto comunitário construído sobre o OpenVoiceOS. Apache-2.0.",
   dialogues: [
@@ -1627,7 +1627,7 @@ TEXTS.ca = {
   sk_pix_p: "<i class=\"say\">«Esquerra»</i>: un joc de laberint per torns. En Pixman es menja les perles daurades i després es mouen els fantasmes. <i class=\"say\">«On són els fantasmes?»</i>",
   sk_star_h: "Star Patrol",
   sk_star_p: "<i class=\"say\">«Escuts 500»</i>, <i class=\"say\">«torpede rumb 3»</i>: el joc espacial de 1971 amb la veu. Comandes la nau Emkay contra els Kracons.",
-  sk_note: "També inclosos: l'entrenador, els contes d'Andersen, Grimm i Les mil i una nits, el karaoke i la jam band, Guardian, Wikidata i l'enciclopèdia sense connexió. Tot és codi obert a <a href=\"https://github.com/emkay-voice\">GitHub</a>.",
+  sk_note: "També inclosos: l'entrenador, els contes d'Andersen, Grimm i Les mil i una nits, el karaoke i la jam band, Guardian, Wikidata i l'enciclopèdia sense connexió. Tot és codi obert a <a href=\"https://github.com/emkay-voice\">GitHub</a>. I a <a href=\"https://store.emkay.ai\">la botiga</a> n'hi ha moltes, moltes més: dibuixa i endevina, jocs de taula, concursos, un professor de música i molt més, fetes per l'Emkay i per la resta de la comunitat d'OpenVoiceOS.",
   f_source: "Codi font",
   f_note: "Emkay és un projecte comunitari fet sobre OpenVoiceOS. Apache-2.0.",
   dialogues: [
@@ -1789,7 +1789,7 @@ TEXTS.gl = {
   sk_pix_p: "<i class=\"say\">«Esquerda»</i>: un xogo de labirinto por quendas. Pixman come as perlas douradas e despois móvense as pantasmas. <i class=\"say\">«Onde están as pantasmas?»</i>",
   sk_star_h: "Star Patrol",
   sk_star_p: "<i class=\"say\">«Escudos 500»</i>, <i class=\"say\">«torpedo rumbo 3»</i>: o xogo espacial de 1971 coa voz. Mandas a nave Emkay contra os Kracóns.",
-  sk_note: "Tamén incluídos: o adestrador, os contos de Andersen, Grimm e d'As mil e unha noites, o karaoke e a jam band, Guardian, Wikidata e a enciclopedia sen conexión. Todo é código aberto en <a href=\"https://github.com/emkay-voice\">GitHub</a>.",
+  sk_note: "Tamén incluídos: o adestrador, os contos de Andersen, Grimm e d'As mil e unha noites, o karaoke e a jam band, Guardian, Wikidata e a enciclopedia sen conexión. Todo é código aberto en <a href=\"https://github.com/emkay-voice\">GitHub</a>. E na <a href=\"https://store.emkay.ai\">tenda</a> hai moitas, moitas máis: debuxa e adiviña, xogos de mesa, concursos, un profesor de música e moito máis, feitas por Emkay e polo resto da comunidade de OpenVoiceOS.",
   f_source: "Código fonte",
   f_note: "Emkay é un proxecto comunitario feito sobre OpenVoiceOS. Apache-2.0.",
   dialogues: [
@@ -1951,7 +1951,7 @@ TEXTS.eu = {
   sk_pix_p: "<i class=\"say\">«Ezkerrera»</i>: txandakako labirinto jokoa. Pixmanek urrezko perlak jaten ditu, eta gero mamuak mugitzen dira. <i class=\"say\">«Non daude mamuak?»</i>",
   sk_star_h: "Star Patrol",
   sk_star_p: "<i class=\"say\">«Ezkutuak 500»</i>, <i class=\"say\">«torpedoa norabidea 3»</i>: 1971ko espazio jokoa ahotsez. Emkay espazio-ontzia agintzen duzu krakonen aurka.",
-  sk_note: "Barnean ere: entrenatzailea, Andersen, Grimm eta Mila gau eta bateko ipuinak, karaokea eta jam banda, Guardian, Wikidata eta konexiorik gabeko entziklopedia. Dena kode irekia <a href=\"https://github.com/emkay-voice\">GitHub</a>-en.",
+  sk_note: "Barnean ere: entrenatzailea, Andersen, Grimm eta Mila gau eta bateko ipuinak, karaokea eta jam banda, Guardian, Wikidata eta konexiorik gabeko entziklopedia. Dena kode irekia <a href=\"https://github.com/emkay-voice\">GitHub</a>-en. Eta <a href=\"https://store.emkay.ai\">dendan</a> askoz, askoz gehiago daude: marraztu eta asmatu, mahai-jokoak, galdetegiak, musika-irakasle bat eta beste asko, Emkayk eta OpenVoiceOS komunitateko besteek eginak.",
   f_source: "Iturburu-kodea",
   f_note: "Emkay OpenVoiceOS-en gainean eraikitako komunitate-proiektu bat da. Apache-2.0.",
   dialogues: [
@@ -2119,7 +2119,7 @@ TEXTS.sv = {
   sk_pix_p: "<i class=\"say\">”Vänster”</i> – ett labyrintspel, tur för tur: Pixman äter de gyllene prickarna, sedan tar spökena sina steg. <i class=\"say\">”Var är spökena?”</i>",
   sk_star_h: "Star Patrol",
   sk_star_p: "<i class=\"say\">”Sköld 500”</i>, <i class=\"say\">”torped kurs 3”</i> – rymdspelet från 1971 med rösten: du har befälet över rymdskeppet Emkay mot krakonerna.",
-  sk_note: "Inbyggt också: träningscoachen, sagorna av Andersen, Grimm och Tusen och en natt, karaoke och jambandet, Guardian, Wikidata och offline-wikin. Allt öppen källkod på <a href=\"https://github.com/emkay-voice\">GitHub</a>.",
+  sk_note: "Inbyggt också: träningscoachen, sagorna av Andersen, Grimm och Tusen och en natt, karaoke och jambandet, Guardian, Wikidata och offline-wikin. Allt öppen källkod på <a href=\"https://github.com/emkay-voice\">GitHub</a>. Och i <a href=\"https://store.emkay.ai\">butiken</a> finns det många, många fler – rita och gissa, brädspel, frågesporter, en musiklärare och mycket mer, gjorda av Emkay och av resten av OpenVoiceOS-gemenskapen.",
   f_source: "Källkod",
   f_note: "Emkay är ett gemenskapsprojekt byggt på OpenVoiceOS. Apache-2.0.",
   dialogues: [
@@ -2287,7 +2287,7 @@ TEXTS.nb = {
   sk_pix_p: "<i class=\"say\">«Venstre»</i> – et labyrintspill, tur for tur: Pixman spiser de gylne prikkene, så tar spøkelsene sine skritt. <i class=\"say\">«Hvor er spøkelsene?»</i>",
   sk_star_h: "Star Patrol",
   sk_star_p: "<i class=\"say\">«Skjold 500»</i>, <i class=\"say\">«torpedo kurs 3»</i> – romspillet fra 1971 med stemmen: du har kommandoen over romskipet Emkay mot krakonene.",
-  sk_note: "Innebygd også: treningscoachen, eventyrene til Andersen, Grimm og Tusen og én natt, karaoke og jambandet, Guardian, Wikidata og offline-wikien. Alt åpen kildekode på <a href=\"https://github.com/emkay-voice\">GitHub</a>.",
+  sk_note: "Innebygd også: treningscoachen, eventyrene til Andersen, Grimm og Tusen og én natt, karaoke og jambandet, Guardian, Wikidata og offline-wikien. Alt åpen kildekode på <a href=\"https://github.com/emkay-voice\">GitHub</a>. Og i <a href=\"https://store.emkay.ai\">butikken</a> finnes det mange, mange flere – tegn og gjett, brettspill, quizer, en musikklærer og mye mer, laget av Emkay og av resten av OpenVoiceOS-fellesskapet.",
   f_source: "Kildekode",
   f_note: "Emkay er et fellesskapsprosjekt bygget på OpenVoiceOS. Apache-2.0.",
   dialogues: [
