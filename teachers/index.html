@@ -12,7 +12,8 @@
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
 <!--
   Emkay's teachers on emkay.ai (emkay.ai/teachers/): what the teachers are
-  (maths, reading, languages, AI, code), the three ways they are used, how
+  (maths, reading, languages, AI, code and more) and the ages each works with,
+  that they are what Emkay knows, that none is reviewed by professionals yet, the three ways they are used, how
   they teach, and what parents and school teachers can check. The details are
   in the manual's chapter 11 and in each teacher's repo; this page presents
   them in all of Emkay's languages.
@@ -92,6 +93,15 @@
   .board { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: center; padding: 16px 22px; }
   .board img { width: 100%; height: auto; border-radius: 12px; display: block; }
   .board p { margin: 0 0 12px; color: var(--soft); }
+  /* the warning: no teacher is reviewed by professionals yet */
+  .warn { display: flex; gap: 14px; align-items: flex-start; margin: 0 0 16px; padding: 14px 18px; border-radius: 14px;
+          color: #ffe7a8; background: #2a2210; border: 1px solid #5a4818; }
+  .warn .tri { font-size: 26px; line-height: 1.1; }
+  .warn p { margin: 0; font-size: 15px; }
+  .warn b { color: #ffd479; }
+  /* the ages a teacher works with */
+  .cards p.age { display: inline-block; margin-top: 10px; padding: 2px 10px; border-radius: 12px; font-size: 13px;
+                 color: var(--soft); background: #1b2430; border: 1px solid var(--line); }
   .guides { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 6px; }
   .guides .open { padding: 7px 14px; font-size: 14px; }
   @media (max-width: 760px) { .cards.three { grid-template-columns: 1fr; } .board { grid-template-columns: 1fr; } }
@@ -127,6 +137,7 @@
 <div class="card">
   <p data-t="idea_p1"></p>
   <p data-t="idea_p2"></p>
+  <p data-t="idea_p3"></p>
 </div>
 
 <!-- The three ways a teacher is used -->
@@ -140,30 +151,32 @@
 <!-- One card per teacher; each links to its repo -->
 <h2 data-t="t_h"></h2>
 <p class="lead" data-t="t_lead"></p>
+<!-- No teacher has been read through by professionals yet: said plainly, before the list -->
+<div class="warn" role="note"><span class="tri" aria-hidden="true">⚠️</span><p data-t="warn"></p></div>
 <div class="cards">
-  <div class="card"><img class="ticon" src="img/math.png" alt=""><h3 data-t="t_math_h"></h3><p data-t="t_math_p"></p>
+  <div class="card"><img class="ticon" src="img/math.png" alt=""><h3 data-t="t_math_h"></h3><p data-t="t_math_p"></p><p class="age" data-age="5–16"></p>
     <a class="more" href="https://github.com/emkay-voice/ovos-skill-math-teacher" data-t="more"></a></div>
-  <div class="card"><img class="ticon" src="img/reading.png" alt=""><h3 data-t="t_read_h"></h3><p data-t="t_read_p"></p>
+  <div class="card"><img class="ticon" src="img/reading.png" alt=""><h3 data-t="t_read_h"></h3><p data-t="t_read_p"></p><p class="age" data-age="5–8"></p>
     <a class="more" href="https://github.com/emkay-voice/ovos-skill-reading-teacher" data-t="more"></a></div>
-  <div class="card"><img class="ticon" src="img/language.png" alt=""><h3 data-t="t_lang_h"></h3><p data-t="t_lang_p"></p>
+  <div class="card"><img class="ticon" src="img/language.png" alt=""><h3 data-t="t_lang_h"></h3><p data-t="t_lang_p"></p><p class="age" data-age="7–16" data-adults></p>
     <a class="more" href="https://github.com/emkay-voice/ovos-skill-language-teacher" data-t="more"></a></div>
-  <div class="card"><img class="ticon" src="img/ai.png" alt=""><h3 data-t="t_ai_h"></h3><p data-t="t_ai_p"></p>
+  <div class="card"><img class="ticon" src="img/ai.png" alt=""><h3 data-t="t_ai_h"></h3><p data-t="t_ai_p"></p><p class="age" data-age="6–16"></p>
     <a class="more" href="https://github.com/emkay-voice/ovos-skill-ai-teacher" data-t="more"></a></div>
-  <div class="card"><img class="ticon" src="img/code.png" alt=""><h3 data-t="t_code_h"></h3><p data-t="t_code_p"></p>
+  <div class="card"><img class="ticon" src="img/code.png" alt=""><h3 data-t="t_code_h"></h3><p data-t="t_code_p"></p><p class="age" data-age="6–16"></p>
     <a class="more" href="https://github.com/emkay-voice/ovos-skill-code-teacher" data-t="more"></a> · <a class="more" href="https://dev.emkay.ai/blocks/" data-t="more_blocks"></a></div>
-  <div class="card"><img class="ticon" src="img/copyright.png" alt=""><h3 data-t="t_copy_h"></h3><p data-t="t_copy_p"></p>
+  <div class="card"><img class="ticon" src="img/copyright.png" alt=""><h3 data-t="t_copy_h"></h3><p data-t="t_copy_p"></p><p class="age" data-age="6–18" data-adults></p>
     <a class="more" href="https://github.com/emkay-voice/ovos-skill-copyright-teacher" data-t="more"></a></div>
-  <div class="card"><img class="ticon" src="img/religion.png" alt=""><h3 data-t="t_rel_h"></h3><p data-t="t_rel_p"></p>
+  <div class="card"><img class="ticon" src="img/religion.png" alt=""><h3 data-t="t_rel_h"></h3><p data-t="t_rel_p"></p><p class="age" data-age="6–18" data-adults></p>
     <a class="more" href="https://github.com/emkay-voice/ovos-skill-religion-teacher" data-t="more"></a></div>
-  <div class="card"><img class="ticon" src="img/cooking.png" alt=""><h3 data-t="t_cook_h"></h3><p data-t="t_cook_p"></p>
+  <div class="card"><img class="ticon" src="img/cooking.png" alt=""><h3 data-t="t_cook_h"></h3><p data-t="t_cook_p"></p><p class="age" data-age="7+"></p>
     <a class="more" href="https://github.com/emkay-voice/ovos-skill-cooking-teacher" data-t="more"></a></div>
-  <div class="card"><img class="ticon" src="img/brain.png" alt=""><h3 data-t="t_brain_h"></h3><p data-t="t_brain_p"></p>
+  <div class="card"><img class="ticon" src="img/brain.png" alt=""><h3 data-t="t_brain_h"></h3><p data-t="t_brain_p"></p><p class="age" data-age="6–17" data-adults></p>
     <a class="more" href="https://github.com/emkay-voice/ovos-skill-brain-teacher" data-t="more"></a></div>
-  <div class="card"><img class="ticon" src="img/rights.png" alt=""><h3 data-t="t_rights_h"></h3><p data-t="t_rights_p"></p>
+  <div class="card"><img class="ticon" src="img/rights.png" alt=""><h3 data-t="t_rights_h"></h3><p data-t="t_rights_p"></p><p class="age" data-age="6–17" data-adults></p>
     <a class="more" href="https://github.com/emkay-voice/ovos-skill-rights-teacher" data-t="more"></a></div>
-  <div class="card"><img class="ticon" src="img/body.png" alt=""><h3 data-t="t_body_h"></h3><p data-t="t_body_p"></p>
+  <div class="card"><img class="ticon" src="img/body.png" alt=""><h3 data-t="t_body_h"></h3><p data-t="t_body_p"></p><p class="age" data-age="4–17" data-adults></p>
     <a class="more" href="https://github.com/emkay-voice/ovos-skill-body-teacher" data-t="more"></a></div>
-  <div class="card"><div class="icon">🤸</div><h3 data-t="t_move_h"></h3><p data-t="t_move_p"></p>
+  <div class="card"><div class="icon">🤸</div><h3 data-t="t_move_h"></h3><p data-t="t_move_p"></p><p class="age" data-age=""></p>
     <a class="more" href="https://github.com/emkay-voice#learn-and-practice" data-t="more"></a></div>
 </div>
 
@@ -205,7 +218,6 @@
   <div class="card"><div class="icon">🛟</div><p data-t="safe_p"></p></div>
   <div class="card"><div class="icon">🌿</div><p data-t="calm_p"></p></div>
 </div>
-<p class="status" data-t="review"></p>
 
 <h2 data-t="priv_h"></h2>
 <div class="card"><p data-t="priv_p"></p></div>
@@ -246,6 +258,11 @@ function render() {
   document.querySelector('meta[name="description"]').content = t("description");
   // texts may hold <b>, <code> and links: they are ours, from texts.js
   document.querySelectorAll("[data-t]").forEach((el) => { el.innerHTML = t(el.dataset.t); });
+  // the ages on each teacher's card: the numbers are in index.html, the words in texts.js
+  document.querySelectorAll("[data-age]").forEach((el) => {
+    const a = el.dataset.age;
+    el.textContent = a ? t("age_fmt").replace("{a}", a) + ("adults" in el.dataset ? t("age_adults") : "") : t("age_all");
+  });
   // the brain teacher's guide is in Danish too
   const brain = document.querySelector('[data-t="guide_brain"]');
   if (brain) brain.href = "https://github.com/emkay-voice/ovos-skill-brain-teacher/blob/main/docs/guide/" + (lang === "da" ? "da/hjernelaereren-vejledning.pdf" : "en/brain-teacher-guide.pdf");

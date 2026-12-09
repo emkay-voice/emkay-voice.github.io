@@ -87,6 +87,7 @@
   ol, ul { padding-left: 22px; }
   li { margin: 6px 0; }
   .langs { color: var(--muted); }
+  .warnline { color: #ffd479; font-size: 15px; }
   .card.home .open { margin: 4px 0 8px; }
   /* Emkay Capsule: a picture next to the text */
   .card.capsule { display: grid; grid-template-columns: 160px 1fr; gap: 20px; align-items: center; padding: 16px 22px; }
@@ -212,13 +213,14 @@
 </div>
 <p class="langs" data-t="sk_note"></p>
 
-<!-- Emkay's teachers: maths, reading, languages, AI and code; their own
-     page is teachers/, the details are in the manual's chapter 11 -->
+<!-- Emkay's teachers: they are what Emkay knows, and none is reviewed by
+     professionals yet; their own page is teachers/, the details are in the manual's chapter 11 -->
 <h2 data-t="teach_h"></h2>
 <div class="card capsule">
   <a href="teachers/"><img src="teachers/img/column.svg" alt="Column addition on Emkay's board" loading="lazy" width="960" height="600"></a>
   <div>
     <p data-t="teach_p"></p>
+    <p class="warnline" data-t="teach_warn"></p>
     <p><a class="open ghost" href="teachers/" data-t="teach_btn"></a></p>
   </div>
 </div>
