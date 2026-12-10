@@ -45,6 +45,10 @@
    "name": "Store & Skills"
   },
   {
+   "id": "teachers",
+   "name": "Teachers"
+  },
+  {
    "id": "translations",
    "name": "Translations"
   }
