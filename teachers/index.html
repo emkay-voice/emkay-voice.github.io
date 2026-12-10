@@ -170,6 +170,12 @@
     <a class="more" href="https://github.com/emkay-voice/ovos-skill-religion-teacher" data-t="more"></a></div>
   <div class="card"><img class="ticon" src="img/cooking.png" alt=""><h3 data-t="t_cook_h"></h3><p data-t="t_cook_p"></p><p class="age" data-from="1" data-age="" data-adults></p>
     <a class="more" href="https://github.com/emkay-voice/ovos-skill-cooking-teacher" data-t="more"></a></div>
+  <div class="card"><img class="ticon" src="img/science.png" alt=""><h3 data-t="t_sci_h"></h3><p data-t="t_sci_p"></p><p class="age" data-from="2" data-age="" data-adults></p>
+    <a class="more" href="https://github.com/emkay-voice/ovos-skill-science-teacher" data-t="more"></a></div>
+  <div class="card"><img class="ticon" src="img/health.png" alt=""><h3 data-t="t_health_h"></h3><p data-t="t_health_p"></p><p class="age" data-levels="3" data-age="4–17" data-adults></p>
+    <a class="more" href="https://github.com/emkay-voice/ovos-skill-health-teacher" data-t="more"></a></div>
+  <div class="card"><img class="ticon" src="img/tooth.png" alt=""><h3 data-t="t_tooth_h"></h3><p data-t="t_tooth_p"></p><p class="age" data-levels="3" data-age="3–17" data-adults></p>
+    <a class="more" href="https://github.com/emkay-voice/ovos-skill-tooth-teacher" data-t="more"></a></div>
   <div class="card"><img class="ticon" src="img/brain.png" alt=""><h3 data-t="t_brain_h"></h3><p data-t="t_brain_p"></p><p class="age" data-age="6–17" data-adults></p>
     <a class="more" href="https://github.com/emkay-voice/ovos-skill-brain-teacher" data-t="more"></a></div>
   <div class="card"><img class="ticon" src="img/rights.png" alt=""><h3 data-t="t_rights_h"></h3><p data-t="t_rights_p"></p><p class="age" data-levels="3" data-age="6–17" data-adults></p>
@@ -207,6 +213,9 @@
       <a class="open ghost" href="https://github.com/emkay-voice/ovos-skill-brain-teacher/blob/main/docs/guide/en/brain-teacher-guide.pdf" data-t="guide_brain"></a>
       <a class="open ghost" href="https://github.com/emkay-voice/ovos-skill-rights-teacher/blob/main/docs/guide/emkay-rights-teacher-guide.pdf" data-t="guide_rights"></a>
       <a class="open ghost" href="https://github.com/emkay-voice/ovos-skill-body-teacher/blob/main/docs/guide/emkay-body-teacher-guide.pdf" data-t="guide_body"></a>
+      <a class="open ghost" href="https://github.com/emkay-voice/ovos-skill-science-teacher/blob/main/docs/guide/emkay-science-teacher-guide.pdf" data-t="guide_sci"></a>
+      <a class="open ghost" href="https://github.com/emkay-voice/ovos-skill-health-teacher/blob/main/docs/guide/en/health-teacher-guide.pdf" data-t="guide_health"></a>
+      <a class="open ghost" href="https://github.com/emkay-voice/ovos-skill-tooth-teacher/blob/main/docs/guide/emkay-tooth-teacher-guide.pdf" data-t="guide_tooth"></a>
     </div>
   </div>
   <figure style="margin:0"><img src="img/progress.svg" alt="" loading="lazy" width="700" height="438"><figcaption class="status" data-t="par_progress"></figcaption></figure>
@@ -269,6 +278,9 @@ function render() {
     if (d.age) parts.push(t("lv_about").replace("{a}", d.age));
     el.textContent = parts.join(" · ") + ("adults" in d ? t("age_adults") : "");
   });
+  // the health teacher's guide is in Danish too
+  const health = document.querySelector('[data-t="guide_health"]');
+  if (health) health.href = "https://github.com/emkay-voice/ovos-skill-health-teacher/blob/main/docs/guide/" + (lang === "da" ? "da/sundhedslaereren-vejledning.pdf" : "en/health-teacher-guide.pdf");
   // the brain teacher's guide is in Danish too
   const brain = document.querySelector('[data-t="guide_brain"]');
   if (brain) brain.href = "https://github.com/emkay-voice/ovos-skill-brain-teacher/blob/main/docs/guide/" + (lang === "da" ? "da/hjernelaereren-vejledning.pdf" : "en/brain-teacher-guide.pdf");
