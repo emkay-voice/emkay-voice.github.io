@@ -73,7 +73,7 @@
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 4px 22px; }
   .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
   .cards.two { grid-template-columns: repeat(2, 1fr); }      /* four cards: 2 x 2 */
-  .cards.four { grid-template-columns: repeat(auto-fit, minmax(205px, 1fr)); }  /* twelve: 4 x 3 */
+  .cards.four { grid-template-columns: repeat(auto-fit, minmax(205px, 1fr)); }  /* sixteen: 4 x 4 */
   @media (max-width: 640px) { .cards.two { grid-template-columns: 1fr; } }
   .cards .card { padding: 16px 20px; }
   .cards h3 { margin: 0 0 6px; font-size: 17px; }
@@ -150,6 +150,18 @@
   <p data-t="what_p2"></p>
 </div>
 
+<!-- What makes Emkay different: the six things, each told more fully further down -->
+<h2 data-t="diff_h"></h2>
+<p class="lead" data-t="diff_lead"></p>
+<div class="cards two diff">
+  <div class="card"><div class="icon">🔒</div><h3 data-t="d_priv_h"></h3><p data-t="d_priv_p"></p></div>
+  <div class="card"><div class="icon">🎓</div><h3 data-t="d_teach_h"></h3><p data-t="d_teach_p"></p></div>
+  <div class="card"><div class="icon">🎲</div><h3 data-t="d_play_h"></h3><p data-t="d_play_p"></p></div>
+  <div class="card"><div class="icon">🧩</div><h3 data-t="d_make_h"></h3><p data-t="d_make_p"></p></div>
+  <div class="card"><div class="icon">🏠</div><h3 data-t="d_home_h"></h3><p data-t="d_home_p"></p></div>
+  <div class="card"><div class="icon">🌍</div><h3 data-t="d_open_h"></h3><p data-t="d_open_p"></p></div>
+</div>
+
 <h2 data-t="uses_h"></h2>
 <p class="lead" data-t="uses_lead"></p>
 <div class="cards two">
@@ -182,34 +194,36 @@
   <div class="card"><h3 data-t="w_about_h"></h3><p data-t="w_about_p"></p></div>
   <div class="card"><h3 data-t="w_tools_h"></h3><p data-t="w_tools_p"></p></div>
   <div class="card"><h3 data-t="w_happened_h"></h3><p data-t="w_happened_p"></p></div>
+  <div class="card"><h3 data-t="w_teach_h"></h3><p data-t="w_teach_p"></p></div>
+  <div class="card"><h3 data-t="w_games_h"></h3><p data-t="w_games_p"></p></div>
+  <div class="card"><h3 data-t="w_learn_h"></h3><p data-t="w_learn_p"></p></div>
+  <div class="card"><h3 data-t="w_music_h"></h3><p data-t="w_music_p"></p></div>
 </div>
 <p class="langs" data-t="langs"></p>
 
-<!-- Skills made in the Emkay project (emkay-voice), each linked to its
-     page in the store: store.emkay.ai/?skill=<package> -->
+<!-- Skills made in the Emkay project (emkay-voice), by kind – what each kind is and
+     can do, not every skill; each kind links to it in the store (store.emkay.ai/?category=…) -->
 <h2 data-t="sk_h"></h2>
 <p class="lead" data-t="sk_lead"></p>
 <div class="cards skills">
-  <div class="card"><div class="icon">📖</div><h3 data-t="sk_tales_h"></h3><p data-t="sk_tales_p"></p>
-    <a class="get" href="https://store.emkay.ai/?skill=ovos-skill-andrew-lang-tales" data-t="sk_get"></a></div>
-  <div class="card"><div class="icon">📚</div><h3 data-t="sk_books_h"></h3><p data-t="sk_books_p"></p>
-    <a class="get" href="https://store.emkay.ai/?skill=ovos-skill-opds-books" data-t="sk_get"></a></div>
-  <div class="card"><div class="icon">🤸</div><h3 data-t="sk_teach_h"></h3><p data-t="sk_teach_p"></p>
-    <a class="get" href="https://store.emkay.ai/?skill=ovos-skill-dance-teacher" data-t="sk_get"></a></div>
-  <div class="card"><div class="icon">🧠</div><h3 data-t="sk_wiki_h"></h3><p data-t="sk_wiki_p"></p>
-    <a class="get" href="https://store.emkay.ai/?skill=ovos-skill-wiki-offline" data-t="sk_get"></a></div>
-  <div class="card"><div class="icon">🚀</div><h3 data-t="sk_scifi_h"></h3><p data-t="sk_scifi_p"></p>
-    <a class="get" href="https://store.emkay.ai/?skill=ovos-skill-365tomorrows-stories" data-t="sk_get"></a></div>
-  <div class="card"><div class="icon">🎤</div><h3 data-t="sk_music_h"></h3><p data-t="sk_music_p"></p>
-    <a class="get" href="https://store.emkay.ai/?skill=ovos-skill-karaoke" data-t="sk_get"></a></div>
-  <div class="card"><div class="icon">🕯️</div><h3 data-t="sk_hygge_h"></h3><p data-t="sk_hygge_p"></p>
-    <a class="get" href="https://store.emkay.ai/?skill=ovos-skill-hygge" data-t="sk_get"></a></div>
-  <div class="card"><div class="icon">🗺️</div><h3 data-t="sk_adv_h"></h3><p data-t="sk_adv_p"></p>
-    <a class="get" href="https://store.emkay.ai/?skill=ovos-adventure-plugin-emkay-in-space" data-t="sk_get"></a></div>
-  <div class="card"><div class="icon">👾</div><h3 data-t="sk_pix_h"></h3><p data-t="sk_pix_p"></p>
-    <a class="get" href="https://store.emkay.ai/?skill=ovos-skill-pixman" data-t="sk_get"></a></div>
-  <div class="card"><div class="icon">🛸</div><h3 data-t="sk_star_h"></h3><p data-t="sk_star_p"></p>
-    <a class="get" href="https://store.emkay.ai/?skill=ovos-skill-star-patrol" data-t="sk_get"></a></div>
+  <div class="card"><div class="icon">🎓</div><h3 data-t="g_teach_h"></h3><p data-t="g_teach_p"></p>
+    <a class="get" href="https://emkay.ai/teachers/" data-t="g_meet"></a></div>
+  <div class="card"><div class="icon">🎲</div><h3 data-t="g_board_h"></h3><p data-t="g_board_p"></p>
+    <a class="get" href="https://store.emkay.ai/?category=fun" data-t="g_store"></a></div>
+  <div class="card"><div class="icon">🗺️</div><h3 data-t="g_adv_h"></h3><p data-t="g_adv_p"></p>
+    <a class="get" href="https://store.emkay.ai/?q=adventure" data-t="g_store"></a></div>
+  <div class="card"><div class="icon">👾</div><h3 data-t="g_arcade_h"></h3><p data-t="g_arcade_p"></p>
+    <a class="get" href="https://store.emkay.ai/?category=fun" data-t="g_store"></a></div>
+  <div class="card"><div class="icon">📚</div><h3 data-t="g_read_h"></h3><p data-t="g_read_p"></p>
+    <a class="get" href="https://store.emkay.ai/?category=reading" data-t="g_store"></a></div>
+  <div class="card"><div class="icon">🎵</div><h3 data-t="g_music_h"></h3><p data-t="g_music_p"></p>
+    <a class="get" href="https://store.emkay.ai/?category=music" data-t="g_store"></a></div>
+  <div class="card"><div class="icon">🕯️</div><h3 data-t="g_home_h"></h3><p data-t="g_home_p"></p>
+    <a class="get" href="https://store.emkay.ai/?category=helpers" data-t="g_store"></a></div>
+  <div class="card"><div class="icon">🧠</div><h3 data-t="g_know_h"></h3><p data-t="g_know_p"></p>
+    <a class="get" href="https://store.emkay.ai/?category=information" data-t="g_store"></a></div>
+  <div class="card"><div class="icon">🧩</div><h3 data-t="g_make_h"></h3><p data-t="g_make_p"></p>
+    <a class="get" href="https://dev.emkay.ai/" data-t="g_dev"></a></div>
 </div>
 <p class="langs" data-t="sk_note"></p>
 
