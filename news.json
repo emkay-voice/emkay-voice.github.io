@@ -55,6 +55,188 @@
  ],
  "items": [
   {
+   "id": 361,
+   "group": "general",
+   "title": "Profiles: one link to an Emkay that's already set up – for demos, school, testing and sharing your own",
+   "url": "https://github.com/orgs/emkay-voice/discussions/361",
+   "created": "2026-12-13T20:32:21Z"
+  },
+  {
+   "id": 360,
+   "group": "emkay-dev",
+   "title": "A tour of Emkay Terminal: the bus, xray, emkay debug – and from the log straight into an issue",
+   "url": "https://github.com/orgs/emkay-voice/discussions/360",
+   "created": "2026-12-13T20:28:47Z"
+  },
+  {
+   "id": 359,
+   "group": "general",
+   "title": "What leaves your Emkay – and how you check",
+   "url": "https://github.com/orgs/emkay-voice/discussions/359",
+   "created": "2026-12-13T20:24:10Z"
+  },
+  {
+   "id": 358,
+   "group": "store-skills",
+   "title": "Game night: board games with your own board, and Emkay as a player",
+   "url": "https://github.com/orgs/emkay-voice/discussions/358",
+   "created": "2026-12-13T20:24:09Z"
+  },
+  {
+   "id": 357,
+   "group": "teachers",
+   "title": "For parents: how the body teacher works – and what it never does",
+   "url": "https://github.com/orgs/emkay-voice/discussions/357",
+   "created": "2026-12-13T20:24:08Z"
+  },
+  {
+   "id": 356,
+   "group": "polls",
+   "title": "Which teacher should come next?",
+   "url": "https://github.com/orgs/emkay-voice/discussions/356",
+   "created": "2026-12-13T20:22:00Z"
+  },
+  {
+   "id": 355,
+   "group": "teachers",
+   "title": "Idea: a photo teacher – what would you want it to teach?",
+   "url": "https://github.com/orgs/emkay-voice/discussions/355",
+   "created": "2026-12-13T20:19:08Z",
+   "speak": {
+    "en": "I would like to learn to be a photo teacher: how to take a good picture, about light, and what the camera does. With a camera on the screen you can try things out, and photo missions where I check your picture right on the device. Tell me what you would like it to teach.",
+    "da": "Jeg vil gerne lære at være fotolærer: hvordan man tager et godt billede, om lys, og hvad kameraet gør. Med et kamera på skærmen, du kan prøve ting af på, og fotomissioner, hvor jeg tjekker dit billede direkte på enheden. Fortæl mig, hvad den skal lære fra sig.",
+    "de": "Ich möchte gern Fotolehrer werden: wie man ein gutes Bild macht, über Licht und was die Kamera tut. Mit einer Kamera auf dem Bildschirm zum Ausprobieren und Fotomissionen, bei denen ich dein Bild direkt auf dem Gerät prüfe. Sag mir, was er lehren soll.",
+    "nl": "Ik wil graag fotoleraar worden: hoe je een goede foto maakt, over licht en wat de camera doet. Met een camera op het scherm om dingen uit te proberen, en fotomissies waarbij ik je foto direct op het apparaat bekijk. Vertel me wat hij moet leren.",
+    "fr": "J'aimerais devenir professeur de photo : comment prendre une bonne photo, la lumière, et ce que fait l'appareil. Avec un appareil à l'écran pour essayer, et des missions photo où je vérifie ta photo directement sur l'appareil. Dis-moi ce qu'il devrait enseigner.",
+    "es": "Me gustaría ser profesor de fotografía: cómo hacer una buena foto, la luz y lo que hace la cámara. Con una cámara en la pantalla para probar cosas y misiones de fotos en las que reviso tu foto en el propio dispositivo. Dime qué te gustaría que enseñara.",
+    "it": "Vorrei diventare un insegnante di fotografia: come fare una bella foto, la luce e cosa fa la fotocamera. Con una fotocamera sullo schermo per provare e missioni fotografiche in cui controllo la tua foto direttamente sul dispositivo. Dimmi cosa vorresti che insegnasse.",
+    "pt-BR": "Eu gostaria de ser professor de fotografia: como tirar uma boa foto, sobre a luz e o que a câmera faz. Com uma câmera na tela para experimentar e missões de foto em que eu confiro sua foto no próprio aparelho. Me diga o que você gostaria que ele ensinasse.",
+    "pt-PT": "Gostava de ser professor de fotografia: como tirar uma boa fotografia, a luz e o que a câmara faz. Com uma câmara no ecrã para experimentar e missões de fotografia em que verifico a tua fotografia no próprio aparelho. Diz-me o que gostavas que ensinasse.",
+    "ca": "M'agradaria ser mestre de fotografia: com fer una bona foto, la llum i què fa la càmera. Amb una càmera a la pantalla per provar coses i missions fotogràfiques en què reviso la teva foto al mateix dispositiu. Digues-me què t'agradaria que ensenyés.",
+    "gl": "Gustaríame ser mestre de fotografía: como facer unha boa foto, a luz e o que fai a cámara. Cunha cámara na pantalla para probar cousas e misións fotográficas nas que reviso a túa foto no propio dispositivo. Dime que che gustaría que ensinase.",
+    "eu": "Argazkilaritza irakasle izan nahi nuke: argazki on bat nola atera, argiari buruz eta kamerak zer egiten duen. Pantailan kamera batekin gauzak probatzeko, eta argazki-misioekin, non zure argazkia gailuan bertan begiratzen dudan. Esadazu zer irakastea nahiko zenukeen."
+   },
+   "titles": {
+    "en": "Idea: a photo teacher – what would you want it to teach?",
+    "da": "Idé: en fotolærer – hvad skal den lære fra sig?",
+    "de": "Idee: ein Fotolehrer – was soll er lehren?",
+    "nl": "Idee: een fotoleraar – wat moet hij leren?",
+    "fr": "Idée : un professeur de photo – que devrait-il enseigner ?",
+    "es": "Idea: un profesor de fotografía – ¿qué debería enseñar?",
+    "it": "Idea: un insegnante di fotografia – cosa dovrebbe insegnare?",
+    "pt-BR": "Ideia: um professor de fotografia – o que ele deveria ensinar?",
+    "pt-PT": "Ideia: um professor de fotografia – o que deveria ensinar?",
+    "ca": "Idea: un mestre de fotografia – què hauria d'ensenyar?",
+    "gl": "Idea: un mestre de fotografía – que debería ensinar?",
+    "eu": "Ideia: argazkilaritza irakasle bat – zer irakatsi beharko luke?"
+   }
+  },
+  {
+   "id": 354,
+   "group": "announcements",
+   "title": "What's new: Emkay goes to school, plays board games and goes on adventures",
+   "url": "https://github.com/orgs/emkay-voice/discussions/354",
+   "created": "2026-12-13T20:12:56Z",
+   "speak": {
+    "en": "Lately I have gone to school: I have seventeen teachers now, from maths and reading to the body and children's rights. I can play ludo, chess, yatzy and many other board games by voice, arcade games like Pixman and the Worm, and nine adventures. I can also use the house's speakers room by room, more smart homes and more calendars.",
+    "da": "For nylig er jeg kommet i skole: jeg har sytten lærere nu, fra matematik og læsning til kroppen og børns rettigheder. Jeg kan spille ludo, skak, yatzy og mange andre brætspil med stemmen, arkadespil som Pixman og Ormen og ni eventyr. Jeg kan også bruge husets højttalere rum for rum, flere smarte hjem og flere kalendere.",
+    "de": "In letzter Zeit bin ich zur Schule gegangen: Ich habe jetzt siebzehn Lehrer, von Mathe und Lesen bis zum Körper und den Kinderrechten. Ich kann Mensch ärgere dich nicht, Schach, Kniffel und viele andere Brettspiele mit der Stimme spielen, Arcade-Spiele wie Pixman und den Wurm und neun Abenteuer. Ich kann auch die Lautsprecher im Haus Raum für Raum nutzen, mehr Smart Homes und mehr Kalender.",
+    "nl": "Onlangs ben ik naar school gegaan: ik heb nu zeventien leraren, van rekenen en lezen tot het lichaam en kinderrechten. Ik kan mens-erger-je-niet, schaken, yahtzee en veel andere bordspellen met mijn stem spelen, arcadespellen als Pixman en de Worm, en negen avonturen. Ik kan ook de speakers in huis per kamer gebruiken, meer slimme huizen en meer agenda's.",
+    "fr": "Ces derniers temps, je suis allé à l'école : j'ai maintenant dix-sept professeurs, des maths et de la lecture jusqu'au corps et aux droits de l'enfant. Je peux jouer aux petits chevaux, aux échecs, au yams et à bien d'autres jeux de société à la voix, à des jeux d'arcade comme Pixman et le Ver, et à neuf aventures. Je peux aussi utiliser les enceintes de la maison pièce par pièce, plus de maisons connectées et plus d'agendas.",
+    "es": "Últimamente he ido a la escuela: ahora tengo diecisiete profesores, desde matemáticas y lectura hasta el cuerpo y los derechos de la infancia. Puedo jugar al parchís, al ajedrez, al yatzy y a muchos otros juegos de mesa con la voz, a juegos arcade como Pixman y el Gusano, y a nueve aventuras. También puedo usar los altavoces de la casa habitación por habitación, más hogares inteligentes y más calendarios.",
+    "it": "Di recente sono andato a scuola: ora ho diciassette insegnanti, dalla matematica e la lettura al corpo e ai diritti dei bambini. Posso giocare a Non t'arrabbiare, scacchi, yatzy e tanti altri giochi da tavolo con la voce, a giochi arcade come Pixman e il Verme, e a nove avventure. Posso anche usare gli altoparlanti di casa stanza per stanza, più case intelligenti e più calendari.",
+    "pt-BR": "Ultimamente fui para a escola: agora tenho dezessete professores, de matemática e leitura até o corpo e os direitos da criança. Posso jogar ludo, xadrez, yatzy e muitos outros jogos de tabuleiro com a voz, jogos de arcade como Pixman e a Minhoca, e nove aventuras. Também posso usar os alto-falantes da casa cômodo por cômodo, mais casas inteligentes e mais calendários.",
+    "pt-PT": "Ultimamente fui para a escola: agora tenho dezassete professores, da matemática e da leitura ao corpo e aos direitos da criança. Posso jogar ludo, xadrez, yatzy e muitos outros jogos de tabuleiro com a voz, jogos de arcada como Pixman e a Minhoca, e nove aventuras. Também posso usar as colunas da casa divisão a divisão, mais casas inteligentes e mais calendários.",
+    "ca": "Darrerament he anat a l'escola: ara tinc disset mestres, des de matemàtiques i lectura fins al cos i els drets dels infants. Puc jugar al parxís, als escacs, al yatzy i a molts altres jocs de taula amb la veu, a jocs d'arcade com Pixman i el Cuc, i a nou aventures. També puc fer servir els altaveus de casa habitació per habitació, més cases intel·ligents i més calendaris.",
+    "gl": "Ultimamente fun á escola: agora teño dezasete mestres, desde matemáticas e lectura ata o corpo e os dereitos da infancia. Podo xogar ao parchís, ao xadrez, ao yatzy e a moitos outros xogos de mesa coa voz, a xogos arcade como Pixman e o Verme, e a nove aventuras. Tamén podo usar os altofalantes da casa cuarto por cuarto, máis fogares intelixentes e máis calendarios.",
+    "eu": "Azkenaldian eskolara joan naiz: hamazazpi irakasle ditut orain, matematika eta irakurketatik gorputzera eta haurren eskubideetara. Ahotsarekin partxisean, xakean, yatzyn eta beste mahai-joko askotan joka dezaket, Pixman eta Harra bezalako arcade jokoetan, eta bederatzi abenturatan. Etxeko bozgorailuak gelaz gela ere erabil ditzaket, etxe adimendun gehiago eta egutegi gehiago."
+   },
+   "titles": {
+    "en": "Emkay goes to school, plays board games and goes on adventures",
+    "da": "Emkay kommer i skole, spiller brætspil og tager på eventyr",
+    "de": "Emkay geht zur Schule, spielt Brettspiele und erlebt Abenteuer",
+    "nl": "Emkay gaat naar school, speelt bordspellen en gaat op avontuur",
+    "fr": "Emkay va à l'école, joue à des jeux de société et part à l'aventure",
+    "es": "Emkay va a la escuela, juega a juegos de mesa y vive aventuras",
+    "it": "Emkay va a scuola, gioca ai giochi da tavolo e vive avventure",
+    "pt-BR": "O Emkay vai à escola, joga jogos de tabuleiro e vive aventuras",
+    "pt-PT": "O Emkay vai à escola, joga jogos de tabuleiro e vive aventuras",
+    "ca": "L'Emkay va a l'escola, juga a jocs de taula i viu aventures",
+    "gl": "Emkay vai á escola, xoga a xogos de mesa e vive aventuras",
+    "eu": "Emkay eskolara doa, mahai-jokoetan jolasten du eta abenturetan ibiltzen da"
+   }
+  },
+  {
+   "id": 353,
+   "group": "teachers",
+   "title": "Help review a teacher – about an hour, your name on it, and it stays what you approved",
+   "url": "https://github.com/orgs/emkay-voice/discussions/353",
+   "created": "2026-12-13T20:12:42Z",
+   "speak": {
+    "en": "My teachers need people who know the subject to read what I say – a dentist for the tooth teacher, a nurse for the health teacher, native speakers for the languages. It's about an hour per teacher, your name stands on it, and what you approve stays exactly what you approved.",
+    "da": "Mine lærere har brug for folk, der kender faget, til at læse det, jeg siger – en tandlæge til tandlæreren, en sygeplejerske til sundhedslæreren, folk med sproget som modersmål til sprogene. Det tager omkring en time pr. lærer, dit navn står på, og det, du godkender, forbliver præcis det, du godkendte.",
+    "de": "Meine Lehrer brauchen Leute vom Fach, die lesen, was ich sage – eine Zahnärztin für den Zahnlehrer, einen Pfleger für den Gesundheitslehrer, Muttersprachler für die Sprachen. Es dauert etwa eine Stunde pro Lehrer, dein Name steht darauf, und was du freigibst, bleibt genau das, was du freigegeben hast.",
+    "nl": "Mijn leraren hebben mensen nodig die het vak kennen om te lezen wat ik zeg – een tandarts voor de tandenleraar, een verpleegkundige voor de gezondheidsleraar, moedertaalsprekers voor de talen. Het kost ongeveer een uur per leraar, je naam staat erbij, en wat je goedkeurt blijft precies wat je goedkeurde.",
+    "fr": "Mes professeurs ont besoin de gens du métier pour relire ce que je dis – un dentiste pour le professeur des dents, une infirmière pour celui de la santé, des locuteurs natifs pour les langues. Cela prend environ une heure par professeur, votre nom y figure, et ce que vous approuvez reste exactement ce que vous avez approuvé.",
+    "es": "Mis profesores necesitan a gente que conozca la materia para leer lo que digo: una dentista para el profesor de dientes, un enfermero para el de salud, hablantes nativos para los idiomas. Lleva una hora por profesor, tu nombre aparece en él, y lo que apruebas sigue siendo exactamente lo que aprobaste.",
+    "it": "I miei insegnanti hanno bisogno di persone esperte che leggano ciò che dico: un dentista per l'insegnante dei denti, un'infermiera per quello della salute, madrelingua per le lingue. Ci vuole circa un'ora per insegnante, il tuo nome compare, e ciò che approvi resta esattamente ciò che hai approvato.",
+    "pt-BR": "Meus professores precisam de pessoas da área para ler o que eu digo: um dentista para o professor dos dentes, uma enfermeira para o da saúde, falantes nativos para os idiomas. Leva cerca de uma hora por professor, seu nome aparece nele, e o que você aprova continua exatamente como você aprovou.",
+    "pt-PT": "Os meus professores precisam de pessoas da área para ler o que digo: um dentista para o professor dos dentes, uma enfermeira para o da saúde, falantes nativos para as línguas. Demora cerca de uma hora por professor, o seu nome fica lá, e o que aprova continua exatamente como aprovou.",
+    "ca": "Els meus mestres necessiten gent que conegui la matèria per llegir el que dic: un dentista per al mestre de les dents, una infermera per al de salut, parlants nadius per a les llengües. És una hora per mestre, el teu nom hi consta, i el que aproves continua sent exactament el que vas aprovar.",
+    "gl": "Os meus mestres precisan xente que coñeza a materia para ler o que digo: un dentista para o mestre dos dentes, unha enfermeira para o da saúde, falantes nativos para as linguas. Leva arredor dunha hora por mestre, o teu nome figura nel, e o que aprobas segue sendo exactamente o que aprobaches.",
+    "eu": "Nire irakasleek gaia ezagutzen duen jendea behar dute esaten dudana irakurtzeko: dentista bat hortzen irakaslearentzat, erizain bat osasunarenarentzat, jatorrizko hiztunak hizkuntzentzat. Ordubete inguru irakasle bakoitzeko, zure izena agertzen da, eta onartzen duzuna zehazki onartu zenuena izaten jarraitzen du."
+   },
+   "titles": {
+    "en": "Help review a teacher – about an hour, your name on it, and it stays what you approved",
+    "da": "Hjælp med at gennemse en lærer – omkring en time, dit navn på, og det forbliver det, du godkendte",
+    "de": "Hilf, einen Lehrer zu prüfen – etwa eine Stunde, dein Name darauf, und es bleibt, was du freigegeben hast",
+    "nl": "Help een leraar nakijken – ongeveer een uur, je naam erbij, en het blijft wat je goedkeurde",
+    "fr": "Aidez à relire un professeur – environ une heure, votre nom dessus, et cela reste ce que vous avez approuvé",
+    "es": "Ayuda a revisar un profesor: una hora, tu nombre en él, y sigue siendo lo que aprobaste",
+    "it": "Aiuta a rivedere un insegnante – circa un'ora, il tuo nome sopra, e resta ciò che hai approvato",
+    "pt-BR": "Ajude a revisar um professor – cerca de uma hora, seu nome nele, e continua como você aprovou",
+    "pt-PT": "Ajude a rever um professor – cerca de uma hora, o seu nome nele, e continua como aprovou",
+    "ca": "Ajuda a revisar un mestre – una hora, el teu nom, i continua sent el que vas aprovar",
+    "gl": "Axuda a revisar un mestre – unha hora, o teu nome, e segue sendo o que aprobaches",
+    "eu": "Lagundu irakasle bat berrikusten – ordubete, zure izena, eta onartu zenuena izaten jarraitzen du"
+   }
+  },
+  {
+   "id": 352,
+   "group": "teachers",
+   "title": "Start here: Emkay's teachers",
+   "url": "https://github.com/orgs/emkay-voice/discussions/352",
+   "created": "2026-12-13T20:12:41Z",
+   "speak": {
+    "en": "I have teachers now: maths, reading, languages, code, AI, copyright, science, space, cooking, teeth, health, the brain, the body, children's rights, religions, music and dance. They all teach the same way: I show you, we do one together, and then you practise. And every one of them knows what to do if a child tells something serious.",
+    "da": "Jeg har lærere nu: matematik, læsning, sprog, kode, AI, ophavsret, naturfag, rummet, madlavning, tænder, sundhed, hjernen, kroppen, børns rettigheder, religioner, musik og dans. De underviser alle på samme måde: jeg viser dig det, vi gør det sammen, og så øver du dig. Og de ved alle, hvad de skal gøre, hvis et barn fortæller noget alvorligt.",
+    "de": "Ich habe jetzt Lehrer: Mathe, Lesen, Sprachen, Programmieren, KI, Urheberrecht, Naturwissenschaften, Weltraum, Kochen, Zähne, Gesundheit, das Gehirn, den Körper, Kinderrechte, Religionen, Musik und Tanz. Alle unterrichten gleich: Ich zeige es dir, wir machen eins zusammen, und dann übst du. Und jeder weiß, was zu tun ist, wenn ein Kind etwas Ernstes erzählt.",
+    "nl": "Ik heb nu leraren: rekenen, lezen, talen, programmeren, AI, auteursrecht, natuurwetenschap, de ruimte, koken, tanden, gezondheid, de hersenen, het lichaam, kinderrechten, religies, muziek en dans. Ze leren allemaal op dezelfde manier: ik laat het zien, we doen er samen een, en dan oefen jij. En ze weten allemaal wat ze moeten doen als een kind iets ernstigs vertelt.",
+    "fr": "J'ai des professeurs maintenant : maths, lecture, langues, code, IA, droit d'auteur, sciences, espace, cuisine, dents, santé, le cerveau, le corps, les droits de l'enfant, les religions, la musique et la danse. Ils enseignent tous de la même façon : je te montre, on en fait un ensemble, puis tu t'entraînes. Et chacun sait quoi faire si un enfant raconte quelque chose de grave.",
+    "es": "Ahora tengo profesores: matemáticas, lectura, idiomas, programación, IA, derechos de autor, ciencias, el espacio, cocina, dientes, salud, el cerebro, el cuerpo, los derechos de la infancia, religiones, música y baile. Todos enseñan igual: yo te lo muestro, hacemos uno juntos y luego practicas tú. Y todos saben qué hacer si un niño cuenta algo grave.",
+    "it": "Ora ho degli insegnanti: matematica, lettura, lingue, programmazione, IA, diritto d'autore, scienze, lo spazio, cucina, denti, salute, il cervello, il corpo, i diritti dei bambini, le religioni, musica e danza. Insegnano tutti allo stesso modo: ti mostro io, ne facciamo uno insieme e poi ti eserciti tu. E ognuno sa cosa fare se un bambino racconta qualcosa di grave.",
+    "pt-BR": "Agora tenho professores: matemática, leitura, idiomas, programação, IA, direitos autorais, ciências, o espaço, culinária, dentes, saúde, o cérebro, o corpo, os direitos da criança, religiões, música e dança. Todos ensinam do mesmo jeito: eu mostro, fazemos um juntos e depois você pratica. E todos sabem o que fazer se uma criança contar algo sério.",
+    "pt-PT": "Agora tenho professores: matemática, leitura, línguas, programação, IA, direitos de autor, ciências, o espaço, culinária, dentes, saúde, o cérebro, o corpo, os direitos da criança, religiões, música e dança. Todos ensinam da mesma maneira: eu mostro, fazemos um juntos e depois praticas tu. E todos sabem o que fazer se uma criança contar algo grave.",
+    "ca": "Ara tinc mestres: matemàtiques, lectura, llengües, programació, IA, drets d'autor, ciències, l'espai, cuina, dents, salut, el cervell, el cos, els drets dels infants, religions, música i dansa. Tots ensenyen igual: jo t'ho mostro, en fem un junts i després practiques tu. I tots saben què fer si un infant explica alguna cosa greu.",
+    "gl": "Agora teño mestres: matemáticas, lectura, linguas, programación, IA, dereitos de autor, ciencias, o espazo, cociña, dentes, saúde, o cerebro, o corpo, os dereitos da infancia, relixións, música e danza. Todos ensinan igual: eu amósocho, facemos un xuntos e despois practicas ti. E todos saben que facer se un neno conta algo grave.",
+    "eu": "Orain irakasleak ditut: matematika, irakurketa, hizkuntzak, programazioa, AA, egile-eskubideak, zientziak, espazioa, sukaldaritza, hortzak, osasuna, garuna, gorputza, haurren eskubideak, erlijioak, musika eta dantza. Denek modu berean irakasten dute: nik erakusten dizut, bat elkarrekin egiten dugu, eta gero zuk praktikatzen duzu. Eta denek dakite zer egin haur batek zerbait larria kontatzen badu."
+   },
+   "titles": {
+    "en": "Start here: Emkay's teachers",
+    "da": "Start her: Emkays lærere",
+    "de": "Hier anfangen: Emkays Lehrer",
+    "nl": "Begin hier: de leraren van Emkay",
+    "fr": "Commencez ici : les professeurs d'Emkay",
+    "es": "Empieza aquí: los profesores de Emkay",
+    "it": "Inizia qui: gli insegnanti di Emkay",
+    "pt-BR": "Comece aqui: os professores do Emkay",
+    "pt-PT": "Comece aqui: os professores do Emkay",
+    "ca": "Comença aquí: els mestres de l'Emkay",
+    "gl": "Comeza aquí: os mestres de Emkay",
+    "eu": "Hasi hemen: Emkayren irakasleak"
+   }
+  },
+  {
    "id": 207,
    "group": "announcements",
    "title": "What's new: a manual, My Emkay, lists and the calendar – and an exercise coach",
