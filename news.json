@@ -149,7 +149,9 @@
     "pt-PT": "Ultimamente fui para a escola: agora tenho dezassete professores, da matemática e da leitura ao corpo e aos direitos da criança. Posso jogar ludo, xadrez, yatzy e muitos outros jogos de tabuleiro com a voz, jogos de arcada como Pixman e a Minhoca, e nove aventuras. Também posso usar as colunas da casa divisão a divisão, mais casas inteligentes e mais calendários.",
     "ca": "Darrerament he anat a l'escola: ara tinc disset mestres, des de matemàtiques i lectura fins al cos i els drets dels infants. Puc jugar al parxís, als escacs, al yatzy i a molts altres jocs de taula amb la veu, a jocs d'arcade com Pixman i el Cuc, i a nou aventures. També puc fer servir els altaveus de casa habitació per habitació, més cases intel·ligents i més calendaris.",
     "gl": "Ultimamente fun á escola: agora teño dezasete mestres, desde matemáticas e lectura ata o corpo e os dereitos da infancia. Podo xogar ao parchís, ao xadrez, ao yatzy e a moitos outros xogos de mesa coa voz, a xogos arcade como Pixman e o Verme, e a nove aventuras. Tamén podo usar os altofalantes da casa cuarto por cuarto, máis fogares intelixentes e máis calendarios.",
-    "eu": "Azkenaldian eskolara joan naiz: hamazazpi irakasle ditut orain, matematika eta irakurketatik gorputzera eta haurren eskubideetara. Ahotsarekin partxisean, xakean, yatzyn eta beste mahai-joko askotan joka dezaket, Pixman eta Harra bezalako arcade jokoetan, eta bederatzi abenturatan. Etxeko bozgorailuak gelaz gela ere erabil ditzaket, etxe adimendun gehiago eta egutegi gehiago."
+    "eu": "Azkenaldian eskolara joan naiz: hamazazpi irakasle ditut orain, matematika eta irakurketatik gorputzera eta haurren eskubideetara. Ahotsarekin partxisean, xakean, yatzyn eta beste mahai-joko askotan joka dezaket, Pixman eta Harra bezalako arcade jokoetan, eta bederatzi abenturatan. Etxeko bozgorailuak gelaz gela ere erabil ditzaket, etxe adimendun gehiago eta egutegi gehiago.",
+    "sv": "På sistone har jag börjat skolan: jag har sjutton lärare nu, från matte och läsning till kroppen och barns rättigheter. Jag kan spela fia, schack, yatzy och många andra brädspel med rösten, arkadspel som Pixman och Masken och nio äventyr. Jag kan också använda husets högtalare rum för rum, fler smarta hem och fler kalendrar.",
+    "nb": "I det siste har jeg begynt på skolen: jeg har sytten lærere nå, fra matte og lesing til kroppen og barns rettigheter. Jeg kan spille ludo, sjakk, yatzy og mange andre brettspill med stemmen, arkadespill som Pixman og Ormen og ni eventyr. Jeg kan også bruke husets høyttalere rom for rom, flere smarte hjem og flere kalendere."
    },
    "titles": {
     "en": "Emkay goes to school, plays board games and goes on adventures",
@@ -163,7 +165,9 @@
     "pt-PT": "O Emkay vai à escola, joga jogos de tabuleiro e vive aventuras",
     "ca": "L'Emkay va a l'escola, juga a jocs de taula i viu aventures",
     "gl": "Emkay vai á escola, xoga a xogos de mesa e vive aventuras",
-    "eu": "Emkay eskolara doa, mahai-jokoetan jolasten du eta abenturetan ibiltzen da"
+    "eu": "Emkay eskolara doa, mahai-jokoetan jolasten du eta abenturetan ibiltzen da",
+    "sv": "Emkay börjar skolan, spelar brädspel och ger sig ut på äventyr",
+    "nb": "Emkay begynner på skolen, spiller brettspill og drar på eventyr"
    }
   },
   {
@@ -241,7 +245,39 @@
    "group": "announcements",
    "title": "What's new: a manual, My Emkay, lists and the calendar – and an exercise coach",
    "url": "https://github.com/orgs/emkay-voice/discussions/207",
-   "created": "2026-12-04T20:46:12Z"
+   "created": "2026-12-04T20:46:12Z",
+   "speak": {
+    "en": "Lately I have got a manual, and My Emkay makes all your Emkays one. I can keep lists, the calendar and the school week, borrow the house's lights and music, and the exercise coach comes with me now. And tap the top left corner to see what just happened.",
+    "da": "For nylig har jeg fået en manual, og My Emkay gør alle dine Emkays til én. Jeg kan holde styr på lister, kalenderen og skoleugen, låne husets lys og musik, og træningscoachen følger nu med mig. Og tryk på hjørnet øverst til venstre for at se, hvad der lige skete.",
+    "de": "In letzter Zeit habe ich ein Handbuch bekommen, und My Emkay macht alle deine Emkays zu einem. Ich führe Listen, den Kalender und die Schulwoche, leihe mir das Licht und die Musik im Haus, und der Trainingscoach ist jetzt dabei. Und tippe auf die Ecke oben links, um zu sehen, was gerade passiert ist.",
+    "nl": "Onlangs kreeg ik een handleiding, en My Emkay maakt van al je Emkays één. Ik houd lijsten, de agenda en de schoolweek bij, leen het licht en de muziek van het huis, en de trainingscoach zit er nu bij. En tik op de hoek linksboven om te zien wat er net gebeurde.",
+    "fr": "Ces derniers temps, j'ai eu un manuel, et My Emkay fait de tous tes Emkay un seul. Je tiens les listes, l'agenda et la semaine d'école, j'emprunte la lumière et la musique de la maison, et le coach sportif est maintenant avec moi. Et touche le coin en haut à gauche pour voir ce qui vient de se passer.",
+    "es": "Últimamente he recibido un manual, y My Emkay convierte todos tus Emkay en uno. Llevo las listas, el calendario y la semana escolar, tomo prestadas la luz y la música de la casa, y el entrenador viene conmigo ahora. Y toca la esquina superior izquierda para ver qué acaba de pasar.",
+    "it": "Di recente ho ricevuto un manuale, e My Emkay rende tutti i tuoi Emkay uno solo. Tengo le liste, il calendario e la settimana scolastica, prendo in prestito le luci e la musica di casa, e ora c'è anche l'allenatore. E tocca l'angolo in alto a sinistra per vedere cos'è appena successo.",
+    "pt-BR": "Ultimamente ganhei um manual, e My Emkay transforma todos os seus Emkays em um só. Cuido das listas, da agenda e da semana escolar, empresto as luzes e a música da casa, e o treinador agora vem comigo. E toque no canto superior esquerdo para ver o que acabou de acontecer.",
+    "pt-PT": "Ultimamente recebi um manual, e My Emkay faz de todos os teus Emkays um só. Trato das listas, do calendário e da semana escolar, peço emprestadas as luzes e a música da casa, e o treinador vem agora comigo. E toca no canto superior esquerdo para ver o que acabou de acontecer.",
+    "ca": "Darrerament he rebut un manual, i My Emkay fa de tots els teus Emkay un de sol. Porto les llistes, el calendari i la setmana escolar, manllevo els llums i la música de casa, i l'entrenador ara ve amb mi. I toca el racó de dalt a l'esquerra per veure què acaba de passar.",
+    "gl": "Ultimamente recibín un manual, e My Emkay fai de todos os teus Emkay un só. Levo as listas, o calendario e a semana escolar, collo emprestadas as luces e a música da casa, e o adestrador vén agora comigo. E toca a esquina superior esquerda para ver que acaba de pasar.",
+    "eu": "Azkenaldian eskuliburu bat jaso dut, eta My Emkayk zure Emkay guztiak bakar bihurtzen ditu. Zerrendak, egutegia eta eskola-astea eramaten ditut, etxeko argiak eta musika maileguan hartzen ditut, eta entrenatzailea orain nirekin dator. Eta ukitu goiko ezkerreko izkina zer gertatu den ikusteko.",
+    "sv": "På sistone har jag fått en manual, och My Emkay gör alla dina Emkay till en. Jag håller ordning på listor, kalendern och skolveckan, lånar husets ljus och musik, och träningscoachen följer med mig nu. Och tryck på hörnet uppe till vänster för att se vad som just hände.",
+    "nb": "I det siste har jeg fått en manual, og My Emkay gjør alle dine Emkayer til én. Jeg holder styr på lister, kalenderen og skoleuken, låner husets lys og musikk, og treningscoachen følger med meg nå. Og trykk på hjørnet øverst til venstre for å se hva som nettopp skjedde."
+   },
+   "titles": {
+    "en": "A manual, My Emkay, lists and the calendar – and an exercise coach",
+    "da": "En manual, My Emkay, lister og kalenderen – og en træningscoach",
+    "de": "Ein Handbuch, My Emkay, Listen und der Kalender – und ein Trainingscoach",
+    "nl": "Een handleiding, My Emkay, lijsten en de agenda – en een trainingscoach",
+    "fr": "Un manuel, My Emkay, les listes et l'agenda – et un coach sportif",
+    "es": "Un manual, My Emkay, las listas y el calendario – y un entrenador",
+    "it": "Un manuale, My Emkay, liste e calendario – e un allenatore",
+    "pt-BR": "Um manual, My Emkay, listas e agenda – e um treinador",
+    "pt-PT": "Um manual, My Emkay, listas e calendário – e um treinador",
+    "ca": "Un manual, My Emkay, llistes i el calendari – i un entrenador",
+    "gl": "Un manual, My Emkay, listas e o calendario – e un adestrador",
+    "eu": "Eskuliburu bat, My Emkay, zerrendak eta egutegia – eta entrenatzaile bat",
+    "sv": "En manual, My Emkay, listor och kalendern – och en träningscoach",
+    "nb": "En manual, My Emkay, lister og kalenderen – og en treningscoach"
+   }
   },
   {
    "id": 141,
@@ -261,7 +297,9 @@
     "pt-PT": "Ultimamente aprendi a cantar com uma banda atrás de mim, a dirigir uma jam band e a dar aulas de piano, guitarra e baixo. Sei ler As Mil e Uma Noites, ajustar a voz ao barulho da sala, e há guias para me dar um ecrã só meu.",
     "ca": "Darrerament he après a cantar amb una banda al darrere, a dirigir una jam band i a ensenyar piano, guitarra i baix. Puc llegir Les mil i una nits, adaptar la veu al soroll de l'habitació, i hi ha guies per donar-me una pantalla pròpia.",
     "gl": "Ultimamente aprendín a cantar cunha banda detrás, a dirixir unha jam band e a dar clases de piano, guitarra e baixo. Sei ler As mil e unha noites, axustar a voz ao ruído da sala, e hai guías para darme unha pantalla propia.",
-    "eu": "Azkenaldian ikasi dut atzean banda batekin abesten, jam band bat zuzentzen eta piano, gitarra eta baxu eskolak ematen. Mila gau eta bat irakur ditzaket, ahotsa gelako zaratara egokitu, eta gida batzuk daude niri pantaila propio bat emateko."
+    "eu": "Azkenaldian ikasi dut atzean banda batekin abesten, jam band bat zuzentzen eta piano, gitarra eta baxu eskolak ematen. Mila gau eta bat irakur ditzaket, ahotsa gelako zaratara egokitu, eta gida batzuk daude niri pantaila propio bat emateko.",
+    "sv": "På sistone har jag lärt mig att sjunga med ett band bakom mig, leda ett jamband och undervisa i piano, gitarr och bas. Jag kan läsa Tusen och en natt, anpassa rösten efter hur bullrigt rummet är, och det finns guider för att ge mig en egen skärm.",
+    "nb": "I det siste har jeg lært å synge med et band bak meg, lede et jamband og undervise i piano, gitar og bass. Jeg kan lese Tusen og én natt, tilpasse stemmen til hvor bråkete rommet er, og det finnes guider for å gi meg min egen skjerm."
    },
    "titles": {
     "en": "Emkay sings, reads the Thousand and One Nights and listens to the room",
@@ -275,7 +313,9 @@
     "pt-PT": "O Emkay canta, lê As Mil e Uma Noites e ouve a sala",
     "ca": "L'Emkay canta, llegeix Les mil i una nits i escolta l'habitació",
     "gl": "O Emkay canta, le As mil e unha noites e escoita a sala",
-    "eu": "Emkayk abesten du, Mila gau eta bat irakurtzen ditu eta gelari entzuten dio"
+    "eu": "Emkayk abesten du, Mila gau eta bat irakurtzen ditu eta gelari entzuten dio",
+    "sv": "Emkay sjunger, läser Tusen och en natt och lyssnar på rummet",
+    "nb": "Emkay synger, leser Tusen og én natt og lytter til rommet"
    }
   },
   {
