@@ -192,7 +192,15 @@ const store = () => STORE ??= fetch("https://store.emkay.ai/data/skills.json")
   .then((r) => (r.ok ? r.json() : [])).catch(() => [])
   .then((l) => Object.fromEntries(l.map((e) => [e.package, e])));
 const NEEDED = { "ovos-teacher-core": "m_needed_teachers" };
-function skillLine(pkg, s) {
+function skillLine(spec, s) {
+  // a version (ovos-skill-yatzy==0.4.2) or straight from GitHub (github:owner/repo@ref), emkay#344
+  const gh = /^github:([^/]+)\/([^@]+)(?:@(.+))?$/.exec(spec);
+  const [, name0, op, ver] = /^([^=<>!~]+)(==|>=|<=|~=|!=|<|>)?(.*)$/.exec(gh ? gh[2] : spec);
+  const pkg = name0.toLowerCase();
+  const pinned = gh ? `GitHub ${gh[1]}/${gh[2]}${gh[3] ? " @ " + gh[3] : ""}` : op ? `${op === "==" ? "" : op}${ver}` : "";
+  return skillLineOf(pkg, s, pinned);
+}
+function skillLineOf(pkg, s, pinned) {
   const e = s[pkg];
   const want = (EMKAY_LANG[lang] || "en-US").toLowerCase();
   const tx = e?.texts || {};
@@ -201,7 +209,8 @@ function skillLine(pkg, s) {
   const gh = /github\.com\/([^/]+)\/([^/#?]+)/.exec(e?.source || "");
   const id = e?.kind === "skill" && gh ? `${gh[2]}.${gh[1].toLowerCase()}` : pkg;
   const why = NEEDED[pkg] ? ` <span class="by">– ${esc(t(NEEDED[pkg]))}</span>` : "";
-  return `<li>${esc(name || pkg.replace(/^ovos-/, "").replace(/-/g, " "))}${why} <code>${esc(id)}</code></li>`;
+  const pin = pinned ? ` <span class="by">– ${esc(pinned)}</span>` : "";
+  return `<li>${esc(name || pkg.replace(/^ovos-/, "").replace(/-/g, " "))}${why}${pin} <code>${esc(id)}</code></li>`;
 }
 function plain(p, s) {
   const what = [];
@@ -211,6 +220,7 @@ function plain(p, s) {
   what.push(t(p.persist === "never" ? "m_never" : "m_once"));
   if (p.idle_reset) what.push(t("m_idle", { min: Math.round(p.idle_reset / 60) || 1 }));
   if (p.lock || p.persist === "never") what.push(t("m_locked"));
+  if (p.emkay) what.push(t("m_emkay", { version: p.emkay }));
   if (p.terminal) what.push(t("m_terminal"));
   const scripts = Object.keys(p.scripts || {});
   if (scripts.length) what.push(t("m_scripts", { list: scripts.map((x) => `~/scripts/${x}`).join(", ") }));
