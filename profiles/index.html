@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Try Emkay – ready-made profiles</title>
+<meta name="description" content="Ready-made Emkays for a purpose: demos for the family, kids and grown-ups, the teachers at different ages, profiles for testers and reviewers, and kiosks for a public place.">
+<meta name="theme-color" content="#05070a">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<!--
+  Ready-made profiles on emkay.ai (emkay.ai/profiles/, emkay-voice/emkay#327):
+  the profiles in emkay-voice/emkay's web/setups/ as cards, grouped, each with
+  Start (app.emkay.ai/?setup=<id>&lang=<the page's language>) and a QR code
+  (?setup=<id> only: the device it is scanned on uses its own language).
+
+  The list comes from app.emkay.ai/setups/index.json, so a new profile shows
+  here as soon as Emkay is released with it. Its name and description are
+  translated here (texts.js, p_<id>_n / p_<id>_d) and fall back to the file's
+  English. The QR codes in qr/ are made by tools/profile_qr.py.
+
+  Built like kiosk/: the same look, language picker and remembered language.
+-->
+<style>
+  :root { --bg: #05070a; --card: #141b24; --ink: #fff; --muted: #8a96a8; --line: #232c38;
+          --accent: #22a7f0; --accent-strong: #1478c8; --soft: #c7d0dc; --code: #0c1118; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); }
+  code { background: var(--code); padding: 1px 6px; border-radius: 6px; font-size: .9em; }
+  main { max-width: 1040px; margin: 0 auto; padding: 0 22px 60px; }
+  .top { display: flex; justify-content: space-between; align-items: center; padding-top: 14px; }
+  .top a { color: var(--soft); text-decoration: none; font-size: 15px; }
+  .top select { background: var(--card); color: var(--soft); border: 1px solid var(--line);
+                border-radius: 20px; padding: 6px 12px; font: inherit; font-size: 14px; }
+  header { padding: 34px 0 6px; }
+  h1 { font-weight: 300; letter-spacing: .3em; font-size: 42px; margin: 0; }
+  h1 small { display: block; letter-spacing: .55em; font-size: 15px; color: var(--muted); margin-top: 6px; }
+  .tag { color: var(--soft); margin: 16px 0 12px; font-size: 20px; line-height: 1.45; max-width: 760px; }
+  .note { background: #0f2230; border: 1px solid #1c4560; border-radius: 14px; padding: 12px 16px; color: var(--soft); max-width: 760px; }
+  h2 { font-weight: 500; font-size: 24px; margin: 44px 0 8px; }
+  .lead { color: var(--soft); margin: 0 0 16px; max-width: 820px; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .p { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px;
+       display: flex; flex-direction: column; gap: 8px; }
+  .p .icon { font-size: 30px; line-height: 1; }
+  .p h3 { margin: 0; font-size: 18px; }
+  .p .d { margin: 0; color: var(--soft); font-size: 15px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 5px; }
+  .chip { font-size: 12px; color: var(--soft); background: #1b2430; border-radius: 10px; padding: 2px 8px; }
+  .chip.k { color: #ffd479; background: #2a2210; }
+  .row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 6px; }
+  .open { display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
+          padding: 9px 22px; border-radius: 40px; font-size: 16px; }
+  .open:hover { background: var(--accent-strong); }
+  .qr { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 12px; text-align: right; }
+  .qr img { width: 76px; height: 76px; background: #fff; border-radius: 8px; padding: 4px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 6px 22px; }
+  .fail { color: #ff8a8a; }
+  footer { color: var(--muted); font-size: 14px; text-align: center; margin-top: 56px; }
+  @media (max-width: 900px) { .cards { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 600px) { .cards { grid-template-columns: 1fr; } .qr img { width: 64px; height: 64px; } }
+</style>
+</head>
+<body>
+<main>
+<div class="top">
+  <a href="../" data-t="back"></a>
+  <select id="lang" aria-label="Language"></select>
+</div>
+
+<header>
+  <h1>EMKAY<small>PROFILES</small></h1>
+  <p class="tag" data-t="tag"></p>
+  <p class="note" data-t="note"></p>
+</header>
+
+<div id="groups"></div>
+<p id="fail" class="fail" data-t="load_fail" hidden></p>
+
+<h2 data-t="own_h"></h2>
+<div class="card">
+  <p data-t="own_p1"></p>
+  <p data-t="own_p2"></p>
+  <p><a href="../manual/16-profiles.html" data-t="own_link"></a> ·
+     <a href="../kiosk/" data-t="kiosk_link"></a></p>
+</div>
+
+<footer>
+  <p><a href="https://github.com/emkay-voice/emkay/tree/main/web/setups">web/setups on GitHub</a> ·
+     <a href="../">emkay.ai</a> ·
+     <a href="https://openvoiceos.org">OpenVoiceOS</a></p>
+  <p data-t="f_note"></p>
+</footer>
+</main>
+
+<script src="texts.js"></script>
+<script>
+// The page's language, as on the front page: ?lang=, then the one picked
+// before (shared with the front page), then the browser's; English as fallback.
+const LANGS = Object.keys(TEXTS);
+function pickLang() {
+  const q = new URLSearchParams(location.search).get("lang");
+  let saved = null;
+  try { saved = localStorage.getItem("emkay-site-lang"); } catch {}
+  for (const want of [q, saved, ...(navigator.languages || [navigator.language])]) {
+    if (!want) continue;
+    const w = want.toLowerCase().replace(/^(no|nn)(?=-|$)/, "nb");
+    const hit = LANGS.find((l) => l.toLowerCase() === w) || LANGS.find((l) => l.split("-")[0].toLowerCase() === w.split("-")[0]);
+    if (hit) return hit;
+  }
+  return "en";
+}
+let lang = pickLang();
+const t = (key, vars = {}) => String(TEXTS[lang][key] ?? TEXTS.en[key] ?? "").replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? "");
+// the language Emkay speaks when started from here: the page's
+const EMKAY_LANG = { en: "en-US", da: "da-DK", de: "de-DE", nl: "nl-NL", fr: "fr-FR", es: "es-ES", it: "it-IT",
+                     ca: "ca-ES", gl: "gl-ES", eu: "eu-ES", sv: "sv-SE", nb: "nb-NO", "pt-BR": "pt-BR", "pt-PT": "pt-PT" };
+// where Emkay is: app.emkay.ai, or a test build (?app=https://app.emkay.ai/pr/123/)
+const APP = (() => {
+  const a = new URLSearchParams(location.search).get("app") || "";
+  return /^(https:\/\/app\.emkay\.ai\/|http:\/\/127\.0\.0\.1:\d+\/)/.test(a) ? a.replace(/\/?$/, "/") : "https://app.emkay.ai/";
+})();
+let profiles = null;
+
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const key = (id) => id.replace(/-/g, "_");
+const short = (p) => p.replace(/^ovos-(skill|adventure-plugin|teacher)-/, "").replace(/-/g, " ");
+
+function card(p) {
+  const name = TEXTS[lang][`p_${key(p.id)}_n`] ?? TEXTS.en[`p_${key(p.id)}_n`] ?? p.name;
+  const desc = TEXTS[lang][`p_${key(p.id)}_d`] ?? TEXTS.en[`p_${key(p.id)}_d`] ?? p.description ?? "";
+  const facts = [];
+  if (p.age) facts.push(t("age", { age: p.age }));
+  if (p.base === "light") facts.push(t("light"));
+  if (p.persist === "never") facts.push(t("never"));
+  if (p.terminal) facts.push(t("terminal"));
+  const skills = (p.skills || []).filter((s) => s !== "ovos-teacher-core");
+  const start = `${APP}?setup=${encodeURIComponent(p.id)}&lang=${EMKAY_LANG[lang] || "en-US"}`;
+  return `<div class="p"><div class="icon">${esc(p.icon || "✨")}</div><h3>${esc(name)}</h3><p class="d">${esc(desc)}</p>
+    <div class="chips">${facts.map((f) => `<span class="chip k">${esc(f)}</span>`).join("")}${skills.map((s) => `<span class="chip">${esc(short(s))}</span>`).join("")}</div>
+    <div class="row"><a class="open" href="${esc(start)}">${esc(t("start"))}</a>
+      <span class="qr">${esc(t("qr"))}<img src="qr/${esc(p.id)}.svg" alt="" loading="lazy" onerror="this.remove()"></span></div></div>`;
+}
+
+function render() {
+  document.documentElement.lang = lang;
+  document.title = t("title");
+  document.querySelector('meta[name="description"]').content = t("description");
+  // texts may hold <b> and <code>: they are ours, from texts.js
+  document.querySelectorAll("[data-t]").forEach((el) => { el.innerHTML = t(el.dataset.t); });
+  if (!profiles) return;
+  document.getElementById("groups").innerHTML = (profiles.groups || []).map((g) => {
+    const list = profiles.setups.filter((p) => p.group === g);
+    if (!list.length) return "";
+    return `<h2>${t(`g_${g}`)}</h2><p class="lead">${t(`g_${g}_p`)}</p><div class="cards">${list.map(card).join("")}</div>`;
+  }).join("");
+}
+
+const picker = document.getElementById("lang");
+for (const l of LANGS) picker.append(new Option(TEXTS[l]._name, l));
+picker.value = lang;
+picker.onchange = () => {
+  lang = picker.value;
+  try { localStorage.setItem("emkay-site-lang", lang); } catch {}
+  render();
+};
+render();
+fetch(`${APP}setups/index.json`, { cache: "no-cache" })
+  .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+  .then((d) => { profiles = d; render(); })
+  .catch(() => { document.getElementById("fail").hidden = false; });
+</script>
+</body>
+</html>
