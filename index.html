@@ -343,7 +343,7 @@
 <p class="lead" data-t="man_p"></p>
 <p><a class="open ghost" href="manual/" data-t="man_btn"></a></p>
 
-<!-- News (emkay-voice.github.io#33): the three latest announcements, from
+<!-- News (emkay-voice.github.io#33): the three latest announcements of the last two months, from
      news.json (tools/news.mjs, every hour) – read here, nothing loaded from
      GitHub, in the page's language from each post's emkay comment -->
 <section id="news-section" hidden>
@@ -432,7 +432,9 @@ function renderNews() {
   document.getElementById("news-section").hidden = !news.length;
 }
 fetch("news.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : { items: [] })).then((j) => {
-  news = (j.items || []).filter((i) => i.group === "announcements").slice(0, 3);
+  // news for two months: older ones go, and with none the section isn't there at all
+  const since = Date.now() - 61 * 24 * 3600 * 1000;
+  news = (j.items || []).filter((i) => i.group === "announcements" && Date.parse(i.created) >= since).slice(0, 3);
   renderNews();
 }).catch(() => {});
 picker.addEventListener("change", renderNews);
