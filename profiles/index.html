@@ -57,21 +57,34 @@
   .qr img { width: 76px; height: 76px; background: #fff; border-radius: 8px; padding: 4px; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 6px 22px; }
   .fail { color: #ff8a8a; }
-  /* "See more" on a card (emkay-voice/emkay#341) */
+  /* "See more": a bigger card over the page, like the store's (emkay-voice/emkay#341) */
   .p { min-width: 0; }
+  .more-btn { align-self: flex-start; background: none; border: 0; padding: 0; color: var(--accent);
+              font: inherit; font-size: 14px; cursor: pointer; }
+  .more-btn:hover { text-decoration: underline; }
+  .detail { width: min(680px, 94vw); max-height: 88vh; background: var(--card); color: var(--ink);
+            border: 1px solid var(--line); border-radius: 22px; padding: 22px 24px; }
+  .detail::backdrop { background: rgba(0, 0, 0, .7); }
+  .detail .x { position: absolute; right: 12px; top: 10px; width: 36px; height: 36px; border-radius: 50%;
+               border: 0; background: #1f2a37; color: #fff; font-size: 22px; cursor: pointer; }
+  .detail .icon { font-size: 40px; line-height: 1; }
+  .detail h2 { margin: 6px 40px 4px 0; font-size: 24px; }
+  .detail .d { color: var(--soft); margin: 4px 0 10px; }
+  .detail h4 { margin: 20px 0 6px; font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+  .detail .row { margin-top: 12px; }
   .more p { margin: 10px 0 2px; font-size: 14px; color: var(--ink); }
   .more summary { cursor: pointer; color: var(--accent); font-size: 14px; list-style: none; }
   .more summary::-webkit-details-marker { display: none; }
   .more summary::before { content: "▸ "; }
   .more[open] > summary::before { content: "▾ "; }
-  .more .what { margin: 8px 0 0; padding: 0; list-style: none; font-size: 14px; color: var(--soft); }
+  .more .what { margin: 0; padding: 0; list-style: none; font-size: 14px; color: var(--soft); }
   .more .what li { margin: 3px 0; }
   .more .sk { margin: 4px 0 8px; padding-left: 18px; font-size: 14px; }
   .more .sk code, .more .id { font: 11.5px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--muted);
          background: none; padding: 0; }
   .more .sk li > code { display: block; overflow-wrap: anywhere; }
   .more .sk .by { color: var(--muted); font-size: 12px; }
-  .more .json { margin-top: 8px; }
+  .more .json { margin-top: 18px; border: 1px solid var(--line); border-radius: 14px; padding: 10px 14px; }
   .more pre { background: var(--code); border-radius: 10px; padding: 10px 12px; overflow: auto; max-height: 340px; white-space: pre-wrap; overflow-wrap: anywhere;
               font: 12px/1.45 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--soft); margin: 6px 0; }
   .more .btns { display: flex; gap: 8px; }
@@ -96,6 +109,10 @@
 </header>
 
 <div id="groups"></div>
+<dialog id="detail" class="detail more">
+  <form method="dialog"><button class="x" aria-label="Close">×</button></form>
+  <div id="detail-body"></div>
+</dialog>
 <p id="fail" class="fail" data-t="load_fail" hidden></p>
 
 <h2 data-t="own_h"></h2>
@@ -161,7 +178,7 @@ function card(p) {
     <div class="chips">${facts.map((f) => `<span class="chip k">${esc(f)}</span>`).join("")}${skills.map((s) => `<span class="chip">${esc(short(s))}</span>`).join("")}</div>
     <div class="row"><a class="open" href="${esc(start)}">${esc(t("start"))}</a>
       <span class="qr">${esc(t("qr"))}<img src="qr/${esc(p.id)}.svg" alt="" loading="lazy" onerror="this.remove()"></span></div>
-    <details class="more" data-id="${esc(p.id)}"><summary>${esc(t("more"))}</summary><div class="body">${esc(t("m_loading"))}</div></details></div>`;
+    <button class="more-btn" data-more="${esc(p.id)}">${esc(t("more"))} →</button></div>`;
 }
 
 // ------------------------------------------------ "See more" (emkay#341)
@@ -212,23 +229,33 @@ function plain(p, s) {
     if (v && typeof v === "object" && !Array.isArray(v)) walk(v, `${pre}${k}.`); else set.push(`${pre}${k} = ${JSON.stringify(v)}`); } };
   walk(p.settings, "");
   const settings = set.length ? `<p>${esc(t("m_settings"))}</p><ul class="sk">${set.map((x) => `<li><code>${esc(x)}</code></li>`).join("")}</ul>` : "";
-  return `<ul class="what">${what.map((w) => `<li>${esc(w)}</li>`).join("")}</ul>${skills}${settings}`;
+  return `<h4>${esc(t("m_what"))}</h4><ul class="what">${what.map((w) => `<li>${esc(w)}</li>`).join("")}</ul>
+    <h4>${esc(t("m_skills"))}</h4>${skills}${settings}`;
 }
-async function openMore(d) {
-  const body = d.querySelector(".body");
-  const id = d.dataset.id;
+async function openMore(id) {
+  const p0 = profiles?.setups?.find((x) => x.id === id);
+  if (!p0) return;
+  const dlg = document.getElementById("detail");
+  const body = document.getElementById("detail-body");
+  // the top, as on the card, but bigger: then what it is, then the file
+  const top = card(p0).replace(/^<div class="p">/, "").replace(/<button class="more-btn"[\s\S]*$/, "")
+    .replace("<h3>", "<h2>").replace("</h3>", "</h2>")
+    .replace(/<span class="chip">[^<]*<\/span>/g, "");   // the skills are named below
+  body.innerHTML = `${top}<div class="rest"><p>${esc(t("m_loading"))}</p></div>`;
+  if (!dlg.open) dlg.showModal();
+  const rest = body.querySelector(".rest");
   try {
     PROFILE[id] ??= await fetch(`${APP}setups/${encodeURIComponent(id)}.json`, { cache: "no-cache" })
       .then((r) => (r.ok ? r.json() : Promise.reject(r.status)));
-  } catch { body.textContent = t("m_fail"); return; }
+  } catch { rest.textContent = t("m_fail"); return; }
   const p = PROFILE[id];
   const json = JSON.stringify(p, null, 1);
-  body.innerHTML = plain(p, await store()) +
+  rest.innerHTML = plain(p, await store()) +
     `<details class="json"><summary>${esc(t("m_json"))}</summary><pre>${esc(json)}</pre>
       <div class="btns"><button data-do="copy">${esc(t("m_copy"))}</button><button data-do="get">${esc(t("m_get"))}</button></div></details>`;
-  body.querySelector('[data-do="copy"]').onclick = (e) => navigator.clipboard?.writeText(json)
+  rest.querySelector('[data-do="copy"]').onclick = (e) => navigator.clipboard?.writeText(json)
     .then(() => { e.target.textContent = t("m_copied"); });
-  body.querySelector('[data-do="get"]').onclick = () => {
+  rest.querySelector('[data-do="get"]').onclick = () => {
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([json + "\n"], { type: "application/json" }));
     a.download = `${id}.json`;
@@ -236,10 +263,12 @@ async function openMore(d) {
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   };
 }
-document.addEventListener("toggle", (e) => {
-  const d = e.target;
-  if (d.matches?.("details.more") && d.open) openMore(d);
-}, true);
+document.addEventListener("click", (e) => {
+  const b = e.target.closest?.("[data-more]");
+  if (b) openMore(b.dataset.more);
+  // a click on the dark around it closes it
+  if (e.target.id === "detail") e.target.close();
+});
 
 function render() {
   document.documentElement.lang = lang;
