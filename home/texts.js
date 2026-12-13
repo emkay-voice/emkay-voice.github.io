@@ -6,6 +6,7 @@
 const TEXTS = {};
 
 TEXTS.en = {
+  com_line: "Questions, ideas or something to show? Join in at <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> and <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> in Emkay's discussions on GitHub – reading needs no account.",
   _name: "English",
 
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
@@ -181,6 +182,7 @@ TEXTS.en = {
 };
 
 TEXTS.da = {
+  com_line: "Spørgsmål, idéer eller noget at vise frem? Vær med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> og <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> i Emkays diskussioner på GitHub – det kræver ingen konto at læse med.",
   _name: "Dansk",
 
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
@@ -356,6 +358,7 @@ TEXTS.da = {
 };
 
 TEXTS.de = {
+  com_line: "Fragen, Ideen oder etwas zum Zeigen? Mach mit in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> und <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> in Emkays Diskussionen auf GitHub – zum Lesen braucht man kein Konto.",
   _name: "Deutsch",
 
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
@@ -531,6 +534,7 @@ TEXTS.de = {
 };
 
 TEXTS.nl = {
+  com_line: "Vragen, ideeën of iets om te laten zien? Doe mee in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> in de discussies van Emkay op GitHub – meelezen kan zonder account.",
   _name: "Nederlands",
 
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
@@ -706,6 +710,7 @@ TEXTS.nl = {
 };
 
 TEXTS.fr = {
+  com_line: "Des questions, des idées ou quelque chose à montrer ? Rejoignez <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> et <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> dans les discussions d'Emkay sur GitHub – pas besoin de compte pour lire.",
   _name: "Français",
 
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
@@ -881,6 +886,7 @@ TEXTS.fr = {
 };
 
 TEXTS.es = {
+  com_line: "¿Preguntas, ideas o algo que enseñar? Participa en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> y <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> en las discusiones de Emkay en GitHub; para leer no hace falta cuenta.",
   _name: "Español",
 
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
@@ -1056,6 +1062,7 @@ TEXTS.es = {
 };
 
 TEXTS.it = {
+  com_line: "Domande, idee o qualcosa da mostrare? Partecipa in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> nelle discussioni di Emkay su GitHub – per leggere non serve un account.",
   _name: "Italiano",
 
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
@@ -1231,6 +1238,7 @@ TEXTS.it = {
 };
 
 TEXTS["pt-BR"] = {
+  com_line: "Perguntas, ideias ou algo para mostrar? Participe em <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> nas discussões do Emkay no GitHub – para ler não é preciso conta.",
   _name: "Português (Brasil)",
 
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
@@ -1406,6 +1414,7 @@ TEXTS["pt-BR"] = {
 };
 
 TEXTS["pt-PT"] = {
+  com_line: "Perguntas, ideias ou algo para mostrar? Participe em <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> nas discussões do Emkay no GitHub – para ler não é preciso conta.",
   ...TEXTS["pt-BR"],
   _name: "Português (Portugal)",
 
@@ -1570,6 +1579,7 @@ TEXTS["pt-PT"] = {
 };
 
 TEXTS.ca = {
+  com_line: "Preguntes, idees o alguna cosa per ensenyar? Participa a <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> a les discussions de l'Emkay a GitHub; per llegir no cal cap compte.",
   _name: "Català",
 
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
@@ -1745,6 +1755,7 @@ TEXTS.ca = {
 };
 
 TEXTS.gl = {
+  com_line: "Preguntas, ideas ou algo que amosar? Participa en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> nas discusións de Emkay en GitHub; para ler non fai falla conta.",
   _name: "Galego",
 
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
@@ -1920,6 +1931,7 @@ TEXTS.gl = {
 };
 
 TEXTS.eu = {
+  com_line: "Galderak, ideiak edo erakusteko zerbait? Parte hartu <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> eta <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> atalean, Emkayren GitHubeko eztabaidetan – irakurtzeko ez da konturik behar.",
   _name: "Euskara",
 
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
@@ -2095,6 +2107,7 @@ TEXTS.eu = {
 };
 
 TEXTS.sv = {
+  com_line: "Frågor, idéer eller något att visa? Var med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> och <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> i Emkays diskussioner på GitHub – för att läsa behövs inget konto.",
   _name: "Svenska",
 
   m_ai_h: "Husets assistent",
@@ -2269,6 +2282,7 @@ TEXTS.sv = {
 };
 
 TEXTS.nb = {
+  com_line: "Spørsmål, ideer eller noe å vise frem? Bli med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> og <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> i Emkays diskusjoner på GitHub – det trengs ingen konto for å lese.",
   _name: "Norsk bokmål",
 
   m_ai_h: "Husets assistent",

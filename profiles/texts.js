@@ -6,6 +6,7 @@
 const TEXTS = {};
 
 TEXTS.en = {
+  com_line: "Questions, ideas or something to show? Join in at <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> and <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> in Emkay's discussions on GitHub – reading needs no account.",
   _name: "English",
   title: "Try Emkay – ready-made profiles",
   description: "Ready-made Emkays for a purpose: demos for the family, kids and grown-ups, the teachers at different ages, profiles for testers and reviewers, and kiosks for a public place.",
@@ -40,6 +41,7 @@ TEXTS.en = {
 };
 
 TEXTS.da = {
+  com_line: "Spørgsmål, idéer eller noget at vise frem? Vær med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> og <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> i Emkays diskussioner på GitHub – det kræver ingen konto at læse med.",
   _name: "Dansk",
   title: "Prøv Emkay – færdige profiler",
   description: "Færdige Emkays til et formål: demoer til familien, børn og voksne, lærerne i forskellige aldre, profiler til testere og anmeldere og kiosker til et offentligt sted.",
@@ -74,6 +76,7 @@ TEXTS.da = {
 };
 
 TEXTS.de = {
+  com_line: "Fragen, Ideen oder etwas zum Zeigen? Mach mit in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> und <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> in Emkays Diskussionen auf GitHub – zum Lesen braucht man kein Konto.",
   _name: "Deutsch",
   title: "Emkay ausprobieren – fertige Profile",
   description: "Fertige Emkays für einen Zweck: Demos für Familie, Kinder und Erwachsene, die Lehrer in verschiedenen Altersstufen, Profile für Tester und Kiosks für öffentliche Orte.",
@@ -108,6 +111,7 @@ TEXTS.de = {
 };
 
 TEXTS.nl = {
+  com_line: "Vragen, ideeën of iets om te laten zien? Doe mee in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> in de discussies van Emkay op GitHub – meelezen kan zonder account.",
   _name: "Nederlands",
   title: "Probeer Emkay – kant-en-klare profielen",
   description: "Kant-en-klare Emkays voor een doel: demo's voor gezin, kinderen en volwassenen, de leraren op verschillende leeftijden, profielen voor testers en kiosken voor een openbare plek.",
@@ -142,6 +146,7 @@ TEXTS.nl = {
 };
 
 TEXTS.fr = {
+  com_line: "Des questions, des idées ou quelque chose à montrer ? Rejoignez <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> et <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> dans les discussions d'Emkay sur GitHub – pas besoin de compte pour lire.",
   _name: "Français",
   title: "Essayer Emkay – des profils tout prêts",
   description: "Des Emkay prêts pour un usage : démos pour la famille, les enfants et les adultes, les professeurs à différents âges, des profils pour les testeurs et des kiosques pour un lieu public.",
@@ -176,6 +181,7 @@ TEXTS.fr = {
 };
 
 TEXTS.es = {
+  com_line: "¿Preguntas, ideas o algo que enseñar? Participa en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> y <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> en las discusiones de Emkay en GitHub; para leer no hace falta cuenta.",
   _name: "Español",
   title: "Prueba Emkay – perfiles listos",
   description: "Emkays listos para un fin: demos para la familia, niños y adultos, los profesores a distintas edades, perfiles para testers y quioscos para un lugar público.",
@@ -210,6 +216,7 @@ TEXTS.es = {
 };
 
 TEXTS.it = {
+  com_line: "Domande, idee o qualcosa da mostrare? Partecipa in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> nelle discussioni di Emkay su GitHub – per leggere non serve un account.",
   _name: "Italiano",
   title: "Prova Emkay – profili pronti",
   description: "Emkay pronti per uno scopo: demo per la famiglia, i bambini e gli adulti, gli insegnanti a età diverse, profili per i tester e chioschi per un luogo pubblico.",
@@ -244,6 +251,7 @@ TEXTS.it = {
 };
 
 TEXTS.ca = {
+  com_line: "Preguntes, idees o alguna cosa per ensenyar? Participa a <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> a les discussions de l'Emkay a GitHub; per llegir no cal cap compte.",
   _name: "Català",
   title: "Prova Emkay – perfils a punt",
   description: "Emkays a punt per a un ús: demos per a la família, els infants i els adults, els professors a edats diferents, perfils per a testers i quioscos per a un lloc públic.",
@@ -278,6 +286,7 @@ TEXTS.ca = {
 };
 
 TEXTS.gl = {
+  com_line: "Preguntas, ideas ou algo que amosar? Participa en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> nas discusións de Emkay en GitHub; para ler non fai falla conta.",
   _name: "Galego",
   title: "Proba Emkay – perfís listos",
   description: "Emkays listos para un uso: demos para a familia, os nenos e os adultos, os profesores a idades distintas, perfís para testers e quioscos para un lugar público.",
@@ -312,6 +321,7 @@ TEXTS.gl = {
 };
 
 TEXTS.eu = {
+  com_line: "Galderak, ideiak edo erakusteko zerbait? Parte hartu <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> eta <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> atalean, Emkayren GitHubeko eztabaidetan – irakurtzeko ez da konturik behar.",
   _name: "Euskara",
   title: "Probatu Emkay – profil prestatuak",
   description: "Zerbaitetarako prest dauden Emkayak: familiarentzako, haurrentzako eta helduentzako demoak, irakasleak adin desberdinetan, testerrentzako profilak eta leku publikoetarako kioskoak.",
@@ -346,6 +356,7 @@ TEXTS.eu = {
 };
 
 TEXTS.sv = {
+  com_line: "Frågor, idéer eller något att visa? Var med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> och <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> i Emkays diskussioner på GitHub – för att läsa behövs inget konto.",
   _name: "Svenska",
   title: "Prova Emkay – färdiga profiler",
   description: "Färdiga Emkay för ett syfte: demor för familjen, barn och vuxna, lärarna i olika åldrar, profiler för testare och kiosker för en offentlig plats.",
@@ -380,6 +391,7 @@ TEXTS.sv = {
 };
 
 TEXTS.nb = {
+  com_line: "Spørsmål, ideer eller noe å vise frem? Bli med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> og <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> i Emkays diskusjoner på GitHub – det trengs ingen konto for å lese.",
   _name: "Norsk bokmål",
   title: "Prøv Emkay – ferdige profiler",
   description: "Ferdige Emkay-er for et formål: demoer for familien, barn og voksne, lærerne i ulike aldre, profiler for testere og kiosker for et offentlig sted.",
@@ -414,6 +426,7 @@ TEXTS.nb = {
 };
 
 TEXTS["pt-BR"] = {
+  com_line: "Perguntas, ideias ou algo para mostrar? Participe em <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> nas discussões do Emkay no GitHub – para ler não é preciso conta.",
   _name: "Português (Brasil)",
   title: "Experimente o Emkay – perfis prontos",
   description: "Emkays prontos para um propósito: demos para a família, crianças e adultos, os professores em idades diferentes, perfis para testadores e quiosques para um lugar público.",
@@ -448,6 +461,7 @@ TEXTS["pt-BR"] = {
 };
 
 TEXTS["pt-PT"] = {
+  com_line: "Perguntas, ideias ou algo para mostrar? Participe em <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> nas discussões do Emkay no GitHub – para ler não é preciso conta.",
   _name: "Português (Portugal)",
   title: "Experimenta o Emkay – perfis prontos",
   description: "Emkays prontos para um fim: demos para a família, crianças e adultos, os professores em idades diferentes, perfis para quem testa e quiosques para um lugar público.",

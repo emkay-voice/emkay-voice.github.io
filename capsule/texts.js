@@ -6,6 +6,7 @@
 const TEXTS = {};
 
 TEXTS.en = {
+  com_line: "Questions, ideas or something to show? Join in at <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> in Emkay's discussions on GitHub – reading needs no account.",
   _name: "English",
   title: "Emkay Capsule – a 3D-printable home for your phone",
   description: "Emkay Capsule is a 3D-printable shell that turns a phone into a small Emkay voice assistant for the kitchen counter, inspired by the 2018 Mycroft Mark II concept. A concept – not printed yet.",
@@ -58,6 +59,7 @@ TEXTS.en = {
 };
 
 TEXTS.da = {
+  com_line: "Spørgsmål, idéer eller noget at vise frem? Vær med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> i Emkays diskussioner på GitHub – det kræver ingen konto at læse med.",
   _name: "Dansk",
   title: "Emkay Capsule – et 3D-printet hjem til din telefon",
   description: "Emkay Capsule er et 3D-printbart kabinet, der gør en telefon til en lille Emkay-stemmeassistent til køkkenbordet, inspireret af Mycroft Mark II-konceptet fra 2018. Et koncept – ikke printet endnu.",
@@ -110,6 +112,7 @@ TEXTS.da = {
 };
 
 TEXTS.de = {
+  com_line: "Fragen, Ideen oder etwas zum Zeigen? Mach mit in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> in Emkays Diskussionen auf GitHub – zum Lesen braucht man kein Konto.",
   _name: "Deutsch",
   title: "Emkay Capsule – ein 3D-gedrucktes Zuhause für dein Handy",
   description: "Emkay Capsule ist ein 3D-druckbares Gehäuse, das ein Handy in einen kleinen Emkay-Sprachassistenten für die Küchentheke verwandelt, inspiriert vom Mycroft-Mark-II-Konzept von 2018. Ein Konzept – noch nicht gedruckt.",
@@ -162,6 +165,7 @@ TEXTS.de = {
 };
 
 TEXTS.nl = {
+  com_line: "Vragen, ideeën of iets om te laten zien? Doe mee in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> in de discussies van Emkay op GitHub – meelezen kan zonder account.",
   _name: "Nederlands",
   title: "Emkay Capsule – een 3D-geprint thuis voor je telefoon",
   description: "Emkay Capsule is een 3D-printbare behuizing die een telefoon verandert in een kleine Emkay-spraakassistent voor op het aanrecht, geïnspireerd op het Mycroft Mark II-concept uit 2018. Een concept – nog niet geprint.",
@@ -214,6 +218,7 @@ TEXTS.nl = {
 };
 
 TEXTS.fr = {
+  com_line: "Des questions, des idées ou quelque chose à montrer ? Rejoignez <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> dans les discussions d'Emkay sur GitHub – pas besoin de compte pour lire.",
   _name: "Français",
   title: "Emkay Capsule – une maison imprimée en 3D pour votre téléphone",
   description: "Emkay Capsule est un boîtier imprimable en 3D qui transforme un téléphone en un petit assistant vocal Emkay pour le plan de travail, inspiré du concept Mycroft Mark II de 2018. Un concept – pas encore imprimé.",
@@ -266,6 +271,7 @@ TEXTS.fr = {
 };
 
 TEXTS.es = {
+  com_line: "¿Preguntas, ideas o algo que enseñar? Participa en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> en las discusiones de Emkay en GitHub; para leer no hace falta cuenta.",
   _name: "Español",
   title: "Emkay Capsule – una casa impresa en 3D para tu teléfono",
   description: "Emkay Capsule es una carcasa imprimible en 3D que convierte un teléfono en un pequeño asistente de voz Emkay para la encimera, inspirada en el concepto Mycroft Mark II de 2018. Un concepto – aún sin imprimir.",
@@ -318,6 +324,7 @@ TEXTS.es = {
 };
 
 TEXTS.it = {
+  com_line: "Domande, idee o qualcosa da mostrare? Partecipa in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> nelle discussioni di Emkay su GitHub – per leggere non serve un account.",
   _name: "Italiano",
   title: "Emkay Capsule – una casa stampabile in 3D per il tuo telefono",
   description: "Emkay Capsule è un guscio stampabile in 3D che trasforma un telefono in un piccolo assistente vocale Emkay per il piano della cucina, ispirato al concept Mycroft Mark II del 2018. Un concept – non ancora stampato.",
@@ -370,6 +377,7 @@ TEXTS.it = {
 };
 
 TEXTS["pt-BR"] = {
+  com_line: "Perguntas, ideias ou algo para mostrar? Participe em <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> nas discussões do Emkay no GitHub – para ler não é preciso conta.",
   _name: "Português (Brasil)",
   title: "Emkay Capsule – uma casa impressa em 3D para o seu celular",
   description: "Emkay Capsule é um gabinete imprimível em 3D que transforma um celular em um pequeno assistente de voz Emkay para a bancada da cozinha, inspirado no conceito Mycroft Mark II de 2018. Um conceito – ainda não impresso.",
@@ -422,6 +430,7 @@ TEXTS["pt-BR"] = {
 };
 
 TEXTS["pt-PT"] = {
+  com_line: "Perguntas, ideias ou algo para mostrar? Participe em <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> nas discussões do Emkay no GitHub – para ler não é preciso conta.",
   ...TEXTS["pt-BR"],
   _name: "Português (Portugal)",
   title: "Emkay Capsule – uma casa impressa em 3D para o seu telemóvel",
@@ -453,6 +462,7 @@ TEXTS["pt-PT"] = {
 };
 
 TEXTS.ca = {
+  com_line: "Preguntes, idees o alguna cosa per ensenyar? Participa a <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> a les discussions de l'Emkay a GitHub; per llegir no cal cap compte.",
   _name: "Català",
   title: "Emkay Capsule – una casa impresa en 3D per al teu telèfon",
   description: "Emkay Capsule és una carcassa imprimible en 3D que converteix un telèfon en un petit assistent de veu Emkay per al taulell de la cuina, inspirada en el concepte Mycroft Mark II del 2018. Un concepte – encara no imprès.",
@@ -505,6 +515,7 @@ TEXTS.ca = {
 };
 
 TEXTS.gl = {
+  com_line: "Preguntas, ideas ou algo que amosar? Participa en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> nas discusións de Emkay en GitHub; para ler non fai falla conta.",
   _name: "Galego",
   title: "Emkay Capsule – unha casa impresa en 3D para o teu teléfono",
   description: "Emkay Capsule é unha carcasa imprimible en 3D que converte un teléfono nun pequeno asistente de voz Emkay para o mostrador da cociña, inspirada no concepto Mycroft Mark II de 2018. Un concepto – aínda sen imprimir.",
@@ -557,6 +568,7 @@ TEXTS.gl = {
 };
 
 TEXTS.eu = {
+  com_line: "Galderak, ideiak edo erakusteko zerbait? Parte hartu <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> atalean, Emkayren GitHubeko eztabaidetan – irakurtzeko ez da konturik behar.",
   _name: "Euskara",
   title: "Emkay Capsule – zure telefonoarentzako 3Dn inprimatutako etxea",
   description: "Emkay Capsule 3Dn inprimatzeko karkasa bat da, telefono bat sukaldeko mahairako Emkay ahots-laguntzaile txiki bihurtzen duena, 2018ko Mycroft Mark II kontzeptuan oinarrituta. Kontzeptu bat – oraindik inprimatu gabe.",
@@ -609,6 +621,7 @@ TEXTS.eu = {
 };
 
 TEXTS.sv = {
+  com_line: "Frågor, idéer eller något att visa? Var med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> i Emkays diskussioner på GitHub – för att läsa behövs inget konto.",
   _name: "Svenska",
   title: "Emkay Capsule – ett 3D-utskrivbart hem för din telefon",
   description: "Emkay Capsule är ett 3D-utskrivbart skal som gör en telefon till en liten Emkay-röstassistent för köksbänken, inspirerat av Mycroft Mark II-konceptet från 2018. Ett koncept – inte utskrivet än.",
@@ -661,6 +674,7 @@ TEXTS.sv = {
 };
 
 TEXTS.nb = {
+  com_line: "Spørsmål, ideer eller noe å vise frem? Bli med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> i Emkays diskusjoner på GitHub – det trengs ingen konto for å lese.",
   _name: "Norsk bokmål",
   title: "Emkay Capsule – et 3D-printbart hjem for telefonen din",
   description: "Emkay Capsule er et 3D-printbart skall som gjør en telefon til en liten Emkay-stemmeassistent for kjøkkenbenken, inspirert av Mycroft Mark II-konseptet fra 2018. Et konsept – ikke printet ennå.",

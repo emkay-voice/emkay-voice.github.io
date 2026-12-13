@@ -6,6 +6,7 @@
 const TEXTS = {};
 
 TEXTS.en = {
+  com_line: "Questions, ideas or something to show? Join in at <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> and <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> in Emkay's discussions on GitHub – reading needs no account.",
   _name: "English",
   title: "Emkay Kiosk – a fixed screen for Emkay",
   description: "How to give Emkay a screen of its own – a tablet on the wall, a phone by the bed, an old laptop in the kitchen or a Raspberry Pi – on iPhone, iPad, Android, Windows and Linux.",
@@ -45,6 +46,7 @@ TEXTS.en = {
 };
 
 TEXTS.da = {
+  com_line: "Spørgsmål, idéer eller noget at vise frem? Vær med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> og <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> i Emkays diskussioner på GitHub – det kræver ingen konto at læse med.",
   _name: "Dansk",
   title: "Emkay Kiosk – en fast skærm til Emkay",
   description: "Sådan giver du Emkay sin egen skærm – en tablet på væggen, en telefon ved sengen, en gammel bærbar i køkkenet eller en Raspberry Pi – på iPhone, iPad, Android, Windows og Linux.",
@@ -84,6 +86,7 @@ TEXTS.da = {
 };
 
 TEXTS.de = {
+  com_line: "Fragen, Ideen oder etwas zum Zeigen? Mach mit in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> und <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> in Emkays Diskussionen auf GitHub – zum Lesen braucht man kein Konto.",
   _name: "Deutsch",
   title: "Emkay Kiosk – ein fester Bildschirm für Emkay",
   description: "So bekommt Emkay einen eigenen Bildschirm – ein Tablet an der Wand, ein Handy am Bett, ein alter Laptop in der Küche oder ein Raspberry Pi – auf iPhone, iPad, Android, Windows und Linux.",
@@ -123,6 +126,7 @@ TEXTS.de = {
 };
 
 TEXTS.nl = {
+  com_line: "Vragen, ideeën of iets om te laten zien? Doe mee in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> in de discussies van Emkay op GitHub – meelezen kan zonder account.",
   _name: "Nederlands",
   title: "Emkay Kiosk – een vast scherm voor Emkay",
   description: "Zo geef je Emkay een eigen scherm – een tablet aan de muur, een telefoon naast het bed, een oude laptop in de keuken of een Raspberry Pi – op iPhone, iPad, Android, Windows en Linux.",
@@ -162,6 +166,7 @@ TEXTS.nl = {
 };
 
 TEXTS.fr = {
+  com_line: "Des questions, des idées ou quelque chose à montrer ? Rejoignez <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> et <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> dans les discussions d'Emkay sur GitHub – pas besoin de compte pour lire.",
   _name: "Français",
   title: "Emkay Kiosk – un écran fixe pour Emkay",
   description: "Comment donner à Emkay son propre écran – une tablette au mur, un téléphone près du lit, un vieux portable dans la cuisine ou un Raspberry Pi – sur iPhone, iPad, Android, Windows et Linux.",
@@ -201,6 +206,7 @@ TEXTS.fr = {
 };
 
 TEXTS.es = {
+  com_line: "¿Preguntas, ideas o algo que enseñar? Participa en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> y <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> en las discusiones de Emkay en GitHub; para leer no hace falta cuenta.",
   _name: "Español",
   title: "Emkay Kiosk – una pantalla fija para Emkay",
   description: "Cómo dar a Emkay su propia pantalla – una tableta en la pared, un móvil junto a la cama, un portátil viejo en la cocina o una Raspberry Pi – en iPhone, iPad, Android, Windows y Linux.",
@@ -240,6 +246,7 @@ TEXTS.es = {
 };
 
 TEXTS.it = {
+  com_line: "Domande, idee o qualcosa da mostrare? Partecipa in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> nelle discussioni di Emkay su GitHub – per leggere non serve un account.",
   _name: "Italiano",
   title: "Emkay Kiosk – uno schermo fisso per Emkay",
   description: "Come dare a Emkay uno schermo tutto suo – un tablet alla parete, un telefono accanto al letto, un vecchio portatile in cucina o un Raspberry Pi – su iPhone, iPad, Android, Windows e Linux.",
@@ -279,6 +286,7 @@ TEXTS.it = {
 };
 
 TEXTS["pt-BR"] = {
+  com_line: "Perguntas, ideias ou algo para mostrar? Participe em <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> nas discussões do Emkay no GitHub – para ler não é preciso conta.",
   _name: "Português (Brasil)",
   title: "Emkay Kiosk – uma tela fixa para o Emkay",
   description: "Como dar ao Emkay uma tela só dele – um tablet na parede, um celular ao lado da cama, um notebook antigo na cozinha ou um Raspberry Pi – no iPhone, iPad, Android, Windows e Linux.",
@@ -318,6 +326,7 @@ TEXTS["pt-BR"] = {
 };
 
 TEXTS["pt-PT"] = {
+  com_line: "Perguntas, ideias ou algo para mostrar? Participe em <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> nas discussões do Emkay no GitHub – para ler não é preciso conta.",
   _name: "Português (Portugal)",
   title: "Emkay Kiosk – um ecrã fixo para o Emkay",
   description: "Como dar ao Emkay um ecrã só seu – um tablet na parede, um telemóvel junto à cama, um portátil antigo na cozinha ou um Raspberry Pi – no iPhone, iPad, Android, Windows e Linux.",
@@ -357,6 +366,7 @@ TEXTS["pt-PT"] = {
 };
 
 TEXTS.ca = {
+  com_line: "Preguntes, idees o alguna cosa per ensenyar? Participa a <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> a les discussions de l'Emkay a GitHub; per llegir no cal cap compte.",
   _name: "Català",
   title: "Emkay Kiosk – una pantalla fixa per a Emkay",
   description: "Com donar a Emkay una pantalla pròpia – una tauleta a la paret, un mòbil al costat del llit, un portàtil vell a la cuina o una Raspberry Pi – a iPhone, iPad, Android, Windows i Linux.",
@@ -396,6 +406,7 @@ TEXTS.ca = {
 };
 
 TEXTS.gl = {
+  com_line: "Preguntas, ideas ou algo que amosar? Participa en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> nas discusións de Emkay en GitHub; para ler non fai falla conta.",
   _name: "Galego",
   title: "Emkay Kiosk – unha pantalla fixa para Emkay",
   description: "Como darlle a Emkay unha pantalla propia – unha tableta na parede, un móbil xunto á cama, un portátil vello na cociña ou unha Raspberry Pi – en iPhone, iPad, Android, Windows e Linux.",
@@ -435,6 +446,7 @@ TEXTS.gl = {
 };
 
 TEXTS.eu = {
+  com_line: "Galderak, ideiak edo erakusteko zerbait? Parte hartu <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> eta <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> atalean, Emkayren GitHubeko eztabaidetan – irakurtzeko ez da konturik behar.",
   _name: "Euskara",
   title: "Emkay Kiosk – pantaila finko bat Emkayrentzat",
   description: "Nola eman Emkayri bere pantaila – tableta bat horman, mugikor bat ohe ondoan, ordenagailu eramangarri zahar bat sukaldean edo Raspberry Pi bat – iPhone, iPad, Android, Windows eta Linuxen.",
@@ -474,6 +486,7 @@ TEXTS.eu = {
 };
 
 TEXTS.sv = {
+  com_line: "Frågor, idéer eller något att visa? Var med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> och <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> i Emkays diskussioner på GitHub – för att läsa behövs inget konto.",
   _name: "Svenska",
   title: "Emkay Kiosk – en fast skärm för Emkay",
   description: "Så ger du Emkay en egen skärm – en surfplatta på väggen, en telefon vid sängen, en gammal bärbar dator i köket eller en Raspberry Pi – på iPhone, iPad, Android, Windows och Linux.",
@@ -513,6 +526,7 @@ TEXTS.sv = {
 };
 
 TEXTS.nb = {
+  com_line: "Spørsmål, ideer eller noe å vise frem? Bli med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Emkay Help</a> og <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/show-and-tell\">Show and tell</a> i Emkays diskusjoner på GitHub – det trengs ingen konto for å lese.",
   _name: "Norsk bokmål",
   title: "Emkay Kiosk – en fast skjerm for Emkay",
   description: "Slik gir du Emkay en egen skjerm – et nettbrett på veggen, en telefon ved senga, en gammel bærbar på kjøkkenet eller en Raspberry Pi – på iPhone, iPad, Android, Windows og Linux.",
