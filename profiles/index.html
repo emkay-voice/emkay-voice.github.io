@@ -57,6 +57,26 @@
   .qr img { width: 76px; height: 76px; background: #fff; border-radius: 8px; padding: 4px; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 6px 22px; }
   .fail { color: #ff8a8a; }
+  /* "See more" on a card (emkay-voice/emkay#341) */
+  .p { min-width: 0; }
+  .more p { margin: 10px 0 2px; font-size: 14px; color: var(--ink); }
+  .more summary { cursor: pointer; color: var(--accent); font-size: 14px; list-style: none; }
+  .more summary::-webkit-details-marker { display: none; }
+  .more summary::before { content: "▸ "; }
+  .more[open] > summary::before { content: "▾ "; }
+  .more .what { margin: 8px 0 0; padding: 0; list-style: none; font-size: 14px; color: var(--soft); }
+  .more .what li { margin: 3px 0; }
+  .more .sk { margin: 4px 0 8px; padding-left: 18px; font-size: 14px; }
+  .more .sk code, .more .id { font: 11.5px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--muted);
+         background: none; padding: 0; }
+  .more .sk li > code { display: block; overflow-wrap: anywhere; }
+  .more .sk .by { color: var(--muted); font-size: 12px; }
+  .more .json { margin-top: 8px; }
+  .more pre { background: var(--code); border-radius: 10px; padding: 10px 12px; overflow: auto; max-height: 340px; white-space: pre-wrap; overflow-wrap: anywhere;
+              font: 12px/1.45 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--soft); margin: 6px 0; }
+  .more .btns { display: flex; gap: 8px; }
+  .more .btns button { background: #1b2430; color: var(--ink); border: 1px solid var(--line); border-radius: 20px;
+                       padding: 4px 14px; font-size: 13px; cursor: pointer; }
   footer { color: var(--muted); font-size: 14px; text-align: center; margin-top: 56px; }
   @media (max-width: 900px) { .cards { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 600px) { .cards { grid-template-columns: 1fr; } .qr img { width: 64px; height: 64px; } }
@@ -140,8 +160,86 @@ function card(p) {
   return `<div class="p"><div class="icon">${esc(p.icon || "✨")}</div><h3>${esc(name)}</h3><p class="d">${esc(desc)}</p>
     <div class="chips">${facts.map((f) => `<span class="chip k">${esc(f)}</span>`).join("")}${skills.map((s) => `<span class="chip">${esc(short(s))}</span>`).join("")}</div>
     <div class="row"><a class="open" href="${esc(start)}">${esc(t("start"))}</a>
-      <span class="qr">${esc(t("qr"))}<img src="qr/${esc(p.id)}.svg" alt="" loading="lazy" onerror="this.remove()"></span></div></div>`;
+      <span class="qr">${esc(t("qr"))}<img src="qr/${esc(p.id)}.svg" alt="" loading="lazy" onerror="this.remove()"></span></div>
+    <details class="more" data-id="${esc(p.id)}"><summary>${esc(t("more"))}</summary><div class="body">${esc(t("m_loading"))}</div></details></div>`;
 }
+
+// ------------------------------------------------ "See more" (emkay#341)
+// What the profile gives, in plain words, the skills by their names (the
+// store's, in the page's language) and their IDs, and the profile itself.
+// Fetched when a card is opened: the profile from app.emkay.ai/setups/, the
+// names from store.emkay.ai/data/skills.json.
+const PROFILE = {};
+let STORE = null;
+const store = () => STORE ??= fetch("https://store.emkay.ai/data/skills.json")
+  .then((r) => (r.ok ? r.json() : [])).catch(() => [])
+  .then((l) => Object.fromEntries(l.map((e) => [e.package, e])));
+const NEEDED = { "ovos-teacher-core": "m_needed_teachers" };
+function skillLine(pkg, s) {
+  const e = s[pkg];
+  const want = (EMKAY_LANG[lang] || "en-US").toLowerCase();
+  const tx = e?.texts || {};
+  const name = (tx[want] || tx[Object.keys(tx).find((k) => k.split("-")[0] === want.split("-")[0])] || tx["en-us"] || {}).name;
+  // a skill's ID in OVOS: <repo>.<owner>, e.g. ovos-skill-weather.openvoiceos
+  const gh = /github\.com\/([^/]+)\/([^/#?]+)/.exec(e?.source || "");
+  const id = e?.kind === "skill" && gh ? `${gh[2]}.${gh[1].toLowerCase()}` : pkg;
+  const why = NEEDED[pkg] ? ` <span class="by">– ${esc(t(NEEDED[pkg]))}</span>` : "";
+  return `<li>${esc(name || pkg.replace(/^ovos-/, "").replace(/-/g, " "))}${why} <code>${esc(id)}</code></li>`;
+}
+function plain(p, s) {
+  const what = [];
+  if (p.age) what.push(t("m_age", { age: p.age }));
+  if (p.learner) what.push(t("m_learner", { name: p.learner }));
+  what.push(t(p.base === "light" ? "m_light" : "m_full"));
+  what.push(t(p.persist === "never" ? "m_never" : "m_once"));
+  if (p.idle_reset) what.push(t("m_idle", { min: Math.round(p.idle_reset / 60) || 1 }));
+  if (p.lock || p.persist === "never") what.push(t("m_locked"));
+  if (p.terminal) what.push(t("m_terminal"));
+  const scripts = Object.keys(p.scripts || {});
+  if (scripts.length) what.push(t("m_scripts", { list: scripts.map((x) => `~/scripts/${x}`).join(", ") }));
+  const sk = Array.isArray(p.skills) ? { add: p.skills } : (p.skills || {});
+  // what comes along for the others goes last
+  const list = (pkgs) => `<ul class="sk">${[...pkgs].sort((a, b) => !!NEEDED[a] - !!NEEDED[b]).map((x) => skillLine(x, s)).join("")}</ul>`;
+  let skills = "";
+  if (sk.only?.length) skills += `<p>${esc(t("m_only"))}</p>${list([...sk.only, ...(sk.add || [])])}`;
+  else {
+    skills += `<p>${esc(t(sk.add?.length ? "m_usual_plus" : "m_usual"))}</p>`;
+    if (sk.add?.length) skills += list(sk.add);
+  }
+  if (sk.remove?.length) skills += `<p>${esc(t("m_remove"))}</p>${list(sk.remove)}`;
+  const set = [];
+  const walk = (o, pre) => { for (const [k, v] of Object.entries(o || {})) {
+    if (v && typeof v === "object" && !Array.isArray(v)) walk(v, `${pre}${k}.`); else set.push(`${pre}${k} = ${JSON.stringify(v)}`); } };
+  walk(p.settings, "");
+  const settings = set.length ? `<p>${esc(t("m_settings"))}</p><ul class="sk">${set.map((x) => `<li><code>${esc(x)}</code></li>`).join("")}</ul>` : "";
+  return `<ul class="what">${what.map((w) => `<li>${esc(w)}</li>`).join("")}</ul>${skills}${settings}`;
+}
+async function openMore(d) {
+  const body = d.querySelector(".body");
+  const id = d.dataset.id;
+  try {
+    PROFILE[id] ??= await fetch(`${APP}setups/${encodeURIComponent(id)}.json`, { cache: "no-cache" })
+      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)));
+  } catch { body.textContent = t("m_fail"); return; }
+  const p = PROFILE[id];
+  const json = JSON.stringify(p, null, 1);
+  body.innerHTML = plain(p, await store()) +
+    `<details class="json"><summary>${esc(t("m_json"))}</summary><pre>${esc(json)}</pre>
+      <div class="btns"><button data-do="copy">${esc(t("m_copy"))}</button><button data-do="get">${esc(t("m_get"))}</button></div></details>`;
+  body.querySelector('[data-do="copy"]').onclick = (e) => navigator.clipboard?.writeText(json)
+    .then(() => { e.target.textContent = t("m_copied"); });
+  body.querySelector('[data-do="get"]').onclick = () => {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([json + "\n"], { type: "application/json" }));
+    a.download = `${id}.json`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+}
+document.addEventListener("toggle", (e) => {
+  const d = e.target;
+  if (d.matches?.("details.more") && d.open) openMore(d);
+}, true);
 
 function render() {
   document.documentElement.lang = lang;
