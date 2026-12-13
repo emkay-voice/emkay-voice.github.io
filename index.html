@@ -87,6 +87,11 @@
   ol, ul { padding-left: 22px; }
   li { margin: 6px 0; }
   .langs { color: var(--muted); }
+  .news { display: grid; gap: 12px; margin: 0 0 14px; }
+  .news .card { padding: 14px 20px; }
+  .news time { color: var(--muted); font-size: 14px; }
+  .news h3 { margin: 4px 0 6px; }
+  .news p { margin: 0 0 8px; }
   .warnline { color: #ffd479; font-size: 15px; }
   .card.home .open { margin: 4px 0 8px; }
   /* Emkay Capsule: a picture next to the text */
@@ -338,6 +343,16 @@
 <p class="lead" data-t="man_p"></p>
 <p><a class="open ghost" href="manual/" data-t="man_btn"></a></p>
 
+<!-- News (emkay-voice.github.io#33): the three latest announcements, from
+     news.json (tools/news.mjs, every hour) – read here, nothing loaded from
+     GitHub, in the page's language from each post's emkay comment -->
+<section id="news-section" hidden>
+<h2 data-t="news_h"></h2>
+<p class="lead" data-t="news_lead"></p>
+<div id="news" class="news"></div>
+<p class="langs" data-t="news_more"></p>
+</section>
+
 <footer>
   <p><a href="https://github.com/emkay-voice/emkay" data-t="f_source"></a> ·
      <a href="https://store.emkay.ai/" data-t="store"></a> ·
@@ -389,6 +404,38 @@ picker.onchange = () => {
   render();
 };
 render();
+
+// News: the three latest announcements from news.json, in the page's
+// language – its title.<lang> and <lang> lines, English when one is missing.
+let news = [];
+function renderNews() {
+  const box = document.getElementById("news");
+  const short = lang.split("-")[0];
+  const pick = (o, fallback) => (o && (o[lang] || o[short] || o.en)) || fallback;
+  box.replaceChildren(...news.map((n) => {
+    const card = document.createElement("article");
+    card.className = "card";
+    const when = document.createElement("time");
+    when.dateTime = n.created;
+    when.textContent = new Date(n.created).toLocaleDateString(lang, { day: "numeric", month: "long", year: "numeric" });
+    const h = document.createElement("h3");
+    const title = pick(n.titles, n.title).replace(/^What's new: /, "");
+    h.textContent = title.charAt(0).toUpperCase() + title.slice(1);
+    const p = document.createElement("p");
+    p.textContent = pick(n.speak, "");
+    const more = document.createElement("a");
+    more.href = n.url;
+    more.textContent = t("news_read");
+    card.append(when, h, ...(p.textContent ? [p] : []), more);
+    return card;
+  }));
+  document.getElementById("news-section").hidden = !news.length;
+}
+fetch("news.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : { items: [] })).then((j) => {
+  news = (j.items || []).filter((i) => i.group === "announcements").slice(0, 3);
+  renderNews();
+}).catch(() => {});
+picker.addEventListener("change", renderNews);
 
 // The face on the phone: a little loop of what Emkay does - it rests and
 // blinks, hears "Hey Emkay", listens, thinks, answers with a moving mouth,
