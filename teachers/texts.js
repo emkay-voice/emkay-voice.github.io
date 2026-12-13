@@ -6,6 +6,7 @@
 const TEXTS = {};
 
 TEXTS.en = {
+  com_line: "Questions, ideas or something to show? Join in at <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/teachers\">Teachers</a> in Emkay's discussions on GitHub – reading needs no account.",
   _name: "English",
   title: "Emkay teaches – patient teachers by voice",
   description: "Emkay's teachers: maths, reading, languages, science, health, code and many more – patient lessons by voice, homework help and a teacher's answers, for children and grown-ups, each at their own level. Private, on the device.",
@@ -103,6 +104,7 @@ TEXTS.en = {
 };
 
 TEXTS.da = {
+  com_line: "Spørgsmål, idéer eller noget at vise frem? Vær med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/teachers\">Teachers</a> i Emkays diskussioner på GitHub – det kræver ingen konto at læse med.",
   _name: "Dansk",
   title: "Emkay underviser – tålmodige lærere med stemmen",
   description: "Emkays lærere: matematik, læsning, sprog, naturfag, sundhed, kode og mange flere – tålmodige lektioner med stemmen, lektiehjælp og en lærers svar, for børn og voksne, hver på sit eget niveau. Privat, på enheden.",
@@ -200,6 +202,7 @@ TEXTS.da = {
 };
 
 TEXTS.de = {
+  com_line: "Fragen, Ideen oder etwas zum Zeigen? Mach mit in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/teachers\">Teachers</a> in Emkays Diskussionen auf GitHub – zum Lesen braucht man kein Konto.",
   _name: "Deutsch",
   title: "Emkay unterrichtet – geduldige Lehrer per Sprache",
   description: "Emkays Lehrer: Mathe, Lesen, Sprachen, Naturwissenschaften, Gesundheit, Programmieren und viele mehr – geduldiger Unterricht per Sprache, Hausaufgabenhilfe und Antworten wie vom Lehrer, für Kinder und Erwachsene, alle auf dem eigenen Niveau. Privat, auf dem Gerät.",
@@ -297,6 +300,7 @@ TEXTS.de = {
 };
 
 TEXTS.nl = {
+  com_line: "Vragen, ideeën of iets om te laten zien? Doe mee in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/teachers\">Teachers</a> in de discussies van Emkay op GitHub – meelezen kan zonder account.",
   _name: "Nederlands",
   title: "Emkay geeft les – geduldige leraren met je stem",
   description: "De leraren van Emkay: rekenen, lezen, talen, natuurkunde, gezondheid, programmeren en nog veel meer – geduldige lessen met je stem, huiswerkhulp en antwoorden zoals van een leraar, voor kinderen en volwassenen, ieder op zijn eigen niveau. Privé, op het apparaat.",
@@ -394,6 +398,7 @@ TEXTS.nl = {
 };
 
 TEXTS.fr = {
+  com_line: "Des questions, des idées ou quelque chose à montrer ? Rejoignez <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/teachers\">Teachers</a> dans les discussions d'Emkay sur GitHub – pas besoin de compte pour lire.",
   _name: "Français",
   title: "Emkay enseigne – des professeurs patients, à la voix",
   description: "Les professeurs d'Emkay : maths, lecture, langues, sciences, santé, code et bien d'autres – des leçons patientes à la voix, de l'aide aux devoirs et des réponses de professeur, pour les enfants et les adultes, chacun à son niveau. Privé, sur l'appareil.",
@@ -491,6 +496,7 @@ TEXTS.fr = {
 };
 
 TEXTS.es = {
+  com_line: "¿Preguntas, ideas o algo que enseñar? Participa en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/teachers\">Teachers</a> en las discusiones de Emkay en GitHub; para leer no hace falta cuenta.",
   _name: "Español",
   title: "Emkay enseña: profesores pacientes, con la voz",
   description: "Los profesores de Emkay: matemáticas, lectura, idiomas, ciencias, salud, programación y muchos más – lecciones pacientes con la voz, ayuda con los deberes y respuestas de profesor, para niños y adultos, cada uno a su nivel. Privado, en el dispositivo.",
@@ -588,6 +594,7 @@ TEXTS.es = {
 };
 
 TEXTS.it = {
+  com_line: "Domande, idee o qualcosa da mostrare? Partecipa in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/teachers\">Teachers</a> nelle discussioni di Emkay su GitHub – per leggere non serve un account.",
   _name: "Italiano",
   title: "Emkay insegna – insegnanti pazienti, con la voce",
   description: "Gli insegnanti di Emkay: matematica, lettura, lingue, scienze, salute, programmazione e molti altri – lezioni pazienti con la voce, aiuto con i compiti e risposte da insegnante, per bambini e adulti, ognuno al suo livello. Privato, sul dispositivo.",
@@ -685,6 +692,7 @@ TEXTS.it = {
 };
 
 TEXTS["pt-BR"] = {
+  com_line: "Perguntas, ideias ou algo para mostrar? Participe em <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/teachers\">Teachers</a> nas discussões do Emkay no GitHub – para ler não é preciso conta.",
   _name: "Português (Brasil)",
   title: "Emkay ensina – professores pacientes, por voz",
   description: "Os professores do Emkay: matemática, leitura, idiomas, ciências, saúde, programação e muitos outros – aulas pacientes por voz, ajuda com a lição de casa e respostas de professor, para crianças e adultos, cada um no seu nível. Privado, no dispositivo.",
@@ -782,6 +790,7 @@ TEXTS["pt-BR"] = {
 };
 
 TEXTS["pt-PT"] = {
+  com_line: "Perguntas, ideias ou algo para mostrar? Participe em <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/teachers\">Teachers</a> nas discussões do Emkay no GitHub – para ler não é preciso conta.",
   _name: "Português (Portugal)",
   title: "O Emkay ensina – professores pacientes, por voz",
   description: "Os professores do Emkay: matemática, leitura, línguas, ciências, saúde, programação e muitos outros – aulas pacientes por voz, ajuda com os trabalhos de casa e respostas de professor, para crianças e adultos, cada um ao seu nível. Privado, no dispositivo.",
@@ -879,6 +888,7 @@ TEXTS["pt-PT"] = {
 };
 
 TEXTS.ca = {
+  com_line: "Preguntes, idees o alguna cosa per ensenyar? Participa a <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/teachers\">Teachers</a> a les discussions de l'Emkay a GitHub; per llegir no cal cap compte.",
   _name: "Català",
   title: "Emkay ensenya – mestres pacients, amb la veu",
   description: "Els mestres d'Emkay: matemàtiques, lectura, llengües, ciències, salut, programació i molts més – lliçons pacients amb la veu, ajuda amb els deures i respostes de mestre, per a infants i adults, cadascú al seu nivell. Privat, al dispositiu.",
@@ -976,6 +986,7 @@ TEXTS.ca = {
 };
 
 TEXTS.gl = {
+  com_line: "Preguntas, ideas ou algo que amosar? Participa en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/teachers\">Teachers</a> nas discusións de Emkay en GitHub; para ler non fai falla conta.",
   _name: "Galego",
   title: "Emkay ensina – mestres pacientes, coa voz",
   description: "Os mestres de Emkay: matemáticas, lectura, linguas, ciencias, saúde, programación e moitos máis – leccións pacientes coa voz, axuda cos deberes e respostas de mestre, para nenos e adultos, cada quen ao seu nivel. Privado, no dispositivo.",
@@ -1073,6 +1084,7 @@ TEXTS.gl = {
 };
 
 TEXTS.eu = {
+  com_line: "Galderak, ideiak edo erakusteko zerbait? Parte hartu <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/teachers\">Teachers</a> atalean, Emkayren GitHubeko eztabaidetan – irakurtzeko ez da konturik behar.",
   _name: "Euskara",
   title: "Emkayk irakasten du – irakasle pazientziadunak, ahotsez",
   description: "Emkayren irakasleak: matematika, irakurketa, hizkuntzak, zientziak, osasuna, programazioa eta beste asko – ikasgai lasaiak ahotsez, etxeko lanetarako laguntza eta irakasle-erantzunak, haur eta helduentzat, bakoitza bere mailan. Pribatua, gailuan.",
@@ -1170,6 +1182,7 @@ TEXTS.eu = {
 };
 
 TEXTS.sv = {
+  com_line: "Frågor, idéer eller något att visa? Var med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/teachers\">Teachers</a> i Emkays diskussioner på GitHub – för att läsa behövs inget konto.",
   _name: "Svenska",
   title: "Emkay undervisar – tålmodiga lärare med rösten",
   description: "Emkays lärare: matte, läsning, språk, naturvetenskap, hälsa, kod och många fler – tålmodiga lektioner med rösten, läxhjälp och svar som från en lärare, för barn och vuxna, var och en på sin egen nivå. Privat, på enheten.",
@@ -1267,6 +1280,7 @@ TEXTS.sv = {
 };
 
 TEXTS.nb = {
+  com_line: "Spørsmål, ideer eller noe å vise frem? Bli med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/teachers\">Teachers</a> i Emkays diskusjoner på GitHub – det trengs ingen konto for å lese.",
   _name: "Norsk bokmål",
   title: "Emkay underviser – tålmodige lærere med stemmen",
   description: "Emkays lærere: matte, lesing, språk, naturfag, helse, koding og mange flere – tålmodige timer med stemmen, leksehjelp og svar som fra en lærer, for barn og voksne, hver på sitt eget nivå. Privat, på enheten.",
