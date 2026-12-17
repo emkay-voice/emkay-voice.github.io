@@ -55,6 +55,52 @@
  ],
  "items": [
   {
+   "id": 376,
+   "group": "announcements",
+   "title": "What's new: Emkay gets a screen of its own – speech bubbles, faces and a good night's sleep",
+   "url": "https://github.com/orgs/emkay-voice/discussions/376",
+   "created": "2026-12-17T19:43:48Z",
+   "speak": {
+    "en": "I have a screen of my own now. When I show something, my face makes room for it, and what I say comes in a speech bubble. When I ask yes or no, you can tap the answer in the bubble. I can laugh at a joke, look proud and sing along. When nothing happens I look around and yawn, and at night I fall asleep. Music, video and maps look much better too.",
+    "da": "Jeg har fået min egen skærm. Når jeg viser noget, gør mit ansigt plads til det, og det, jeg siger, kommer i en taleboble. Når jeg spørger ja eller nej, kan du trykke på svaret i boblen. Jeg kan grine af en vittighed, se stolt ud og synge med. Når der ikke sker noget, kigger jeg rundt og gaber, og om natten falder jeg i søvn. Musik, video og kort ser også meget bedre ud.",
+    "de": "Ich habe jetzt einen eigenen Bildschirm. Wenn ich etwas zeige, macht mein Gesicht Platz dafür, und was ich sage, steht in einer Sprechblase. Wenn ich mit Ja oder Nein frage, kannst du die Antwort in der Blase antippen. Ich kann über einen Witz lachen, stolz schauen und mitsingen. Wenn nichts passiert, schaue ich mich um und gähne, und nachts schlafe ich ein. Musik, Videos und Karten sehen auch viel besser aus.",
+    "nl": "Ik heb nu een eigen scherm. Als ik iets laat zien, maakt mijn gezicht er ruimte voor, en wat ik zeg komt in een tekstballon. Als ik ja of nee vraag, kun je het antwoord in de ballon aantikken. Ik kan lachen om een grap, trots kijken en meezingen. Als er niets gebeurt, kijk ik rond en gaap ik, en 's nachts val ik in slaap. Muziek, video en kaarten zien er ook veel beter uit.",
+    "fr": "J'ai maintenant mon propre écran. Quand je montre quelque chose, mon visage lui fait de la place, et ce que je dis s'affiche dans une bulle. Quand je pose une question par oui ou non, tu peux toucher la réponse dans la bulle. Je peux rire d'une blague, avoir l'air fier et chanter avec toi. Quand il ne se passe rien, je regarde autour de moi et je bâille, et la nuit je m'endors. La musique, les vidéos et les cartes sont aussi bien plus jolies.",
+    "es": "Ahora tengo mi propia pantalla. Cuando muestro algo, mi cara le deja sitio, y lo que digo aparece en un bocadillo. Cuando pregunto sí o no, puedes tocar la respuesta en el bocadillo. Puedo reírme de un chiste, poner cara de orgullo y cantar contigo. Cuando no pasa nada, miro a mi alrededor y bostezo, y por la noche me quedo dormido. La música, los vídeos y los mapas también se ven mucho mejor.",
+    "it": "Ora ho uno schermo tutto mio. Quando mostro qualcosa, il mio viso gli fa spazio, e quello che dico appare in un fumetto. Quando chiedo sì o no, puoi toccare la risposta nel fumetto. So ridere a una barzelletta, fare la faccia fiera e cantare insieme a te. Quando non succede niente mi guardo intorno e sbadiglio, e di notte mi addormento. Anche musica, video e mappe hanno un aspetto molto migliore.",
+    "pt-BR": "Agora tenho minha própria tela. Quando mostro algo, meu rosto abre espaço para isso, e o que eu digo aparece num balão de fala. Quando pergunto sim ou não, você pode tocar na resposta dentro do balão. Posso rir de uma piada, fazer cara de orgulho e cantar junto. Quando nada acontece, olho em volta e bocejo, e à noite eu adormeço. Música, vídeo e mapas também ficaram muito melhores.",
+    "pt-PT": "Agora tenho o meu próprio ecrã. Quando mostro alguma coisa, a minha cara faz-lhe espaço, e o que digo aparece num balão de fala. Quando pergunto sim ou não, podes tocar na resposta dentro do balão. Consigo rir de uma anedota, fazer cara de orgulho e cantar contigo. Quando não acontece nada, olho à volta e bocejo, e à noite adormeço. A música, os vídeos e os mapas também estão muito melhores.",
+    "ca": "Ara tinc una pantalla pròpia. Quan mostro alguna cosa, la meva cara li fa lloc, i el que dic surt en una bafarada. Quan pregunto sí o no, pots tocar la resposta a la bafarada. Puc riure d'un acudit, posar cara d'orgull i cantar amb tu. Quan no passa res, miro al voltant i badallo, i a la nit m'adormo. La música, els vídeos i els mapes també es veuen molt millor.",
+    "gl": "Agora teño unha pantalla propia. Cando amoso algo, a miña cara faille sitio, e o que digo aparece nun globo de fala. Cando pregunto si ou non, podes tocar a resposta no globo. Podo rir cun chiste, poñer cara de orgullo e cantar contigo. Cando non pasa nada, miro ao redor e bocexo, e pola noite quedo durmido. A música, os vídeos e os mapas tamén se ven moito mellor.",
+    "eu": "Orain neure pantaila daukat. Zerbait erakusten dudanean, nire aurpegiak lekua egiten dio, eta esaten dudana hitz-puxika batean agertzen da. Bai ala ez galdetzen dudanean, puxikako erantzuna uki dezakezu. Txiste batekin barre egin dezaket, harro jarri eta zurekin abestu. Ezer gertatzen ez denean, inguruari begiratzen diot eta aharrausi egiten dut, eta gauez lo hartzen dut. Musika, bideoak eta mapak ere askoz hobeto ikusten dira.",
+    "sv": "Jag har fått en egen skärm. När jag visar något gör mitt ansikte plats för det, och det jag säger kommer i en pratbubbla. När jag frågar ja eller nej kan du trycka på svaret i bubblan. Jag kan skratta åt ett skämt, se stolt ut och sjunga med. När inget händer tittar jag runt och gäspar, och på natten somnar jag. Musik, video och kartor ser också mycket bättre ut.",
+    "nb": "Jeg har fått min egen skjerm. Når jeg viser noe, gjør ansiktet mitt plass til det, og det jeg sier kommer i en snakkeboble. Når jeg spør ja eller nei, kan du trykke på svaret i boblen. Jeg kan le av en vits, se stolt ut og synge med. Når ingenting skjer, ser jeg meg rundt og gjesper, og om natten sovner jeg. Musikk, video og kart ser også mye bedre ut."
+   },
+   "titles": {
+    "en": "Emkay gets a screen of its own – speech bubbles, faces and a good night's sleep",
+    "da": "Emkay får sin egen skærm – talebobler, ansigtsudtryk og en god nats søvn",
+    "de": "Emkay bekommt einen eigenen Bildschirm – Sprechblasen, Gesichter und eine gute Nachtruhe",
+    "nl": "Emkay krijgt een eigen scherm – tekstballonnen, gezichten en een goede nachtrust",
+    "fr": "Emkay a son propre écran – des bulles, des expressions et une bonne nuit de sommeil",
+    "es": "Emkay tiene pantalla propia – bocadillos, caras y una buena noche de sueño",
+    "it": "Emkay ha uno schermo tutto suo – fumetti, espressioni e una bella dormita",
+    "pt-BR": "O Emkay ganha sua própria tela – balões de fala, expressões e uma boa noite de sono",
+    "pt-PT": "O Emkay ganha o seu próprio ecrã – balões de fala, expressões e uma boa noite de sono",
+    "ca": "L'Emkay té pantalla pròpia – bafarades, cares i una bona nit de son",
+    "gl": "Emkay ten pantalla propia – globos de fala, caras e unha boa noite de sono",
+    "eu": "Emkayk bere pantaila du – hitz-puxikak, aurpegiak eta gau on bat lotan",
+    "sv": "Emkay får en egen skärm – pratbubblor, miner och en god natts sömn",
+    "nb": "Emkay får sin egen skjerm – snakkebobler, ansiktsuttrykk og en god natts søvn"
+   }
+  },
+  {
+   "id": 375,
+   "group": "emkay-dev",
+   "title": "Your skill on Emkay's screen: templates, a page as data, and the face",
+   "url": "https://github.com/orgs/emkay-voice/discussions/375",
+   "created": "2026-12-17T19:43:47Z"
+  },
+  {
    "id": 361,
    "group": "general",
    "title": "Profiles: one link to an Emkay that's already set up – for demos, school, testing and sharing your own",
