@@ -10,6 +10,7 @@ TEXTS.en = {
 
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "The manual",
+  start_jump: "How to start ↓",
   st_h: "The skill store",
   st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> has <b>{mine} skills made for Emkay</b> and <b>{others} from the rest of the OpenVoiceOS community</b> – and {plugins} plugins, voices and more besides. Every one is tested in Emkay every night, shown in your language, and installed with one tap – or by voice: <i class=\"say\">“find a skill for recipes”</i>.",
   st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> has the skills made for Emkay and many from the rest of the OpenVoiceOS community – and plugins, voices and more besides. Every one is tested in Emkay every night, shown in your language, and installed with one tap – or by voice: <i class=\"say\">“find a skill for recipes”</i>.",
@@ -235,6 +236,7 @@ TEXTS.da = {
 
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "Manualen",
+  start_jump: "Sådan kommer du i gang ↓",
   st_h: "Skill-butikken",
   st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> har <b>{mine} skills lavet til Emkay</b> og <b>{others} fra resten af OpenVoiceOS-fællesskabet</b> – og {plugins} plugins, stemmer og andet oveni. Hver eneste testes i Emkay hver nat, vises på dit sprog og installeres med ét tryk – eller med stemmen: <i class=\"say\">“find en skill til opskrifter”</i>.",
   st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> har de skills, der er lavet til Emkay, og mange fra resten af OpenVoiceOS-fællesskabet – og plugins, stemmer og andet oveni. Hver eneste testes i Emkay hver nat, vises på dit sprog og installeres med ét tryk – eller med stemmen: <i class=\"say\">“find en skill til opskrifter”</i>.",
@@ -460,6 +462,7 @@ TEXTS.de = {
 
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "Das Handbuch",
+  start_jump: "So fängst du an ↓",
   st_h: "Der Skill-Store",
   st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> hat <b>{mine} Skills für Emkay</b> und <b>{others} aus der übrigen OpenVoiceOS-Community</b> – dazu {plugins} Plugins, Stimmen und mehr. Jeder wird jede Nacht in Emkay getestet, in deiner Sprache gezeigt und mit einem Tippen installiert – oder per Stimme: <i class=\"say\">„finde einen Skill für Rezepte“</i>.",
   st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> hat die Skills für Emkay und viele aus der übrigen OpenVoiceOS-Community – dazu Plugins, Stimmen und mehr. Jeder wird jede Nacht in Emkay getestet, in deiner Sprache gezeigt und mit einem Tippen installiert – oder per Stimme: <i class=\"say\">„finde einen Skill für Rezepte“</i>.",
@@ -677,6 +680,7 @@ TEXTS.nl = {
 
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "De handleiding",
+  start_jump: "Zo begin je ↓",
   st_h: "De skillwinkel",
   st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> heeft <b>{mine} skills gemaakt voor Emkay</b> en <b>{others} uit de rest van de OpenVoiceOS-gemeenschap</b> – en daarnaast {plugins} plug-ins, stemmen en meer. Elke skill wordt elke nacht in Emkay getest, in jouw taal getoond en met één tik geïnstalleerd – of met je stem: <i class=\"say\">“zoek een skill voor recepten”</i>.",
   st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> heeft de skills gemaakt voor Emkay en veel uit de rest van de OpenVoiceOS-gemeenschap – en daarnaast plug-ins, stemmen en meer. Elke skill wordt elke nacht in Emkay getest, in jouw taal getoond en met één tik geïnstalleerd – of met je stem: <i class=\"say\">“zoek een skill voor recepten”</i>.",
@@ -894,6 +898,7 @@ TEXTS.fr = {
 
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "Le manuel",
+  start_jump: "Comment commencer ↓",
   st_h: "La boutique de skills",
   st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> propose <b>{mine} skills faites pour Emkay</b> et <b>{others} venues du reste de la communauté OpenVoiceOS</b> – plus {plugins} plugins, voix et autres. Chacune est testée dans Emkay chaque nuit, affichée dans ta langue et installée d’un geste – ou à la voix : <i class=\"say\">« trouve une skill pour les recettes »</i>.",
   st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> propose les skills faites pour Emkay et beaucoup venues du reste de la communauté OpenVoiceOS – plus des plugins, des voix et autres. Chacune est testée dans Emkay chaque nuit, affichée dans ta langue et installée d’un geste – ou à la voix : <i class=\"say\">« trouve une skill pour les recettes »</i>.",
@@ -1111,6 +1116,7 @@ TEXTS.es = {
 
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "El manual",
+  start_jump: "Cómo empezar ↓",
   st_h: "La tienda de skills",
   st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> tiene <b>{mine} skills hechas para Emkay</b> y <b>{others} del resto de la comunidad OpenVoiceOS</b> – y además {plugins} plugins, voces y más. Cada una se prueba en Emkay cada noche, se muestra en tu idioma y se instala con un toque – o con la voz: <i class=\"say\">«busca una skill de recetas»</i>.",
   st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> tiene las skills hechas para Emkay y muchas del resto de la comunidad OpenVoiceOS – y además plugins, voces y más. Cada una se prueba en Emkay cada noche, se muestra en tu idioma y se instala con un toque – o con la voz: <i class=\"say\">«busca una skill de recetas»</i>.",
@@ -1328,6 +1334,7 @@ TEXTS.it = {
 
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "Il manuale",
+  start_jump: "Come iniziare ↓",
   st_h: "Il negozio di skill",
   st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> ha <b>{mine} skill fatte per Emkay</b> e <b>{others} dal resto della comunità OpenVoiceOS</b> – e in più {plugins} plugin, voci e altro. Ognuna è provata in Emkay ogni notte, mostrata nella tua lingua e installata con un tocco – o con la voce: <i class=\"say\">«trova una skill per le ricette»</i>.",
   st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> ha le skill fatte per Emkay e molte dal resto della comunità OpenVoiceOS – e in più plugin, voci e altro. Ognuna è provata in Emkay ogni notte, mostrata nella tua lingua e installata con un tocco – o con la voce: <i class=\"say\">«trova una skill per le ricette»</i>.",
@@ -1545,6 +1552,7 @@ TEXTS["pt-BR"] = {
 
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "O manual",
+  start_jump: "Como começar ↓",
   st_h: "A loja de skills",
   st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> tem <b>{mine} skills feitas para o Emkay</b> e <b>{others} do resto da comunidade OpenVoiceOS</b> – e ainda {plugins} plugins, vozes e mais. Cada uma é testada no Emkay toda noite, mostrada no seu idioma e instalada com um toque – ou pela voz: <i class=\"say\">“encontre uma skill de receitas”</i>.",
   st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> tem as skills feitas para o Emkay e muitas do resto da comunidade OpenVoiceOS – e ainda plugins, vozes e mais. Cada uma é testada no Emkay toda noite, mostrada no seu idioma e instalada com um toque – ou pela voz: <i class=\"say\">“encontre uma skill de receitas”</i>.",
@@ -1762,6 +1770,7 @@ TEXTS["pt-PT"] = {
 
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "O manual",
+  start_jump: "Como começar ↓",
   st_h: "A loja de skills",
   st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> tem <b>{mine} skills feitas para o Emkay</b> e <b>{others} do resto da comunidade OpenVoiceOS</b> – e ainda {plugins} plugins, vozes e mais. Cada uma é testada no Emkay todas as noites, mostrada na sua língua e instalada com um toque – ou pela voz: <i class=\"say\">«encontra uma skill de receitas»</i>.",
   st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> tem as skills feitas para o Emkay e muitas do resto da comunidade OpenVoiceOS – e ainda plugins, vozes e mais. Cada uma é testada no Emkay todas as noites, mostrada na sua língua e instalada com um toque – ou pela voz: <i class=\"say\">«encontra uma skill de receitas»</i>.",
@@ -1979,6 +1988,7 @@ TEXTS.ca = {
 
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "El manual",
+  start_jump: "Com començar ↓",
   st_h: "La botiga de skills",
   st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> té <b>{mine} skills fetes per a Emkay</b> i <b>{others} de la resta de la comunitat OpenVoiceOS</b> – i a més {plugins} plugins, veus i més. Cadascuna es prova a Emkay cada nit, es mostra en el teu idioma i s’instal·la amb un toc – o amb la veu: <i class=\"say\">«busca una skill de receptes»</i>.",
   st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> té les skills fetes per a Emkay i moltes de la resta de la comunitat OpenVoiceOS – i a més plugins, veus i més. Cadascuna es prova a Emkay cada nit, es mostra en el teu idioma i s’instal·la amb un toc – o amb la veu: <i class=\"say\">«busca una skill de receptes»</i>.",
@@ -2196,6 +2206,7 @@ TEXTS.gl = {
 
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "O manual",
+  start_jump: "Como comezar ↓",
   st_h: "A tenda de skills",
   st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> ten <b>{mine} skills feitas para Emkay</b> e <b>{others} do resto da comunidade OpenVoiceOS</b> – e ademais {plugins} plugins, voces e máis. Cada unha próbase en Emkay cada noite, amósase no teu idioma e instálase cun toque – ou coa voz: <i class=\"say\">«busca unha skill de receitas»</i>.",
   st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> ten as skills feitas para Emkay e moitas do resto da comunidade OpenVoiceOS – e ademais plugins, voces e máis. Cada unha próbase en Emkay cada noite, amósase no teu idioma e instálase cun toque – ou coa voz: <i class=\"say\">«busca unha skill de receitas»</i>.",
@@ -2413,6 +2424,7 @@ TEXTS.eu = {
 
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "Eskuliburua",
+  start_jump: "Nola hasi ↓",
   st_h: "Skill denda",
   st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a>-k <b>Emkayrentzat egindako {mine} skill</b> eta <b>OpenVoiceOS komunitate osotik datozen {others}</b> ditu – eta horrez gain {plugins} plugin, ahots eta gehiago. Bakoitza gauero probatzen da Emkayn, zure hizkuntzan erakusten da eta ukitu batekin instalatzen da – edo ahotsez: <i class=\"say\">«bilatu errezeten skill bat»</i>.",
   st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a>-k Emkayrentzat egindako skillak eta OpenVoiceOS komunitate osotik datozen asko ditu – eta horrez gain pluginak, ahotsak eta gehiago. Bakoitza gauero probatzen da Emkayn, zure hizkuntzan erakusten da eta ukitu batekin instalatzen da – edo ahotsez: <i class=\"say\">«bilatu errezeten skill bat»</i>.",
@@ -2630,6 +2642,7 @@ TEXTS.sv = {
 
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "Manualen",
+  start_jump: "Så kommer du igång ↓",
   st_h: "Skill-butiken",
   st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> har <b>{mine} skills gjorda för Emkay</b> och <b>{others} från resten av OpenVoiceOS-gemenskapen</b> – och dessutom {plugins} plugins, röster och mer. Var och en testas i Emkay varje natt, visas på ditt språk och installeras med ett tryck – eller med rösten: <i class=\"say\">”hitta en skill för recept”</i>.",
   st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> har de skills som gjorts för Emkay och många från resten av OpenVoiceOS-gemenskapen – och dessutom plugins, röster och mer. Var och en testas i Emkay varje natt, visas på ditt språk och installeras med ett tryck – eller med rösten: <i class=\"say\">”hitta en skill för recept”</i>.",
@@ -2853,6 +2866,7 @@ TEXTS.nb = {
 
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "Manualen",
+  start_jump: "Slik kommer du i gang ↓",
   st_h: "Skill-butikken",
   st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> har <b>{mine} skills laget for Emkay</b> og <b>{others} fra resten av OpenVoiceOS-fellesskapet</b> – og i tillegg {plugins} plugins, stemmer og mer. Hver eneste testes i Emkay hver natt, vises på ditt språk og installeres med ett trykk – eller med stemmen: <i class=\"say\">«finn en skill for oppskrifter»</i>.",
   st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> har skillene som er laget for Emkay, og mange fra resten av OpenVoiceOS-fellesskapet – og i tillegg plugins, stemmer og mer. Hver eneste testes i Emkay hver natt, vises på ditt språk og installeres med ett trykk – eller med stemmen: <i class=\"say\">«finn en skill for oppskrifter»</i>.",
