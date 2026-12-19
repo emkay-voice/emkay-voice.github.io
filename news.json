@@ -55,6 +55,20 @@
  ],
  "items": [
   {
+   "id": 389,
+   "group": "emkay-dev",
+   "title": "Two manuals: the manual, and the new technical manual – made from the code",
+   "url": "https://github.com/orgs/emkay-voice/discussions/389",
+   "created": "2026-12-19T13:06:44Z"
+  },
+  {
+   "id": 385,
+   "group": "announcements",
+   "title": "What's new: ⚙ and the whole control panel on Emkay's screen",
+   "url": "https://github.com/orgs/emkay-voice/discussions/385",
+   "created": "2026-12-19T12:33:16Z"
+  },
+  {
    "id": 376,
    "group": "announcements",
    "title": "What's new: Emkay gets a screen of its own – speech bubbles, faces and a good night's sleep",
