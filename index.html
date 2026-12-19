@@ -111,7 +111,7 @@
     <ul class="pills" data-t="pills"></ul>
     <div class="buttons">
       <a class="open" href="https://app.emkay.ai/" data-t="open"></a>
-      <a class="open ghost" href="https://store.emkay.ai/" data-t="store"></a>
+      <a class="open ghost" href="manual/" data-t="man_hero"></a>
     </div>
     <p class="note" data-t="note"></p>
   </div>
@@ -187,7 +187,6 @@
   <div class="card"><h3 data-t="w_ask_h"></h3><p data-t="w_ask_p"></p></div>
   <div class="card"><h3 data-t="w_answers_h"></h3><p data-t="w_answers_p"></p></div>
   <div class="card"><h3 data-t="w_panel_h"></h3><p data-t="w_panel_p"></p></div>
-  <div class="card"><h3 data-t="w_store_h"></h3><p data-t="w_store_p"></p></div>
   <div class="card"><h3 data-t="w_hw_h"></h3><p data-t="w_hw_p"></p></div>
   <div class="card"><h3 data-t="w_read_h"></h3><p data-t="w_read_p"></p></div>
   <div class="card"><h3 data-t="w_lists_h"></h3><p data-t="w_lists_p"></p></div>
@@ -226,6 +225,12 @@
     <a class="get" href="https://dev.emkay.ai/" data-t="g_dev"></a></div>
 </div>
 <p class="langs" data-t="sk_note"></p>
+
+<!-- The store: how many skills there are, Emkay's own and the rest of OpenVoiceOS', counted from the
+     store's own list when the page opens (store.emkay.ai/data/skills.json); without it, the words alone -->
+<h2 data-t="st_h"></h2>
+<p class="lead" data-t="st_p" id="store-count"></p>
+<p><a class="open ghost" href="https://store.emkay.ai/" data-t="st_btn"></a></p>
 
 <!-- Emkay's teachers: they are what Emkay knows, and none is reviewed by
      professionals yet; their own page is teachers/, the details are in the manual's chapter 11 -->
@@ -336,6 +341,7 @@
      English (emkay-voice/manual), this section in every language -->
 <h2 data-t="man_h"></h2>
 <p class="lead" data-t="man_p"></p>
+<p class="langs" data-t="man_deep"></p>
 <p><a class="open ghost" href="manual/" data-t="man_btn"></a></p>
 
 <!-- The community: where people ask, wish, make and show – Emkay's discussions
@@ -357,9 +363,9 @@
      <a href="https://dev.emkay.ai/" data-t="f_dev"></a> ·
      <a href="media/" data-t="f_media"></a> ·
      <a href="manual/" data-t="f_manual"></a> ·
-     <a href="manual/18-thanks.html" data-t="f_thanks"></a> ·
-     <a href="https://openvoiceos.org">OpenVoiceOS</a> ·
-     <a href="https://github.com/OscillateLabsLLC/ovos-visage">ovos-visage</a></p>
+     <a href="technical-manual/" data-t="f_tech"></a> ·
+     <a href="manual/20-thanks.html" data-t="f_thanks"></a> ·
+     <a href="https://openvoiceos.org">OpenVoiceOS</a></p>
   <p data-t="f_note"></p>
 </footer>
 </main>
@@ -383,6 +389,16 @@ function pickLang() {
   return "en";
 }
 let lang = pickLang();
+// the store's numbers, counted from its own list – the page shows the words alone until (or unless) they come
+let storeCount = null;
+fetch("https://store.emkay.ai/data/skills.json").then((r) => r.json()).then((all) => {
+  const ok = all.filter((x) => x.status !== "broken");
+  const ours = (x) => String(x.id).startsWith("emkay-voice-");
+  storeCount = { mine: ok.filter((x) => x.kind === "skill" && ours(x)).length,
+                 others: ok.filter((x) => x.kind === "skill" && !ours(x)).length,
+                 plugins: ok.filter((x) => x.kind !== "skill").length };
+  render();
+}).catch(() => {});
 const t = (key) => TEXTS[lang][key] ?? TEXTS.en[key];
 
 function render() {
@@ -391,6 +407,10 @@ function render() {
   document.querySelector('meta[name="description"]').content = t("description");
   // texts may hold <b>, <i class="say"> and links: they are ours, from texts.js
   document.querySelectorAll("[data-t]").forEach((el) => { el.innerHTML = t(el.dataset.t); });
+  const sc = document.getElementById("store-count");
+  if (sc) sc.innerHTML = storeCount
+    ? t("st_p").replace("{mine}", storeCount.mine).replace("{others}", storeCount.others).replace("{plugins}", storeCount.plugins)
+    : t("st_p0");
 }
 
 const picker = document.getElementById("lang");

@@ -8,6 +8,15 @@ const TEXTS = {};
 TEXTS.en = {
   _name: "English",
 
+  // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
+  man_hero: "The manual",
+  st_h: "The skill store",
+  st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> has <b>{mine} skills made for Emkay</b> and <b>{others} from the rest of the OpenVoiceOS community</b> – and {plugins} plugins, voices and more besides. Every one is tested in Emkay every night, shown in your language, and installed with one tap – or by voice: <i class=\"say\">“find a skill for recipes”</i>.",
+  st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> has the skills made for Emkay and many from the rest of the OpenVoiceOS community – and plugins, voices and more besides. Every one is tested in Emkay every night, shown in your language, and installed with one tap – or by voice: <i class=\"say\">“find a skill for recipes”</i>.",
+  st_btn: "Open the store",
+  man_deep: "Want to go all the way down – every component, every message on the bus, every setting? <a href=\"technical-manual/\">The technical manual</a> is made from the code itself, every night.",
+  f_tech: "Technical manual",
+
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
   f_thanks: "Thanks",
   my_btn: "Open my.emkay.ai",
@@ -66,8 +75,6 @@ TEXTS.en = {
   w_answers_p: "“How many people live in Denmark?” – short, current facts from Wikidata, more from Wikipedia, and an offline wiki for when the internet is closed.",
   w_panel_h: "The control panel",
   w_panel_p: "The stock OVOS control panel: settings, setup wizard, backups, installing skills and plugins.",
-  w_store_h: "A skill store",
-  w_store_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a>: OVOS skills tested in Emkay, by category, in your language, installed with one tap – or by voice: <i class=\"say\">“find a skill for recipes”</i>.",
   w_hw_h: "The device as hardware",
   w_hw_p: "Volume, location, power, sensors (battery, network, screen, motion, light) and the camera.",
   langs: "Languages: English, Danish, German, Dutch, French, Spanish, Italian, Portuguese (Portugal and Brazil), Catalan, Galician, Basque, Swedish and Norwegian.",
@@ -226,6 +233,15 @@ TEXTS.en = {
 TEXTS.da = {
   _name: "Dansk",
 
+  // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
+  man_hero: "Manualen",
+  st_h: "Skill-butikken",
+  st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> har <b>{mine} skills lavet til Emkay</b> og <b>{others} fra resten af OpenVoiceOS-fællesskabet</b> – og {plugins} plugins, stemmer og andet oveni. Hver eneste testes i Emkay hver nat, vises på dit sprog og installeres med ét tryk – eller med stemmen: <i class=\"say\">“find en skill til opskrifter”</i>.",
+  st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> har de skills, der er lavet til Emkay, og mange fra resten af OpenVoiceOS-fællesskabet – og plugins, stemmer og andet oveni. Hver eneste testes i Emkay hver nat, vises på dit sprog og installeres med ét tryk – eller med stemmen: <i class=\"say\">“find en skill til opskrifter”</i>.",
+  st_btn: "Åbn butikken",
+  man_deep: "Vil du helt ned i maskinrummet – hver komponent, hver besked på bussen, hver indstilling? <a href=\"technical-manual/\">Den tekniske manual</a> laves ud fra selve koden, hver nat.",
+  f_tech: "Teknisk manual",
+
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
   f_thanks: "Tak",
   my_btn: "Åbn my.emkay.ai",
@@ -284,8 +300,6 @@ TEXTS.da = {
   w_answers_p: "“Hvor mange bor der i Danmark?” – korte, aktuelle fakta fra Wikidata, mere fra Wikipedia, og en offline-wiki til når internettet er lukket.",
   w_panel_h: "Kontrolpanelet",
   w_panel_p: "OVOS' eget kontrolpanel: indstillinger, opsætningsguide, backup, installation af skills og plugins.",
-  w_store_h: "En skill-butik",
-  w_store_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a>: OVOS-skills testet i Emkay, efter kategori, på dit sprog, installeret med ét tryk – eller med stemmen: <i class=\"say\">“find en skill til opskrifter”</i>.",
   w_hw_h: "Enheden som hardware",
   w_hw_p: "Lydstyrke, placering, tænd/sluk, sensorer (batteri, netværk, skærm, bevægelse, lys) og kameraet.",
   langs: "Sprog: engelsk, dansk, tysk, hollandsk, fransk, spansk, italiensk, portugisisk (Portugal og Brasilien), catalansk, galicisk, baskisk, svensk og norsk.",
@@ -444,6 +458,15 @@ TEXTS.da = {
 TEXTS.de = {
   _name: "Deutsch",
 
+  // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
+  man_hero: "Das Handbuch",
+  st_h: "Der Skill-Store",
+  st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> hat <b>{mine} Skills für Emkay</b> und <b>{others} aus der übrigen OpenVoiceOS-Community</b> – dazu {plugins} Plugins, Stimmen und mehr. Jeder wird jede Nacht in Emkay getestet, in deiner Sprache gezeigt und mit einem Tippen installiert – oder per Stimme: <i class=\"say\">„finde einen Skill für Rezepte“</i>.",
+  st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> hat die Skills für Emkay und viele aus der übrigen OpenVoiceOS-Community – dazu Plugins, Stimmen und mehr. Jeder wird jede Nacht in Emkay getestet, in deiner Sprache gezeigt und mit einem Tippen installiert – oder per Stimme: <i class=\"say\">„finde einen Skill für Rezepte“</i>.",
+  st_btn: "Zum Store",
+  man_deep: "Willst du ganz nach unten – jede Komponente, jede Nachricht auf dem Bus, jede Einstellung? <a href=\"technical-manual/\">Das technische Handbuch</a> entsteht jede Nacht aus dem Code selbst.",
+  f_tech: "Technisches Handbuch",
+
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
   f_thanks: "Danke",
   my_btn: "my.emkay.ai öffnen",
@@ -499,8 +522,6 @@ TEXTS.de = {
   w_answers_p: "„Wie viele Menschen leben in Deutschland?“ – kurze, aktuelle Fakten aus Wikidata, mehr aus Wikipedia, und ein Offline-Wiki, wenn das Internet gesperrt ist.",
   w_panel_h: "Das Control Panel",
   w_panel_p: "Das normale OVOS Control Panel: Einstellungen, Einrichtungsassistent, Backups, Skills und Plugins installieren.",
-  w_store_h: "Ein Skill-Store",
-  w_store_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a>: in Emkay getestete OVOS-Skills, nach Kategorie, in deiner Sprache, mit einem Tippen installiert – oder per Stimme: <i class=\"say\">„finde einen Skill für Rezepte“</i>.",
   w_hw_h: "Das Gerät als Hardware",
   w_hw_p: "Lautstärke, Standort, Ein/Aus, Sensoren (Akku, Netzwerk, Bildschirm, Bewegung, Licht) und die Kamera.",
   langs: "Sprachen: Englisch, Dänisch, Deutsch, Niederländisch, Französisch, Spanisch, Italienisch, Portugiesisch (Portugal und Brasilien), Katalanisch, Galicisch, Baskisch, Schwedisch und Norwegisch.",
@@ -654,6 +675,15 @@ TEXTS.de = {
 TEXTS.nl = {
   _name: "Nederlands",
 
+  // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
+  man_hero: "De handleiding",
+  st_h: "De skillwinkel",
+  st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> heeft <b>{mine} skills gemaakt voor Emkay</b> en <b>{others} uit de rest van de OpenVoiceOS-gemeenschap</b> – en daarnaast {plugins} plug-ins, stemmen en meer. Elke skill wordt elke nacht in Emkay getest, in jouw taal getoond en met één tik geïnstalleerd – of met je stem: <i class=\"say\">“zoek een skill voor recepten”</i>.",
+  st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> heeft de skills gemaakt voor Emkay en veel uit de rest van de OpenVoiceOS-gemeenschap – en daarnaast plug-ins, stemmen en meer. Elke skill wordt elke nacht in Emkay getest, in jouw taal getoond en met één tik geïnstalleerd – of met je stem: <i class=\"say\">“zoek een skill voor recepten”</i>.",
+  st_btn: "Open de winkel",
+  man_deep: "Wil je helemaal naar beneden – elk onderdeel, elk bericht op de bus, elke instelling? <a href=\"technical-manual/\">De technische handleiding</a> wordt elke nacht uit de code zelf gemaakt.",
+  f_tech: "Technische handleiding",
+
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
   f_thanks: "Dank",
   my_btn: "Open my.emkay.ai",
@@ -709,8 +739,6 @@ TEXTS.nl = {
   w_answers_p: "“Hoeveel mensen wonen er in Nederland?” – korte, actuele feiten uit Wikidata, meer uit Wikipedia, en een offline wiki voor als internet dicht is.",
   w_panel_h: "Het configuratiescherm",
   w_panel_p: "Het standaard OVOS-configuratiescherm: instellingen, installatiewizard, back-ups, skills en plugins installeren.",
-  w_store_h: "Een skill-winkel",
-  w_store_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a>: in Emkay geteste OVOS-skills, per categorie, in jouw taal, met één tik geïnstalleerd – of met je stem: <i class=\"say\">“zoek een skill voor recepten”</i>.",
   w_hw_h: "Het apparaat als hardware",
   w_hw_p: "Volume, locatie, aan/uit, sensoren (batterij, netwerk, scherm, beweging, licht) en de camera.",
   langs: "Talen: Engels, Deens, Duits, Nederlands, Frans, Spaans, Italiaans, Portugees (Portugal en Brazilië), Catalaans, Galicisch, Baskisch, Zweeds en Noors.",
@@ -864,6 +892,15 @@ TEXTS.nl = {
 TEXTS.fr = {
   _name: "Français",
 
+  // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
+  man_hero: "Le manuel",
+  st_h: "La boutique de skills",
+  st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> propose <b>{mine} skills faites pour Emkay</b> et <b>{others} venues du reste de la communauté OpenVoiceOS</b> – plus {plugins} plugins, voix et autres. Chacune est testée dans Emkay chaque nuit, affichée dans ta langue et installée d’un geste – ou à la voix : <i class=\"say\">« trouve une skill pour les recettes »</i>.",
+  st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> propose les skills faites pour Emkay et beaucoup venues du reste de la communauté OpenVoiceOS – plus des plugins, des voix et autres. Chacune est testée dans Emkay chaque nuit, affichée dans ta langue et installée d’un geste – ou à la voix : <i class=\"say\">« trouve une skill pour les recettes »</i>.",
+  st_btn: "Ouvrir la boutique",
+  man_deep: "Envie d’aller tout au fond – chaque composant, chaque message sur le bus, chaque réglage ? <a href=\"technical-manual/\">Le manuel technique</a> est fait à partir du code lui-même, chaque nuit.",
+  f_tech: "Manuel technique",
+
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
   f_thanks: "Merci",
   my_btn: "Ouvrir my.emkay.ai",
@@ -919,8 +956,6 @@ TEXTS.fr = {
   w_answers_p: "« Combien d'habitants compte la France ? » – des faits courts et à jour de Wikidata, plus de Wikipédia, et un wiki hors ligne quand internet est coupé.",
   w_panel_h: "Le panneau de contrôle",
   w_panel_p: "Le panneau de contrôle standard d'OVOS : réglages, assistant de configuration, sauvegardes, installation de skills et de plugins.",
-  w_store_h: "Une boutique de skills",
-  w_store_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> : des skills OVOS testés dans Emkay, par catégorie, dans votre langue, installés en une touche – ou à la voix : <i class=\"say\">« trouve un skill pour les recettes »</i>.",
   w_hw_h: "L'appareil comme matériel",
   w_hw_p: "Volume, position, marche/arrêt, capteurs (batterie, réseau, écran, mouvement, lumière) et la caméra.",
   langs: "Langues : anglais, danois, allemand, néerlandais, français, espagnol, italien, portugais (Portugal et Brésil), catalan, galicien, basque, suédois et norvégien.",
@@ -1074,6 +1109,15 @@ TEXTS.fr = {
 TEXTS.es = {
   _name: "Español",
 
+  // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
+  man_hero: "El manual",
+  st_h: "La tienda de skills",
+  st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> tiene <b>{mine} skills hechas para Emkay</b> y <b>{others} del resto de la comunidad OpenVoiceOS</b> – y además {plugins} plugins, voces y más. Cada una se prueba en Emkay cada noche, se muestra en tu idioma y se instala con un toque – o con la voz: <i class=\"say\">«busca una skill de recetas»</i>.",
+  st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> tiene las skills hechas para Emkay y muchas del resto de la comunidad OpenVoiceOS – y además plugins, voces y más. Cada una se prueba en Emkay cada noche, se muestra en tu idioma y se instala con un toque – o con la voz: <i class=\"say\">«busca una skill de recetas»</i>.",
+  st_btn: "Abrir la tienda",
+  man_deep: "¿Quieres llegar hasta el fondo – cada componente, cada mensaje del bus, cada ajuste? <a href=\"technical-manual/\">El manual técnico</a> se hace a partir del propio código, cada noche.",
+  f_tech: "Manual técnico",
+
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
   f_thanks: "Gracias",
   my_btn: "Abrir my.emkay.ai",
@@ -1129,8 +1173,6 @@ TEXTS.es = {
   w_answers_p: "«¿Cuántas personas viven en España?»: datos breves y actuales de Wikidata, más de Wikipedia, y una wiki sin conexión para cuando internet está cerrado.",
   w_panel_h: "El panel de control",
   w_panel_p: "El panel de control estándar de OVOS: ajustes, asistente de configuración, copias de seguridad, instalación de skills y plugins.",
-  w_store_h: "Una tienda de skills",
-  w_store_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a>: skills de OVOS probados en Emkay, por categoría, en tu idioma, instalados con un toque, o con la voz: <i class=\"say\">«busca un skill de recetas»</i>.",
   w_hw_h: "El dispositivo como hardware",
   w_hw_p: "Volumen, ubicación, encendido, sensores (batería, red, pantalla, movimiento, luz) y la cámara.",
   langs: "Idiomas: inglés, danés, alemán, neerlandés, francés, español, italiano, portugués (Portugal y Brasil), catalán, gallego, euskera, sueco y noruego.",
@@ -1284,6 +1326,15 @@ TEXTS.es = {
 TEXTS.it = {
   _name: "Italiano",
 
+  // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
+  man_hero: "Il manuale",
+  st_h: "Il negozio di skill",
+  st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> ha <b>{mine} skill fatte per Emkay</b> e <b>{others} dal resto della comunità OpenVoiceOS</b> – e in più {plugins} plugin, voci e altro. Ognuna è provata in Emkay ogni notte, mostrata nella tua lingua e installata con un tocco – o con la voce: <i class=\"say\">«trova una skill per le ricette»</i>.",
+  st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> ha le skill fatte per Emkay e molte dal resto della comunità OpenVoiceOS – e in più plugin, voci e altro. Ognuna è provata in Emkay ogni notte, mostrata nella tua lingua e installata con un tocco – o con la voce: <i class=\"say\">«trova una skill per le ricette»</i>.",
+  st_btn: "Apri il negozio",
+  man_deep: "Vuoi arrivare fino in fondo – ogni componente, ogni messaggio sul bus, ogni impostazione? <a href=\"technical-manual/\">Il manuale tecnico</a> è fatto dal codice stesso, ogni notte.",
+  f_tech: "Manuale tecnico",
+
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
   f_thanks: "Ringraziamenti",
   my_btn: "Apri my.emkay.ai",
@@ -1339,8 +1390,6 @@ TEXTS.it = {
   w_answers_p: "«Quante persone vivono in Italia?»: fatti brevi e aggiornati da Wikidata, altro da Wikipedia, e una wiki offline per quando internet è chiuso.",
   w_panel_h: "Il pannello di controllo",
   w_panel_p: "Il pannello di controllo standard di OVOS: impostazioni, procedura guidata, backup, installazione di skill e plugin.",
-  w_store_h: "Uno store di skill",
-  w_store_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a>: skill OVOS provate in Emkay, per categoria, nella tua lingua, installate con un tocco, o a voce: <i class=\"say\">«trova una skill per le ricette»</i>.",
   w_hw_h: "Il dispositivo come hardware",
   w_hw_p: "Volume, posizione, accensione, sensori (batteria, rete, schermo, movimento, luce) e la fotocamera.",
   langs: "Lingue: inglese, danese, tedesco, olandese, francese, spagnolo, italiano, portoghese (Portogallo e Brasile), catalano, galiziano, basco, svedese e norvegese.",
@@ -1494,6 +1543,15 @@ TEXTS.it = {
 TEXTS["pt-BR"] = {
   _name: "Português (Brasil)",
 
+  // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
+  man_hero: "O manual",
+  st_h: "A loja de skills",
+  st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> tem <b>{mine} skills feitas para o Emkay</b> e <b>{others} do resto da comunidade OpenVoiceOS</b> – e ainda {plugins} plugins, vozes e mais. Cada uma é testada no Emkay toda noite, mostrada no seu idioma e instalada com um toque – ou pela voz: <i class=\"say\">“encontre uma skill de receitas”</i>.",
+  st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> tem as skills feitas para o Emkay e muitas do resto da comunidade OpenVoiceOS – e ainda plugins, vozes e mais. Cada uma é testada no Emkay toda noite, mostrada no seu idioma e instalada com um toque – ou pela voz: <i class=\"say\">“encontre uma skill de receitas”</i>.",
+  st_btn: "Abrir a loja",
+  man_deep: "Quer ir até o fundo – cada componente, cada mensagem no barramento, cada configuração? <a href=\"technical-manual/\">O manual técnico</a> é feito a partir do próprio código, toda noite.",
+  f_tech: "Manual técnico",
+
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
   f_thanks: "Obrigado",
   my_btn: "Abrir my.emkay.ai",
@@ -1549,8 +1607,6 @@ TEXTS["pt-BR"] = {
   w_answers_p: "“Quantas pessoas vivem no Brasil?”: fatos curtos e atuais do Wikidata, mais da Wikipédia, e uma wiki offline para quando a internet está fechada.",
   w_panel_h: "O painel de controle",
   w_panel_p: "O painel de controle padrão do OVOS: configurações, assistente de configuração, backups, instalação de skills e plugins.",
-  w_store_h: "Uma loja de skills",
-  w_store_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a>: skills do OVOS testadas no Emkay, por categoria, no seu idioma, instaladas com um toque, ou por voz: <i class=\"say\">“encontre uma skill de receitas”</i>.",
   w_hw_h: "O aparelho como hardware",
   w_hw_p: "Volume, localização, liga/desliga, sensores (bateria, rede, tela, movimento, luz) e a câmera.",
   langs: "Idiomas: inglês, dinamarquês, alemão, holandês, francês, espanhol, italiano, português (Portugal e Brasil), catalão, galego, basco, sueco e norueguês.",
@@ -1704,6 +1760,15 @@ TEXTS["pt-BR"] = {
 TEXTS["pt-PT"] = {
   _name: "Português (Portugal)",
 
+  // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
+  man_hero: "O manual",
+  st_h: "A loja de skills",
+  st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> tem <b>{mine} skills feitas para o Emkay</b> e <b>{others} do resto da comunidade OpenVoiceOS</b> – e ainda {plugins} plugins, vozes e mais. Cada uma é testada no Emkay todas as noites, mostrada na sua língua e instalada com um toque – ou pela voz: <i class=\"say\">«encontra uma skill de receitas»</i>.",
+  st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> tem as skills feitas para o Emkay e muitas do resto da comunidade OpenVoiceOS – e ainda plugins, vozes e mais. Cada uma é testada no Emkay todas as noites, mostrada na sua língua e instalada com um toque – ou pela voz: <i class=\"say\">«encontra uma skill de receitas»</i>.",
+  st_btn: "Abrir a loja",
+  man_deep: "Quer ir até ao fundo – cada componente, cada mensagem no barramento, cada definição? <a href=\"technical-manual/\">O manual técnico</a> é feito a partir do próprio código, todas as noites.",
+  f_tech: "Manual técnico",
+
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
   f_thanks: "Obrigado",
   my_btn: "Abrir my.emkay.ai",
@@ -1759,8 +1824,6 @@ TEXTS["pt-PT"] = {
   w_answers_p: "“Quantas pessoas vivem em Portugal?”: factos curtos e atuais do Wikidata, mais da Wikipédia, e uma wiki offline para quando a internet está fechada.",
   w_panel_h: "O painel de controlo",
   w_panel_p: "O painel de controlo padrão do OVOS: definições, assistente de configuração, cópias de segurança, instalação de skills e plugins.",
-  w_store_h: "Uma loja de skills",
-  w_store_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a>: skills do OVOS testadas no Emkay, por categoria, na sua língua, instaladas com um toque, ou por voz: <i class=\"say\">“procura uma skill de receitas”</i>.",
   w_hw_h: "O aparelho como hardware",
   w_hw_p: "Volume, localização, ligar/desligar, sensores (bateria, rede, ecrã, movimento, luz) e a câmara.",
   langs: "Línguas: inglês, dinamarquês, alemão, neerlandês, francês, espanhol, italiano, português (Portugal e Brasil), catalão, galego, basco, sueco e norueguês.",
@@ -1914,6 +1977,15 @@ TEXTS["pt-PT"] = {
 TEXTS.ca = {
   _name: "Català",
 
+  // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
+  man_hero: "El manual",
+  st_h: "La botiga de skills",
+  st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> té <b>{mine} skills fetes per a Emkay</b> i <b>{others} de la resta de la comunitat OpenVoiceOS</b> – i a més {plugins} plugins, veus i més. Cadascuna es prova a Emkay cada nit, es mostra en el teu idioma i s’instal·la amb un toc – o amb la veu: <i class=\"say\">«busca una skill de receptes»</i>.",
+  st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> té les skills fetes per a Emkay i moltes de la resta de la comunitat OpenVoiceOS – i a més plugins, veus i més. Cadascuna es prova a Emkay cada nit, es mostra en el teu idioma i s’instal·la amb un toc – o amb la veu: <i class=\"say\">«busca una skill de receptes»</i>.",
+  st_btn: "Obre la botiga",
+  man_deep: "Vols arribar fins al fons – cada component, cada missatge del bus, cada paràmetre? <a href=\"technical-manual/\">El manual tècnic</a> es fa a partir del mateix codi, cada nit.",
+  f_tech: "Manual tècnic",
+
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
   f_thanks: "Gràcies",
   my_btn: "Obre my.emkay.ai",
@@ -1969,8 +2041,6 @@ TEXTS.ca = {
   w_answers_p: "«Quanta gent viu a Catalunya?»: dades breus i actuals de Wikidata, més de la Viquipèdia, i una wiki sense connexió per quan internet és tancat.",
   w_panel_h: "El tauler de control",
   w_panel_p: "El tauler de control estàndard d'OVOS: configuració, assistent, còpies de seguretat, instal·lació de skills i plugins.",
-  w_store_h: "Una botiga de skills",
-  w_store_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a>: skills d'OVOS provats a Emkay, per categoria, en la teva llengua, instal·lats amb un toc, o amb la veu: <i class=\"say\">«busca un skill de receptes»</i>.",
   w_hw_h: "L'aparell com a maquinari",
   w_hw_p: "Volum, ubicació, encesa, sensors (bateria, xarxa, pantalla, moviment, llum) i la càmera.",
   langs: "Llengües: anglès, danès, alemany, neerlandès, francès, castellà, italià, portuguès (Portugal i Brasil), català, gallec, basc, suec i noruec.",
@@ -2124,6 +2194,15 @@ TEXTS.ca = {
 TEXTS.gl = {
   _name: "Galego",
 
+  // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
+  man_hero: "O manual",
+  st_h: "A tenda de skills",
+  st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> ten <b>{mine} skills feitas para Emkay</b> e <b>{others} do resto da comunidade OpenVoiceOS</b> – e ademais {plugins} plugins, voces e máis. Cada unha próbase en Emkay cada noite, amósase no teu idioma e instálase cun toque – ou coa voz: <i class=\"say\">«busca unha skill de receitas»</i>.",
+  st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> ten as skills feitas para Emkay e moitas do resto da comunidade OpenVoiceOS – e ademais plugins, voces e máis. Cada unha próbase en Emkay cada noite, amósase no teu idioma e instálase cun toque – ou coa voz: <i class=\"say\">«busca unha skill de receitas»</i>.",
+  st_btn: "Abrir a tenda",
+  man_deep: "Queres chegar ata o fondo – cada compoñente, cada mensaxe no bus, cada axuste? <a href=\"technical-manual/\">O manual técnico</a> faise a partir do propio código, cada noite.",
+  f_tech: "Manual técnico",
+
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
   f_thanks: "Grazas",
   my_btn: "Abrir my.emkay.ai",
@@ -2179,8 +2258,6 @@ TEXTS.gl = {
   w_answers_p: "«Canta xente vive en Galicia?»: datos breves e actuais de Wikidata, máis da Wikipedia, e unha wiki sen conexión para cando internet está pechado.",
   w_panel_h: "O panel de control",
   w_panel_p: "O panel de control estándar de OVOS: configuración, asistente, copias de seguridade, instalación de skills e plugins.",
-  w_store_h: "Unha tenda de skills",
-  w_store_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a>: skills de OVOS probados en Emkay, por categoría, na túa lingua, instalados cun toque, ou coa voz: <i class=\"say\">«busca un skill de receitas»</i>.",
   w_hw_h: "O aparello como hardware",
   w_hw_p: "Volume, localización, acendido, sensores (batería, rede, pantalla, movemento, luz) e a cámara.",
   langs: "Linguas: inglés, dinamarqués, alemán, neerlandés, francés, castelán, italiano, portugués (Portugal e Brasil), catalán, galego, éuscaro, sueco e noruegués.",
@@ -2334,6 +2411,15 @@ TEXTS.gl = {
 TEXTS.eu = {
   _name: "Euskara",
 
+  // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
+  man_hero: "Eskuliburua",
+  st_h: "Skill denda",
+  st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a>-k <b>Emkayrentzat egindako {mine} skill</b> eta <b>OpenVoiceOS komunitate osotik datozen {others}</b> ditu – eta horrez gain {plugins} plugin, ahots eta gehiago. Bakoitza gauero probatzen da Emkayn, zure hizkuntzan erakusten da eta ukitu batekin instalatzen da – edo ahotsez: <i class=\"say\">«bilatu errezeten skill bat»</i>.",
+  st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a>-k Emkayrentzat egindako skillak eta OpenVoiceOS komunitate osotik datozen asko ditu – eta horrez gain pluginak, ahotsak eta gehiago. Bakoitza gauero probatzen da Emkayn, zure hizkuntzan erakusten da eta ukitu batekin instalatzen da – edo ahotsez: <i class=\"say\">«bilatu errezeten skill bat»</i>.",
+  st_btn: "Ireki denda",
+  man_deep: "Hondoraino joan nahi duzu – osagai bakoitza, busaren mezu bakoitza, ezarpen bakoitza? <a href=\"technical-manual/\">Eskuliburu teknikoa</a> kodetik bertatik egiten da, gauero.",
+  f_tech: "Eskuliburu teknikoa",
+
   // Added Dec 2026: My Emkay, what just happened, lists, the house's lending
   f_thanks: "Eskerrik asko",
   my_btn: "Ireki my.emkay.ai",
@@ -2389,8 +2475,6 @@ TEXTS.eu = {
   w_answers_p: "«Zenbat jende bizi da Euskadin?»: Wikidatako datu labur eta eguneratuak, gehiago Wikipediatik, eta lineaz kanpoko wiki bat internet itxita dagoenerako.",
   w_panel_h: "Kontrol-panela",
   w_panel_p: "OVOSen kontrol-panel estandarra: ezarpenak, konfigurazio-laguntzailea, babeskopiak, skill eta pluginen instalazioa.",
-  w_store_h: "Skill-denda bat",
-  w_store_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a>: Emkay-n probatutako OVOS skillak, kategoriaka, zure hizkuntzan, ukitu batekin instalatuak, edo ahotsez: <i class=\"say\">«bilatu errezeten skill bat»</i>.",
   w_hw_h: "Gailua hardware gisa",
   w_hw_p: "Bolumena, kokapena, piztu/itzali, sentsoreak (bateria, sarea, pantaila, mugimendua, argia) eta kamera.",
   langs: "Hizkuntzak: ingelesa, daniera, alemana, nederlandera, frantsesa, gaztelania, italiera, portugesa (Portugal eta Brasil), katalana, galiziera, euskara, suediera eta norvegiera.",
@@ -2544,6 +2628,15 @@ TEXTS.eu = {
 TEXTS.sv = {
   _name: "Svenska",
 
+  // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
+  man_hero: "Manualen",
+  st_h: "Skill-butiken",
+  st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> har <b>{mine} skills gjorda för Emkay</b> och <b>{others} från resten av OpenVoiceOS-gemenskapen</b> – och dessutom {plugins} plugins, röster och mer. Var och en testas i Emkay varje natt, visas på ditt språk och installeras med ett tryck – eller med rösten: <i class=\"say\">”hitta en skill för recept”</i>.",
+  st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> har de skills som gjorts för Emkay och många från resten av OpenVoiceOS-gemenskapen – och dessutom plugins, röster och mer. Var och en testas i Emkay varje natt, visas på ditt språk och installeras med ett tryck – eller med rösten: <i class=\"say\">”hitta en skill för recept”</i>.",
+  st_btn: "Öppna butiken",
+  man_deep: "Vill du ända ner i maskinrummet – varje komponent, varje meddelande på bussen, varje inställning? <a href=\"technical-manual/\">Den tekniska manualen</a> görs av själva koden, varje natt.",
+  f_tech: "Teknisk manual",
+
   f_thanks: "Tack",
   my_btn: "Öppna my.emkay.ai",
   my_h: "My Emkay – alla dina Emkay som en",
@@ -2601,8 +2694,6 @@ TEXTS.sv = {
   w_answers_p: "”Hur många bor i Sverige?” – korta, aktuella fakta från Wikidata, mer från Wikipedia, och en offline-wiki för när internet är stängt.",
   w_panel_h: "Kontrollpanelen",
   w_panel_p: "OVOS vanliga kontrollpanel: inställningar, installationsguide, säkerhetskopior, installation av skills och plugins.",
-  w_store_h: "En skill-butik",
-  w_store_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a>: OVOS-skills testade i Emkay, efter kategori, på ditt språk, installerade med ett tryck – eller med rösten: <i class=\"say\">”hitta en skill för recept”</i>.",
   w_hw_h: "Enheten som hårdvara",
   w_hw_p: "Volym, plats, ström, sensorer (batteri, nätverk, skärm, rörelse, ljus) och kameran.",
   langs: "Språk: engelska, danska, tyska, nederländska, franska, spanska, italienska, portugisiska (Portugal och Brasilien), katalanska, galiciska, baskiska, svenska och norska.",
@@ -2760,6 +2851,15 @@ TEXTS.sv = {
 TEXTS.nb = {
   _name: "Norsk bokmål",
 
+  // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
+  man_hero: "Manualen",
+  st_h: "Skill-butikken",
+  st_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> har <b>{mine} skills laget for Emkay</b> og <b>{others} fra resten av OpenVoiceOS-fellesskapet</b> – og i tillegg {plugins} plugins, stemmer og mer. Hver eneste testes i Emkay hver natt, vises på ditt språk og installeres med ett trykk – eller med stemmen: <i class=\"say\">«finn en skill for oppskrifter»</i>.",
+  st_p0: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a> har skillene som er laget for Emkay, og mange fra resten av OpenVoiceOS-fellesskapet – og i tillegg plugins, stemmer og mer. Hver eneste testes i Emkay hver natt, vises på ditt språk og installeres med ett trykk – eller med stemmen: <i class=\"say\">«finn en skill for oppskrifter»</i>.",
+  st_btn: "Åpne butikken",
+  man_deep: "Vil du helt ned i maskinrommet – hver komponent, hver melding på bussen, hver innstilling? <a href=\"technical-manual/\">Den tekniske manualen</a> lages av selve koden, hver natt.",
+  f_tech: "Teknisk manual",
+
   f_thanks: "Takk",
   my_btn: "Åpne my.emkay.ai",
   my_h: "My Emkay – alle Emkay-ene dine som én",
@@ -2817,8 +2917,6 @@ TEXTS.nb = {
   w_answers_p: "«Hvor mange bor i Norge?» – korte, oppdaterte fakta fra Wikidata, mer fra Wikipedia, og en offline-wiki for når internett er stengt.",
   w_panel_h: "Kontrollpanelet",
   w_panel_p: "OVOS' vanlige kontrollpanel: innstillinger, oppsettsveiviser, sikkerhetskopier, installasjon av skills og plugins.",
-  w_store_h: "En skill-butikk",
-  w_store_p: "<a href=\"https://store.emkay.ai/\">store.emkay.ai</a>: OVOS-skills testet i Emkay, etter kategori, på ditt språk, installert med ett trykk – eller med stemmen: <i class=\"say\">«finn en skill for oppskrifter»</i>.",
   w_hw_h: "Enheten som maskinvare",
   w_hw_p: "Lydstyrke, plassering, strøm, sensorer (batteri, nettverk, skjerm, bevegelse, lys) og kameraet.",
   langs: "Språk: engelsk, dansk, tysk, nederlandsk, fransk, spansk, italiensk, portugisisk (Portugal og Brasil), katalansk, galisisk, baskisk, svensk og norsk.",
