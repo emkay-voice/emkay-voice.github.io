@@ -55,6 +55,13 @@
  ],
  "items": [
   {
+   "id": 399,
+   "group": "smart-home",
+   "title": "Home buttons: the house's buttons on the screen, room by room",
+   "url": "https://github.com/orgs/emkay-voice/discussions/399",
+   "created": "2026-12-20T20:37:09Z"
+  },
+  {
    "id": 389,
    "group": "emkay-dev",
    "title": "Two manuals: the manual, and the new technical manual – made from the code",
