@@ -1,0 +1,32 @@
+# atlas-sets/*.json: Emkay on OVOS Atlas' map (tools/atlas_sets.mjs), made from Emkay's own lists every
+# night, after the atlas' nightly build. It is committed only when a list changed.
+name: Atlas sets
+
+on:
+  schedule:
+    - cron: "47 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: atlas-sets
+
+jobs:
+  sets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build atlas-sets/
+        run: node tools/atlas_sets.mjs atlas-sets
+      - name: Commit them when they changed
+        run: |
+          git add atlas-sets
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "atlas-sets: Emkay's lists for OVOS Atlas' map"
+          git push
