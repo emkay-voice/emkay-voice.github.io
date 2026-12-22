@@ -55,6 +55,13 @@
  ],
  "items": [
   {
+   "id": 412,
+   "group": "store-skills",
+   "title": "Bricks: find the LEGO brick you're missing – by voice",
+   "url": "https://github.com/orgs/emkay-voice/discussions/412",
+   "created": "2026-12-21T20:29:10Z"
+  },
+  {
    "id": 399,
    "group": "smart-home",
    "title": "Home buttons: the house's buttons on the screen, room by room",
