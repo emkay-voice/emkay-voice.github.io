@@ -6,6 +6,8 @@
   "av",
   "cryptography",
   "hivemind-core",
+  "ovos-bus-names",
+  "ovos-calendar-plugin-caldav",
   "ovos-calendar-plugin-ics",
   "ovos-common-query-pipeline-plugin",
   "ovos-common-reading-pipeline-plugin",
