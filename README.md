@@ -1,4 +1,4 @@
-# emkay.ai
+# <img src='https://raw.githubusercontent.com/emkay-voice/design/main/icons/emkay.png' card_color='#000000' width='50' height='50' style='vertical-align:bottom'/> emkay.ai
 
 The project page of [Emkay](https://github.com/emkay-voice/emkay): OpenVoiceOS in your browser.
 Served by GitHub Pages at https://emkay.ai/.
