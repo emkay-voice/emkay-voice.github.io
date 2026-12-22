@@ -171,7 +171,8 @@ let lang = pickLang();
 function price(name) {
   const cur = CURRENCY[lang] && PRICES[name][CURRENCY[lang]] != null ? CURRENCY[lang] : "EUR";
   const n = PRICES[name][cur];
-  return new Intl.NumberFormat(lang, { style: "currency", currency: cur,
+  // browsers don't all know Basque and Galician; both write prices as Spanish does
+  return new Intl.NumberFormat({ eu: "es", gl: "es" }[lang] || lang, { style: "currency", currency: cur,
     minimumFractionDigits: Number.isInteger(n) ? 0 : 2 }).format(n);
 }
 // [G2] is a source: its number in the list, in the order of SOURCES – only
