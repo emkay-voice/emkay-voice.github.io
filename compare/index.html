@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emkay and the others – compared with Google, Alexa, Apple and Home Assistant</title>
+<meta name="description" content="What Emkay can do, and how it differs from Google, Alexa, Apple and Home Assistant – with a link to every source.">
+<meta name="theme-color" content="#05070a">
+<meta property="og:title" content="Emkay and the others">
+<meta property="og:description" content="Your home is not a data centre: how Emkay differs from Google, Alexa, Apple and Home Assistant, with sources.">
+<meta property="og:image" content="https://emkay.ai/emkay.png">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<!--
+  Emkay compared with the others (emkay.ai/compare/). Everything said about
+  somebody else has a source, shown as a number that leads to the list at the
+  foot of the page: write [G2] in a text and it becomes that link. Prices are
+  written {speaker} and shown in the language's own currency, else in euros.
+  Texts, sources and prices are all in compare/texts.js, with the date they
+  were last checked.
+
+  Built like makers/, kiosk/ and capsule/: the same look, the same language
+  picker and the same remembered language ("emkay-site-lang").
+-->
+<style>
+  :root { --bg: #05070a; --card: #141b24; --ink: #fff; --muted: #8a96a8; --line: #232c38;
+          --accent: #22a7f0; --accent-strong: #1478c8; --soft: #c7d0dc; --code: #0c1118; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); }
+  main { max-width: 980px; margin: 0 auto; padding: 0 22px 60px; }
+
+  .top { display: flex; justify-content: space-between; align-items: center; padding-top: 14px; }
+  .top a { color: var(--soft); text-decoration: none; font-size: 15px; }
+  .top select { background: var(--card); color: var(--soft); border: 1px solid var(--line);
+                border-radius: 20px; padding: 6px 12px; font: inherit; font-size: 14px; }
+
+  .hero { padding: 34px 0 6px; max-width: 760px; }
+  h1 { font-weight: 300; letter-spacing: .3em; font-size: 42px; margin: 0; }
+  h1 small { display: block; letter-spacing: .55em; font-size: 15px; color: var(--muted); margin-top: 6px; }
+  .badge { display: inline-block; margin-top: 18px; padding: 5px 12px; border-radius: 20px; font-size: 14px;
+           color: #ffd479; background: #2a2210; border: 1px solid #5a4818; }
+  .tag { color: var(--soft); margin: 16px 0 24px; font-size: 20px; line-height: 1.45; }
+  .buttons { display: flex; gap: 10px; flex-wrap: wrap; }
+  .open { display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
+          padding: 13px 28px; border-radius: 40px; font-size: 17px; }
+  .open:hover { background: var(--accent-strong); }
+  .open.ghost { background: #1b2430; }
+  .open.ghost:hover { background: #253142; }
+
+  h2 { font-weight: 500; font-size: 24px; margin: 48px 0 12px; }
+  .lead { color: var(--soft); margin: 0 0 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 4px 22px; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .cards.two { grid-template-columns: repeat(2, 1fr); }
+  .cards .card { padding: 16px 20px; }
+  .cards h3 { margin: 0 0 6px; font-size: 17px; }
+  .cards p { margin: 0; color: var(--soft); font-size: 15px; }
+  .cards .icon { font-size: 26px; line-height: 1; margin-bottom: 8px; }
+  .cards .more { display: inline-block; margin-top: 10px; font-size: 14px; text-decoration: none; }
+  .cards .more:hover { text-decoration: underline; }
+  .cards ul { margin: 0; padding-left: 20px; color: var(--soft); font-size: 15px; }
+  .cards li { margin: 6px 0; }
+  sup { line-height: 0; font-size: 11px; }
+  sup a { text-decoration: none; padding: 0 1px; }
+
+  /* side by side: a table on a wide screen, a card per question on a phone */
+  .side { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 14px; line-height: 1.4;
+          background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+  .side th, .side td { text-align: left; vertical-align: top; padding: 11px 12px; border-bottom: 1px solid var(--line); }
+  .side tr:last-child > * { border-bottom: 0; }
+  .side thead th { font-weight: 600; background: var(--code); }
+  .side tbody th { font-weight: 500; color: var(--soft); width: 17%; }
+  .side td { width: 16.6%; color: var(--soft); }
+  .side .us { background: #10283a; color: #fff; }
+  .note { color: var(--muted); font-size: 14px; margin: 12px 0 0; }
+  .sources { color: var(--muted); font-size: 14px; padding-left: 24px; overflow-wrap: anywhere; }
+  .sources li { margin: 4px 0; }
+  .sources li:target { color: #fff; }
+  footer { color: var(--muted); font-size: 14px; text-align: center; margin-top: 56px; }
+
+  @media (max-width: 760px) {
+    .cards, .cards.two { grid-template-columns: 1fr; }
+    .side, .side tbody, .side tr, .side td, .side tbody th { display: block; width: 100%; }
+    .side { background: none; border: 0; border-radius: 0; }
+    .side thead { display: none; }
+    .side tr { background: var(--card); border: 1px solid var(--line); border-radius: 16px; margin-bottom: 14px; overflow: hidden; }
+    .side tbody th { background: var(--code); color: #fff; font-size: 16px; }
+    .side td { display: grid; grid-template-columns: 104px 1fr; gap: 10px; }
+    .side td::before { content: attr(data-who); color: var(--muted); }
+    .side .us::before { color: var(--accent); }
+  }
+</style>
+</head>
+<body>
+<main>
+<div class="top">
+  <a href="../" data-t="back"></a>
+  <select id="lang" aria-label="Language"></select>
+</div>
+
+<section class="hero">
+  <h1>EMKAY<small data-t="sub"></small></h1>
+  <span class="badge" data-t="badge"></span>
+  <p class="tag" data-t="tag"></p>
+  <p class="lead" data-t="intro"></p>
+  <div class="buttons">
+    <a class="open" href="https://app.emkay.ai/" data-t="open"></a>
+    <a class="open ghost" href="#side" data-t="side_btn"></a>
+  </div>
+</section>
+
+<h2 data-t="cloud_h"></h2>
+<div class="card"><p data-t="cloud_p1"></p><p data-t="cloud_p2"></p><p data-t="cloud_p3"></p></div>
+
+<h2 data-t="facts_h"></h2>
+<div class="card"><p data-t="facts_p1"></p><p data-t="facts_p2"></p><p data-t="facts_p3"></p></div>
+
+<h2 data-t="home_h"></h2>
+<div class="card"><p data-t="home_p1"></p><p data-t="home_p2"></p></div>
+
+<h2 data-t="skill_h"></h2>
+<div class="card"><p data-t="skill_p1"></p><p data-t="skill_p2"></p><p data-t="skill_p3"></p></div>
+
+<h2 id="side" data-t="side_h"></h2>
+<table class="side"><thead></thead><tbody></tbody></table>
+<p class="note" data-t="price_note"></p>
+<p class="note" data-t="checked"></p>
+
+<h2 data-t="choose_h"></h2>
+<div class="cards two">
+  <div class="card"><h3 data-t="other_h"></h3><ul data-t="other_l"></ul></div>
+  <div class="card"><h3 data-t="us_h"></h3><ul data-t="us_l"></ul></div>
+</div>
+
+<h2 data-t="src_h"></h2>
+<p class="lead" data-t="src_lead"></p>
+<ol class="sources"></ol>
+
+<!-- where to say it's wrong: Emkay's discussions -->
+<p class="com-line" data-t="com_line" style="margin: 44px 0 0; padding: 14px 18px; border: 1px solid #232c38; border-radius: 14px; color: #c7d0dc; font-size: 15px;"></p>
+<footer>
+  <p><a href="https://github.com/emkay-voice/emkay" data-t="f_source"></a> ·
+     <a href="../">emkay.ai</a> ·
+     <a href="https://openvoiceos.org">OpenVoiceOS</a></p>
+  <p data-t="f_note"></p>
+</footer>
+</main>
+
+<script src="texts.js"></script>
+<script>
+// The page's language, as on the front page: ?lang=, then the one picked
+// before (shared with the front page), then the browser's; English as fallback.
+const LANGS = Object.keys(TEXTS);
+function pickLang() {
+  const q = new URLSearchParams(location.search).get("lang");
+  let saved = null;
+  try { saved = localStorage.getItem("emkay-site-lang"); } catch {}
+  for (const want of [q, saved, ...(navigator.languages || [navigator.language])]) {
+    if (!want) continue;
+    // Norwegian as "no" or "nn" reads the Bokmål texts
+    const w = want.toLowerCase().replace(/^(no|nn)(?=-|$)/, "nb");
+    const hit = LANGS.find((l) => l.toLowerCase() === w) || LANGS.find((l) => l.split("-")[0].toLowerCase() === w.split("-")[0]);
+    if (hit) return hit;
+  }
+  return "en";
+}
+let lang = pickLang();
+
+// {speaker} is a price: in the language's currency, else in euros
+function price(name) {
+  const cur = CURRENCY[lang] && PRICES[name][CURRENCY[lang]] != null ? CURRENCY[lang] : "EUR";
+  const n = PRICES[name][cur];
+  return new Intl.NumberFormat(lang, { style: "currency", currency: cur,
+    minimumFractionDigits: Number.isInteger(n) ? 0 : 2 }).format(n);
+}
+// [G2] is a source: its number in the list, in the order of SOURCES – only
+// the ones this language's texts use
+let IDS = [];
+const used = () => { const all = JSON.stringify({ ...TEXTS.en, ...TEXTS[lang] }); return Object.keys(SOURCES).filter((id) => all.includes(`[${id}]`)); };
+const fill = (text) => text
+  .replace(/\{(\w+)\}/g, (_, name) => price(name))
+  .replace(/(\s*\[[A-Z]\d+\])+/g, (all) => `<sup>${all.match(/[A-Z]\d+/g).map((id) =>
+    `<a href="#${id}">${IDS.indexOf(id) + 1}</a>`).join(", ")}</sup>`);
+const raw = (key) => TEXTS[lang][key] ?? TEXTS.en[key];
+const t = (key) => fill(raw(key));
+
+function render() {
+  IDS = used();
+  document.documentElement.lang = lang;
+  document.title = t("title");
+  document.querySelector('meta[name="description"]').content = t("description");
+  // texts may hold <b>, <code> and links: they are ours, from texts.js
+  document.querySelectorAll("[data-t]").forEach((el) => { el.innerHTML = t(el.dataset.t); });
+  const who = raw("who");
+  document.querySelector(".side thead").innerHTML =
+    `<tr><td></td>${who.map((w, i) => `<th scope="col"${i ? "" : ' class="us"'}>${w}</th>`).join("")}</tr>`;
+  document.querySelector(".side tbody").innerHTML = raw("rows").map(([q, ...cells]) =>
+    `<tr><th scope="row">${fill(q)}</th>${cells.map((c, i) =>
+      `<td data-who="${who[i]}"${i ? "" : ' class="us"'}><span>${fill(c)}</span></td>`).join("")}</tr>`).join("");
+  document.querySelector(".sources").innerHTML = IDS.map((id) =>
+    `<li id="${id}"><a href="${SOURCES[id][1]}">${SOURCES[id][0]}</a></li>`).join("");
+}
+
+const picker = document.getElementById("lang");
+for (const l of LANGS) picker.append(new Option(TEXTS[l]._name, l));
+picker.value = lang;
+picker.onchange = () => {
+  lang = picker.value;
+  try { localStorage.setItem("emkay-site-lang", lang); } catch {}
+  render();
+};
+render();
+</script>
+</body>
+</html>
