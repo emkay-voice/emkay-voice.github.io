@@ -6,6 +6,8 @@
 const TEXTS = {};
 
 TEXTS.en = {
+  hai_assist_h: "Emkay in Assist",
+  hai_assist_p: "Emkay can answer in Home Assistant's Assist too: Settings → Voice assistants, and choose Emkay Home as the conversation agent.",
   com_line: "Questions, ideas or something to show? Join in at <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> and <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> in Emkay's discussions on GitHub – reading needs no account.",
   _name: "English",
 
@@ -182,6 +184,8 @@ TEXTS.en = {
 };
 
 TEXTS.da = {
+  hai_assist_h: "Emkay i Assist",
+  hai_assist_p: "Emkay kan også svare i Home Assistants Assist: Indstillinger → Stemmeassistenter, og vælg Emkay Home som samtaleagent.",
   com_line: "Spørgsmål, idéer eller noget at vise frem? Vær med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> og <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> i Emkays diskussioner på GitHub – det kræver ingen konto at læse med.",
   _name: "Dansk",
 
@@ -358,6 +362,8 @@ TEXTS.da = {
 };
 
 TEXTS.de = {
+  hai_assist_h: "Emkay in Assist",
+  hai_assist_p: "Emkay kann auch in Assist von Home Assistant antworten: Einstellungen → Sprachassistenten, und dort Emkay Home als Konversationsagent wählen.",
   com_line: "Fragen, Ideen oder etwas zum Zeigen? Mach mit in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> und <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> in Emkays Diskussionen auf GitHub – zum Lesen braucht man kein Konto.",
   _name: "Deutsch",
 
@@ -534,6 +540,8 @@ TEXTS.de = {
 };
 
 TEXTS.nl = {
+  hai_assist_h: "Emkay in Assist",
+  hai_assist_p: "Emkay kan ook antwoorden in Assist van Home Assistant: Instellingen → Spraakassistenten, en kies Emkay Home als gespreksagent.",
   com_line: "Vragen, ideeën of iets om te laten zien? Doe mee in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> in de discussies van Emkay op GitHub – meelezen kan zonder account.",
   _name: "Nederlands",
 
@@ -710,6 +718,8 @@ TEXTS.nl = {
 };
 
 TEXTS.fr = {
+  hai_assist_h: "Emkay dans Assist",
+  hai_assist_p: "Emkay peut aussi répondre dans Assist de Home Assistant : Paramètres → Assistants vocaux, puis choisissez Emkay Home comme agent de conversation.",
   com_line: "Des questions, des idées ou quelque chose à montrer ? Rejoignez <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> et <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> dans les discussions d'Emkay sur GitHub – pas besoin de compte pour lire.",
   _name: "Français",
 
@@ -886,6 +896,8 @@ TEXTS.fr = {
 };
 
 TEXTS.es = {
+  hai_assist_h: "Emkay en Assist",
+  hai_assist_p: "Emkay también puede responder en Assist de Home Assistant: Ajustes → Asistentes de voz, y elige Emkay Home como agente de conversación.",
   com_line: "¿Preguntas, ideas o algo que enseñar? Participa en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> y <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> en las discusiones de Emkay en GitHub; para leer no hace falta cuenta.",
   _name: "Español",
 
@@ -1062,6 +1074,8 @@ TEXTS.es = {
 };
 
 TEXTS.it = {
+  hai_assist_h: "Emkay in Assist",
+  hai_assist_p: "Emkay può rispondere anche in Assist di Home Assistant: Impostazioni → Assistenti vocali, e scegli Emkay Home come agente di conversazione.",
   com_line: "Domande, idee o qualcosa da mostrare? Partecipa in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> nelle discussioni di Emkay su GitHub – per leggere non serve un account.",
   _name: "Italiano",
 
@@ -1238,6 +1252,8 @@ TEXTS.it = {
 };
 
 TEXTS["pt-BR"] = {
+  hai_assist_h: "Emkay no Assist",
+  hai_assist_p: "O Emkay também pode responder no Assist do Home Assistant: Configurações → Assistentes de voz, e escolha Emkay Home como agente de conversa.",
   com_line: "Perguntas, ideias ou algo para mostrar? Participe em <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> nas discussões do Emkay no GitHub – para ler não é preciso conta.",
   _name: "Português (Brasil)",
 
@@ -1414,6 +1430,8 @@ TEXTS["pt-BR"] = {
 };
 
 TEXTS["pt-PT"] = {
+  hai_assist_h: "Emkay no Assist",
+  hai_assist_p: "O Emkay também pode responder no Assist do Home Assistant: Definições → Assistentes de voz, e escolhe Emkay Home como agente de conversação.",
   com_line: "Perguntas, ideias ou algo para mostrar? Participe em <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> nas discussões do Emkay no GitHub – para ler não é preciso conta.",
   ...TEXTS["pt-BR"],
   _name: "Português (Portugal)",
@@ -1579,6 +1597,8 @@ TEXTS["pt-PT"] = {
 };
 
 TEXTS.ca = {
+  hai_assist_h: "Emkay a Assist",
+  hai_assist_p: "Emkay també pot respondre a Assist de Home Assistant: Configuració → Assistents de veu, i tria Emkay Home com a agent de conversa.",
   com_line: "Preguntes, idees o alguna cosa per ensenyar? Participa a <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> a les discussions de l'Emkay a GitHub; per llegir no cal cap compte.",
   _name: "Català",
 
@@ -1755,6 +1775,8 @@ TEXTS.ca = {
 };
 
 TEXTS.gl = {
+  hai_assist_h: "Emkay en Assist",
+  hai_assist_p: "Emkay tamén pode responder en Assist de Home Assistant: Configuración → Asistentes de voz, e escolle Emkay Home como axente de conversa.",
   com_line: "Preguntas, ideas ou algo que amosar? Participa en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> nas discusións de Emkay en GitHub; para ler non fai falla conta.",
   _name: "Galego",
 
@@ -1931,6 +1953,8 @@ TEXTS.gl = {
 };
 
 TEXTS.eu = {
+  hai_assist_h: "Emkay Assist-en",
+  hai_assist_p: "Emkay-k Home Assistant-en Assist-en ere erantzun dezake: Ezarpenak → Ahots-laguntzaileak, eta aukeratu Emkay Home elkarrizketa-agente gisa.",
   com_line: "Galderak, ideiak edo erakusteko zerbait? Parte hartu <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> eta <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> atalean, Emkayren GitHubeko eztabaidetan – irakurtzeko ez da konturik behar.",
   _name: "Euskara",
 
@@ -2107,6 +2131,8 @@ TEXTS.eu = {
 };
 
 TEXTS.sv = {
+  hai_assist_h: "Emkay i Assist",
+  hai_assist_p: "Emkay kan också svara i Home Assistants Assist: Inställningar → Röstassistenter, och välj Emkay Home som samtalsagent.",
   com_line: "Frågor, idéer eller något att visa? Var med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> och <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> i Emkays diskussioner på GitHub – för att läsa behövs inget konto.",
   _name: "Svenska",
 
@@ -2282,6 +2308,8 @@ TEXTS.sv = {
 };
 
 TEXTS.nb = {
+  hai_assist_h: "Emkay i Assist",
+  hai_assist_p: "Emkay kan også svare i Home Assistants Assist: Innstillinger → Taleassistenter, og velg Emkay Home som samtaleagent.",
   com_line: "Spørsmål, ideer eller noe å vise frem? Bli med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> og <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> i Emkays diskusjoner på GitHub – det trengs ingen konto for å lese.",
   _name: "Norsk bokmål",
 
