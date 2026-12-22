@@ -6,6 +6,7 @@
 const TEXTS = {};
 
 TEXTS.en = {
+  haapp_inside: "<b>In Home Assistant's side menu:</b> turn it on for the app, and the house's page opens inside Home Assistant. The house still asks for its own password. <b>Whisper or Piper in Home Assistant already?</b> Then the house can use them: choose it under <i>Speech</i> on the control panel.",
   hai_assist_h: "Emkay in Assist",
   hai_assist_p: "Emkay can answer in Home Assistant's Assist too: Settings → Voice assistants, and choose Emkay Home as the conversation agent.",
   com_line: "Questions, ideas or something to show? Join in at <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> and <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> in Emkay's discussions on GitHub – reading needs no account.",
@@ -184,6 +185,7 @@ TEXTS.en = {
 };
 
 TEXTS.da = {
+  haapp_inside: "<b>I Home Assistants sidemenu:</b> slå det til for appen, så åbner husets side inde i Home Assistant. Huset spørger stadig om sin egen adgangskode. <b>Har du allerede Whisper eller Piper i Home Assistant?</b> Så kan huset bruge dem: vælg det under <i>Tale</i> på kontrolpanelet.",
   hai_assist_h: "Emkay i Assist",
   hai_assist_p: "Emkay kan også svare i Home Assistants Assist: Indstillinger → Stemmeassistenter, og vælg Emkay Home som samtaleagent.",
   com_line: "Spørgsmål, idéer eller noget at vise frem? Vær med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> og <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> i Emkays diskussioner på GitHub – det kræver ingen konto at læse med.",
@@ -362,6 +364,7 @@ TEXTS.da = {
 };
 
 TEXTS.de = {
+  haapp_inside: "<b>Im Seitenmenü von Home Assistant:</b> schalt es für die App ein, dann öffnet sich die Seite des Hauses in Home Assistant. Das Haus fragt trotzdem nach seinem eigenen Passwort. <b>Schon Whisper oder Piper in Home Assistant?</b> Dann kann das Haus sie nutzen: wähl es im Bedienfeld unter <i>Sprache</i>.",
   hai_assist_h: "Emkay in Assist",
   hai_assist_p: "Emkay kann auch in Assist von Home Assistant antworten: Einstellungen → Sprachassistenten, und dort Emkay Home als Konversationsagent wählen.",
   com_line: "Fragen, Ideen oder etwas zum Zeigen? Mach mit in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> und <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> in Emkays Diskussionen auf GitHub – zum Lesen braucht man kein Konto.",
@@ -540,6 +543,7 @@ TEXTS.de = {
 };
 
 TEXTS.nl = {
+  haapp_inside: "<b>In het zijmenu van Home Assistant:</b> zet het aan voor de app, dan opent de pagina van het huis in Home Assistant. Het huis vraagt nog steeds om zijn eigen wachtwoord. <b>Al Whisper of Piper in Home Assistant?</b> Dan kan het huis ze gebruiken: kies het onder <i>Spraak</i> op het bedieningspaneel.",
   hai_assist_h: "Emkay in Assist",
   hai_assist_p: "Emkay kan ook antwoorden in Assist van Home Assistant: Instellingen → Spraakassistenten, en kies Emkay Home als gespreksagent.",
   com_line: "Vragen, ideeën of iets om te laten zien? Doe mee in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> in de discussies van Emkay op GitHub – meelezen kan zonder account.",
@@ -718,6 +722,7 @@ TEXTS.nl = {
 };
 
 TEXTS.fr = {
+  haapp_inside: "<b>Dans le menu latéral de Home Assistant :</b> activez-le pour l'app, et la page de la maison s'ouvre dans Home Assistant. La maison demande toujours son propre mot de passe. <b>Déjà Whisper ou Piper dans Home Assistant ?</b> La maison peut les utiliser : choisissez-le sous <i>Voix</i> dans le panneau de contrôle.",
   hai_assist_h: "Emkay dans Assist",
   hai_assist_p: "Emkay peut aussi répondre dans Assist de Home Assistant : Paramètres → Assistants vocaux, puis choisissez Emkay Home comme agent de conversation.",
   com_line: "Des questions, des idées ou quelque chose à montrer ? Rejoignez <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> et <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> dans les discussions d'Emkay sur GitHub – pas besoin de compte pour lire.",
@@ -896,6 +901,7 @@ TEXTS.fr = {
 };
 
 TEXTS.es = {
+  haapp_inside: "<b>En el menú lateral de Home Assistant:</b> actívalo para la app, y la página de la casa se abre dentro de Home Assistant. La casa sigue pidiendo su propia contraseña. <b>¿Ya tienes Whisper o Piper en Home Assistant?</b> La casa puede usarlos: elígelo en <i>Voz</i> en el panel de control.",
   hai_assist_h: "Emkay en Assist",
   hai_assist_p: "Emkay también puede responder en Assist de Home Assistant: Ajustes → Asistentes de voz, y elige Emkay Home como agente de conversación.",
   com_line: "¿Preguntas, ideas o algo que enseñar? Participa en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> y <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> en las discusiones de Emkay en GitHub; para leer no hace falta cuenta.",
@@ -1074,6 +1080,7 @@ TEXTS.es = {
 };
 
 TEXTS.it = {
+  haapp_inside: "<b>Nel menu laterale di Home Assistant:</b> attivalo per l'app, e la pagina della casa si apre dentro Home Assistant. La casa chiede comunque la sua password. <b>Hai già Whisper o Piper in Home Assistant?</b> La casa può usarli: sceglilo sotto <i>Ascolto e voce</i> nel pannello di controllo.",
   hai_assist_h: "Emkay in Assist",
   hai_assist_p: "Emkay può rispondere anche in Assist di Home Assistant: Impostazioni → Assistenti vocali, e scegli Emkay Home come agente di conversazione.",
   com_line: "Domande, idee o qualcosa da mostrare? Partecipa in <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> nelle discussioni di Emkay su GitHub – per leggere non serve un account.",
@@ -1252,6 +1259,7 @@ TEXTS.it = {
 };
 
 TEXTS["pt-BR"] = {
+  haapp_inside: "<b>No menu lateral do Home Assistant:</b> ative para o app, e a página da casa abre dentro do Home Assistant. A casa continua pedindo a própria senha. <b>Já tem Whisper ou Piper no Home Assistant?</b> A casa pode usá-los: escolha em <i>Voz</i> no painel de controle.",
   hai_assist_h: "Emkay no Assist",
   hai_assist_p: "O Emkay também pode responder no Assist do Home Assistant: Configurações → Assistentes de voz, e escolha Emkay Home como agente de conversa.",
   com_line: "Perguntas, ideias ou algo para mostrar? Participe em <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> nas discussões do Emkay no GitHub – para ler não é preciso conta.",
@@ -1430,6 +1438,7 @@ TEXTS["pt-BR"] = {
 };
 
 TEXTS["pt-PT"] = {
+  haapp_inside: "<b>No menu lateral do Home Assistant:</b> ativa-o para a app, e a página da casa abre dentro do Home Assistant. A casa continua a pedir a sua própria palavra-passe. <b>Já tens Whisper ou Piper no Home Assistant?</b> A casa pode usá-los: escolhe em <i>Voz</i> no painel de controlo.",
   hai_assist_h: "Emkay no Assist",
   hai_assist_p: "O Emkay também pode responder no Assist do Home Assistant: Definições → Assistentes de voz, e escolhe Emkay Home como agente de conversação.",
   com_line: "Perguntas, ideias ou algo para mostrar? Participe em <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> nas discussões do Emkay no GitHub – para ler não é preciso conta.",
@@ -1597,6 +1606,7 @@ TEXTS["pt-PT"] = {
 };
 
 TEXTS.ca = {
+  haapp_inside: "<b>Al menú lateral de Home Assistant:</b> activa-ho per a l'app, i la pàgina de la casa s'obre dins de Home Assistant. La casa continua demanant la seva pròpia contrasenya. <b>Ja tens Whisper o Piper a Home Assistant?</b> La casa els pot fer servir: tria-ho a <i>Veu</i> al tauler de control.",
   hai_assist_h: "Emkay a Assist",
   hai_assist_p: "Emkay també pot respondre a Assist de Home Assistant: Configuració → Assistents de veu, i tria Emkay Home com a agent de conversa.",
   com_line: "Preguntes, idees o alguna cosa per ensenyar? Participa a <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> a les discussions de l'Emkay a GitHub; per llegir no cal cap compte.",
@@ -1775,6 +1785,7 @@ TEXTS.ca = {
 };
 
 TEXTS.gl = {
+  haapp_inside: "<b>No menú lateral de Home Assistant:</b> actívao para a app, e a páxina da casa ábrese dentro de Home Assistant. A casa segue pedindo o seu propio contrasinal. <b>Xa tes Whisper ou Piper en Home Assistant?</b> A casa pode usalos: escólleo en <i>Voz</i> no panel de control.",
   hai_assist_h: "Emkay en Assist",
   hai_assist_p: "Emkay tamén pode responder en Assist de Home Assistant: Configuración → Asistentes de voz, e escolle Emkay Home como axente de conversa.",
   com_line: "Preguntas, ideas ou algo que amosar? Participa en <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> e <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> nas discusións de Emkay en GitHub; para ler non fai falla conta.",
@@ -1953,6 +1964,7 @@ TEXTS.gl = {
 };
 
 TEXTS.eu = {
+  haapp_inside: "<b>Home Assistant-en alboko menuan:</b> aktibatu aplikaziorako, eta etxearen orria Home Assistant barruan irekiko da. Etxeak bere pasahitza eskatzen jarraituko du. <b>Whisper edo Piper badaukazu Home Assistant-en?</b> Etxeak erabil ditzake: aukeratu <i>Ahotsa</i> atalean, kontrol-panelean.",
   hai_assist_h: "Emkay Assist-en",
   hai_assist_p: "Emkay-k Home Assistant-en Assist-en ere erantzun dezake: Ezarpenak → Ahots-laguntzaileak, eta aukeratu Emkay Home elkarrizketa-agente gisa.",
   com_line: "Galderak, ideiak edo erakusteko zerbait? Parte hartu <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> eta <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> atalean, Emkayren GitHubeko eztabaidetan – irakurtzeko ez da konturik behar.",
@@ -2131,6 +2143,7 @@ TEXTS.eu = {
 };
 
 TEXTS.sv = {
+  haapp_inside: "<b>I Home Assistants sidomeny:</b> slå på det för appen, så öppnas husets sida inne i Home Assistant. Huset frågar fortfarande efter sitt eget lösenord. <b>Har du redan Whisper eller Piper i Home Assistant?</b> Då kan huset använda dem: välj det under <i>Tal</i> på kontrollpanelen.",
   hai_assist_h: "Emkay i Assist",
   hai_assist_p: "Emkay kan också svara i Home Assistants Assist: Inställningar → Röstassistenter, och välj Emkay Home som samtalsagent.",
   com_line: "Frågor, idéer eller något att visa? Var med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> och <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> i Emkays diskussioner på GitHub – för att läsa behövs inget konto.",
@@ -2308,6 +2321,7 @@ TEXTS.sv = {
 };
 
 TEXTS.nb = {
+  haapp_inside: "<b>I Home Assistants sidemeny:</b> slå det på for appen, så åpnes husets side inne i Home Assistant. Huset spør fortsatt om sitt eget passord. <b>Har du allerede Whisper eller Piper i Home Assistant?</b> Da kan huset bruke dem: velg det under <i>Tale</i> på kontrollpanelet.",
   hai_assist_h: "Emkay i Assist",
   hai_assist_p: "Emkay kan også svare i Home Assistants Assist: Innstillinger → Taleassistenter, og velg Emkay Home som samtaleagent.",
   com_line: "Spørsmål, ideer eller noe å vise frem? Bli med i <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-home-help\">Emkay Home Help</a> og <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/smart-home\">Smart home</a> i Emkays diskusjoner på GitHub – det trengs ingen konto for å lese.",
