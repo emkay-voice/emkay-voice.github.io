@@ -11,6 +11,7 @@
   "ovos-build-buddy-plugin-lego",
   "ovos-bus-names",
   "ovos-calendar-plugin-caldav",
+  "ovos-calendar-plugin-homeassistant",
   "ovos-calendar-plugin-ics",
   "ovos-common-query-pipeline-plugin",
   "ovos-common-reading-pipeline-plugin",

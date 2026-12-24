@@ -59,6 +59,7 @@
   "ovos-peer-persona-plugin",
   "ovos-phal-plugin-browser",
   "ovos-phal-plugin-calendar",
+  "ovos-phal-plugin-esphome",
   "ovos-phal-plugin-ha-link",
   "ovos-phal-plugin-home",
   "ovos-phal-plugin-media-lender",
