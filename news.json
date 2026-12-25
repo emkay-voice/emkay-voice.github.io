@@ -55,6 +55,58 @@
  ],
  "items": [
   {
+   "id": 455,
+   "group": "teachers",
+   "title": "A first book about talking computers, from about 12 years",
+   "url": "https://github.com/orgs/emkay-voice/discussions/455",
+   "created": "2026-12-25T23:41:03Z"
+  },
+  {
+   "id": 454,
+   "group": "emkay-dev",
+   "title": "Four books for those who make skills – and I'd like to know where you get stuck",
+   "url": "https://github.com/orgs/emkay-voice/discussions/454",
+   "created": "2026-12-25T23:41:02Z"
+  },
+  {
+   "id": 453,
+   "group": "announcements",
+   "title": "New: books.emkay.ai – nine free books you can try while you read",
+   "url": "https://github.com/orgs/emkay-voice/discussions/453",
+   "created": "2026-12-25T23:41:01Z",
+   "speak": {
+    "en": "There is a bookshelf now, at books dot emkay dot AI. Nine free books about how I work, how to make a skill, and what leaves the house. Some of them bring an Emkay of their own, so you can try things while you read. They are drafts, so tell us if something is wrong.",
+    "da": "Der er kommet en boghylde på books punktum emkay punktum AI. Ni gratis bøger om, hvordan jeg virker, hvordan man laver en skill, og hvad der forlader huset. Nogle af dem har deres egen Emkay med, så du kan prøve tingene, mens du læser. De er på engelsk, og de er kladder, så sig til, hvis noget er forkert.",
+    "de": "Es gibt jetzt ein Bücherregal unter books Punkt emkay Punkt AI. Neun kostenlose Bücher darüber, wie ich funktioniere, wie man einen Skill macht und was das Haus verlässt. Einige bringen ihren eigenen Emkay mit, damit du beim Lesen alles ausprobieren kannst. Sie sind auf Englisch und noch Entwürfe, also sag Bescheid, wenn etwas nicht stimmt.",
+    "nl": "Er is nu een boekenplank op books punt emkay punt AI. Negen gratis boeken over hoe ik werk, hoe je een skill maakt en wat het huis verlaat. Sommige hebben hun eigen Emkay bij zich, zodat je dingen kunt proberen terwijl je leest. Ze zijn in het Engels en nog in concept, dus laat het weten als er iets niet klopt.",
+    "fr": "Il y a maintenant une étagère de livres sur books point emkay point AI. Neuf livres gratuits sur ma façon de fonctionner, sur la création d'une skill et sur ce qui sort de la maison. Certains ont leur propre Emkay, pour essayer tout en lisant. Ils sont en anglais et encore à l'état de brouillon, alors dis-nous si quelque chose est faux.",
+    "es": "Ahora hay una estantería en books punto emkay punto AI. Nueve libros gratis sobre cómo funciono, cómo hacer una skill y qué sale de casa. Algunos traen su propio Emkay para que pruebes las cosas mientras lees. Están en inglés y son borradores, así que avisa si algo está mal.",
+    "it": "Adesso c'è uno scaffale di libri su books punto emkay punto AI. Nove libri gratuiti su come funziono, come si crea una skill e che cosa esce di casa. Alcuni hanno un Emkay tutto loro, così puoi provare mentre leggi. Sono in inglese e sono ancora bozze, quindi facci sapere se qualcosa è sbagliato.",
+    "pt-BR": "Agora há uma estante em books ponto emkay ponto AI. Nove livros gratuitos sobre como eu funciono, como criar uma skill e o que sai de casa. Alguns trazem um Emkay próprio, para você experimentar enquanto lê. Estão em inglês e ainda são rascunhos, então avise se algo estiver errado.",
+    "pt-PT": "Agora há uma estante em books ponto emkay ponto AI. Nove livros gratuitos sobre como eu funciono, como fazer uma skill e o que sai de casa. Alguns trazem um Emkay próprio, para poderes experimentar enquanto lês. Estão em inglês e ainda são rascunhos, por isso avisa se algo estiver errado.",
+    "ca": "Ara hi ha una prestatgeria a books punt emkay punt AI. Nou llibres gratuïts sobre com funciono, com es fa una skill i què surt de casa. Alguns porten el seu propi Emkay perquè puguis provar les coses mentre llegeixes. Són en anglès i encara són esborranys, així que avisa si hi ha res malament.",
+    "gl": "Agora hai un andel en books punto emkay punto AI. Nove libros de balde sobre como funciono, como facer unha skill e que sae da casa. Algúns traen o seu propio Emkay para que probes as cousas mentres les. Están en inglés e aínda son borradores, así que avisa se hai algo mal.",
+    "eu": "Orain liburu-apal bat dago books puntu emkay puntu AI helbidean. Doako bederatzi liburu: nola funtzionatzen dudan, nola egin skill bat eta zer ateratzen den etxetik. Batzuek beren Emkay propioa dakarte, irakurri bitartean gauzak probatzeko. Ingelesez daude eta zirriborroak dira oraindik; esan zerbait gaizki badago.",
+    "sv": "Nu finns det en bokhylla på books punkt emkay punkt AI. Nio gratis böcker om hur jag fungerar, hur man gör en skill och vad som lämnar huset. Några av dem har en egen Emkay med sig, så att du kan prova medan du läser. De är på engelska och är utkast, så säg till om något är fel.",
+    "nb": "Nå finnes det en bokhylle på books punktum emkay punktum AI. Ni gratis bøker om hvordan jeg virker, hvordan man lager en skill, og hva som forlater huset. Noen av dem har sin egen Emkay med, så du kan prøve ting mens du leser. De er på engelsk, og de er utkast, så si fra hvis noe er feil."
+   },
+   "titles": {
+    "da": "Nyt: books.emkay.ai – ni gratis bøger, du kan prøve af, mens du læser",
+    "de": "Neu: books.emkay.ai – neun kostenlose Bücher zum Ausprobieren beim Lesen",
+    "nl": "Nieuw: books.emkay.ai – negen gratis boeken om tijdens het lezen uit te proberen",
+    "fr": "Nouveau : books.emkay.ai – neuf livres gratuits à essayer en lisant",
+    "es": "Nuevo: books.emkay.ai – nueve libros gratis para probar mientras lees",
+    "it": "Novità: books.emkay.ai – nove libri gratuiti da provare mentre leggi",
+    "pt-BR": "Novidade: books.emkay.ai – nove livros gratuitos para experimentar enquanto você lê",
+    "pt-PT": "Novidade: books.emkay.ai – nove livros gratuitos para experimentar enquanto lês",
+    "ca": "Nou: books.emkay.ai – nou llibres gratuïts per provar mentre llegeixes",
+    "gl": "Novo: books.emkay.ai – nove libros de balde para probar mentres les",
+    "eu": "Berria: books.emkay.ai – doako bederatzi liburu, irakurri ahala probatzeko",
+    "sv": "Nytt: books.emkay.ai – nio gratis böcker att prova medan du läser",
+    "nb": "Nytt: books.emkay.ai – ni gratis bøker du kan prøve ut mens du leser"
+   }
+  },
+  {
    "id": 432,
    "group": "store-skills",
    "title": "Inside Voice: how loud are we – and could we keep it down a little?",
