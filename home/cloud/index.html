@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emkay Home</title>
+<meta name="description" content="">
+<meta name="theme-color" content="#05070a">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Emkay Home – the OpenVoiceOS for your house">
+<meta property="og:image" content="https://emkay.ai/emkay.png">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<!--
+  A guide on emkay.ai/home/: a house in the cloud (emkay-home#157, its cloud/).
+  This page makes the key to the house, in the browser: the server only gets its
+  SHA-256, and the key itself goes nowhere but into the link to the house. Then
+  it looks for the house on the address it was given, until it answers.
+  Texts and look as in the other guides (home/texts.js, site.js, site.css).
+-->
+<link rel="stylesheet" href="../site.css">
+<style>
+  button.btn { border: 0; cursor: pointer; }
+  #again { background: #1d232b; color: #fff; }
+  #find ~ #built, label { display: block; }
+  .card.pad:has(#find) { padding-block: 20px; }
+  #recipe { display: block; white-space: pre-wrap; word-break: break-all; margin: 12px 0; }
+  .field { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+  .field input { flex: 1 1 220px; font: inherit; color: #fff; background: #05070a; border: 1px solid #232c38; border-radius: 12px; padding: 12px 14px; }
+  .field input:focus-visible { outline: 2px solid #22a7f0; outline-offset: 2px; }
+  #site { display: block; width: min(300px, 80%); margin: 18px auto 6px; }
+  #site .part { opacity: .12; transition: opacity 1.2s; }
+  #site.s1 .p1, #site.s2 :is(.p1, .p2), #site.s3 :is(.p1, .p2, .p3), #site.s4 .part { opacity: 1; }
+  #site .window { fill: #1d232b; transition: fill 1.5s; }
+  #site.s4 .window { fill: #ffc93c; }
+  #how { text-align: center; min-height: 3em; }
+  #in { display: table; margin: 0 auto; }
+  [hidden] { display: none !important; }
+  @media (prefers-reduced-motion: reduce) { #site * { transition: none !important; } }
+</style>
+</head>
+<body data-page="cloud">
+<main>
+<div class="top">
+  <a href="../" data-t="nav_home"></a>
+  <select id="lang" aria-label="Language"></select>
+</div>
+
+<section class="hero small">
+  <img src="../icon.svg" alt="">
+  <h1 data-t="cloud_title"></h1>
+  <p class="tag" data-t="cloud_lead"></p>
+</section>
+
+<h2 data-t="cloud_know_h"></h2>
+<div class="card">
+  <ul>
+    <li data-t="cloud_know_1"></li>
+    <li data-t="cloud_know_2"></li>
+    <li data-t="cloud_know_3"></li>
+  </ul>
+</div>
+
+<h2 data-t="cloud_1_h"></h2>
+<div class="card pad">
+  <ol class="steps">
+    <li data-t="cloud_1_1"></li>
+    <li data-t="cloud_1_2"></li>
+    <li><span data-t="cloud_1_3"></span>
+      <code id="recipe" class="inline"></code>
+      <button id="copy-recipe" class="btn" type="button"></button>
+    </li>
+    <li data-t="cloud_1_4"></li>
+  </ol>
+</div>
+
+<h2 data-t="cloud_2_h"></h2>
+<div class="card pad">
+  <label for="address" data-t="cloud_2_p"></label>
+  <form class="field" id="find">
+    <input id="address" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="203.0.113.7">
+    <button class="btn" data-t="cloud_2_go"></button>
+  </form>
+  <div id="built" hidden>
+    <svg id="site" viewBox="0 0 300 210" aria-hidden="true">
+      <rect x="10" y="186" width="280" height="4" rx="2" fill="#232c38"/>
+      <rect class="part p1" x="56" y="172" width="188" height="14" rx="3" fill="#8a96a8"/>
+      <g class="part p2"><rect x="66" y="92" width="168" height="80" fill="#141b24" stroke="#22a7f0" stroke-width="3"/>
+        <rect x="136" y="122" width="30" height="50" rx="3" fill="#1478c8"/>
+        <rect class="window" x="84" y="112" width="34" height="30" rx="3"/><rect class="window" x="184" y="112" width="34" height="30" rx="3"/></g>
+      <path class="part p3" d="M46 94 150 24l104 70z" fill="#0f6ab3" stroke="#22a7f0" stroke-width="3" stroke-linejoin="round"/>
+    </svg>
+    <p id="how" role="status"></p>
+    <a id="in" class="btn" hidden data-t="cloud_in"></a>
+  </div>
+</div>
+
+<h2 data-t="cloud_key_h"></h2>
+<p class="lead" data-t="cloud_key_p"></p>
+<p><button id="again" class="btn" type="button" data-t="cloud_again"></button></p>
+<p class="note left" data-t="cloud_more"></p>
+
+<footer>
+  <p><a href="https://github.com/emkay-voice/emkay-home" data-t="f_source"></a> ·
+     <a href="../../">emkay.ai</a> ·
+     <a href="https://openvoiceos.org">OpenVoiceOS</a> ·
+     <a href="https://github.com/JarbasHiveMind/HiveMind-core">HiveMind</a></p>
+  <p data-t="f_note"></p>
+</footer>
+</main>
+
+<script src="../texts.js"></script>
+<script src="../site.js"></script>
+<script>
+const $ = (id) => document.getElementById(id);
+const START = "https://raw.githubusercontent.com/emkay-voice/emkay-home/main/cloud/start.sh";
+// The key stays in this browser, so the page can be closed while the house is
+// built. Without storage it lasts as long as the page is open.
+let memory = {};
+const kept = (k, v) => {
+  if (v !== undefined) { memory[k] = v; try { localStorage.setItem(k, v); } catch {} }
+  try { return localStorage.getItem(k) ?? memory[k] ?? ""; } catch { return memory[k] ?? ""; }
+};
+const hex = (bytes) => [...new Uint8Array(bytes)].map((b) => b.toString(16).padStart(2, "0")).join("");
+const newKey = () => hex(crypto.getRandomValues(new Uint8Array(24)));
+let key = kept("emkay-house-key") || kept("emkay-house-key", newKey());
+let recipe = "";
+
+async function write() {
+  const print = hex(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(key)));
+  recipe = `#cloud-config\nruncmd:\n  - curl -fsSL --retry 5 ${START} | bash -s -- --key-sha256 ${print}\n`;
+  $("recipe").textContent = recipe;
+}
+$("copy-recipe").onclick = async () => {
+  try {
+    await navigator.clipboard.writeText(recipe);
+    $("copy-recipe").textContent = t("copied");
+    setTimeout(() => { $("copy-recipe").textContent = t("copy"); }, 1800);
+  } catch {
+    getSelection().selectAllChildren($("recipe"));      // no clipboard here: chosen, to copy by hand
+  }
+};
+
+// Four numbers, or a name – nothing that could be another address than it looks like
+const address = () => $("address").value.trim().toLowerCase().replace(/^https?:\/\//, "").replace(/\/.*$/, "");
+const fits = (a) => (/^[\d.]+$/.test(a) ? /^(\d{1,3}\.){3}\d{1,3}$/.test(a) && a.split(".").every((n) => n < 256) : /^([a-z0-9-]+\.)+[a-z][a-z0-9-]*$/.test(a));
+
+let how = "", timer, since;
+function say(what) { how = what; $("how").textContent = what ? t(what) : ""; }
+function part(n) { $("site").setAttribute("class", `s${n}`); }
+
+async function look(a) {
+  // the house answers here once it has its certificate; the first parts are drawn by the clock only
+  try {
+    await fetch(`https://${a}/ping`, { mode: "no-cors", cache: "no-store", signal: AbortSignal.timeout(8000) });
+    part(4); say("cloud_ready");
+    $("in").href = `https://${a}/#k=${key}`;
+    $("in").hidden = false;
+    return;
+  } catch {}
+  const minutes = (Date.now() - since) / 60000;
+  part(minutes < 1.5 ? 1 : minutes < 4 ? 2 : 3);
+  say(minutes < 20 ? "cloud_wait" : "cloud_slow");
+  timer = setTimeout(look, 6000, a);
+}
+$("find").onsubmit = (e) => {
+  e.preventDefault();
+  clearTimeout(timer);
+  const a = address();
+  $("built").hidden = false; $("in").hidden = true;
+  if (!fits(a)) { part(0); say("cloud_bad"); return; }
+  if (kept("emkay-house-at") !== a || !+kept("emkay-house-since")) { kept("emkay-house-at", a); kept("emkay-house-since", String(Date.now())); }
+  since = +kept("emkay-house-since");
+  part(1); say("cloud_wait");
+  look(a);
+};
+$("again").onclick = () => {
+  if (!confirm(t("cloud_again_q"))) return;
+  clearTimeout(timer);
+  key = kept("emkay-house-key", newKey());
+  kept("emkay-house-at", ""); kept("emkay-house-since", "");
+  $("address").value = ""; $("built").hidden = true;
+  write();
+};
+onLang.push(() => { say(how); $("copy-recipe").textContent = t("copy"); });
+$("copy-recipe").textContent = t("copy");
+$("address").value = kept("emkay-house-at");
+write();
+</script>
+</body>
+</html>
