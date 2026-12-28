@@ -90,6 +90,7 @@
   "ovos-utterance-corrections-plugin",
   "ovos-utterance-normalizer",
   "ovos-utterance-plugin-cancel",
+  "ovos-video-plugin-browser",
   "ovos-xray",
   "pyodide-http"
  ]
