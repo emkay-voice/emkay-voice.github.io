@@ -31,6 +31,7 @@
   "ovos-number-parser",
   "ovos-ocp-pipeline-plugin",
   "ovos-padatious",
+  "ovos-people-plugin",
   "ovos-phal-plugin-browser",
   "ovos-phal-plugin-calendar",
   "ovos-phal-plugin-midi",

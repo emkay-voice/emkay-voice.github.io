@@ -57,6 +57,7 @@
   "ovos-ocp-tts-plugin",
   "ovos-padatious",
   "ovos-peer-persona-plugin",
+  "ovos-people-plugin",
   "ovos-phal-plugin-browser",
   "ovos-phal-plugin-calendar",
   "ovos-phal-plugin-esphome",
