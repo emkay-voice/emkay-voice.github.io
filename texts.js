@@ -8,6 +8,11 @@ const TEXTS = {};
 TEXTS.en = {
   _name: "English",
 
+  // Added Dec 2026: the magazine, and that it is all an alpha
+  loud_p: "The magazine about Emkay: what is new, how it works, and the thoughts behind it. With pictures, and in all of Emkay's languages.",
+  loud_btn: "Read Emkay Out Loud",
+  alpha: "<b>Emkay and everything around it is an early alpha.</b> Most of it works, something new arrives all the time, and now and then something breaks or a setting has to be chosen again after an update. <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Tell us when it does</a> – that is how it gets better.",
+
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "The manual",
   start_jump: "How to start ↓",
@@ -235,6 +240,11 @@ TEXTS.en = {
 
 TEXTS.da = {
   _name: "Dansk",
+
+  // Added Dec 2026: the magazine, and that it is all an alpha
+  loud_p: "Magasinet om Emkay: hvad der er nyt, hvordan det virker, og tankerne bag. Med billeder og på alle Emkays sprog.",
+  loud_btn: "Læs Emkay Out Loud",
+  alpha: "<b>Emkay og alt omkring den er en tidlig alfa.</b> Det meste virker, der kommer hele tiden nyt, og en gang imellem går noget i stykker, eller en indstilling skal vælges igen efter en opdatering. <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Sig til, når det sker</a> – det er sådan, den bliver bedre.",
 
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "Manualen",
@@ -464,6 +474,11 @@ TEXTS.da = {
 TEXTS.de = {
   _name: "Deutsch",
 
+  // Added Dec 2026: the magazine, and that it is all an alpha
+  loud_p: "Das Magazin über Emkay: was neu ist, wie es funktioniert und die Gedanken dahinter. Mit Bildern und in allen Sprachen von Emkay.",
+  loud_btn: "Emkay Out Loud lesen",
+  alpha: "<b>Emkay und alles drumherum ist eine frühe Alpha.</b> Das meiste funktioniert, ständig kommt Neues dazu, und ab und zu geht etwas kaputt oder eine Einstellung muss nach einem Update neu gewählt werden. <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Sag uns Bescheid</a> – so wird es besser.",
+
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "Das Handbuch",
   start_jump: "So fängst du an ↓",
@@ -683,6 +698,11 @@ TEXTS.de = {
 
 TEXTS.nl = {
   _name: "Nederlands",
+
+  // Added Dec 2026: the magazine, and that it is all an alpha
+  loud_p: "Het magazine over Emkay: wat er nieuw is, hoe het werkt en de gedachten erachter. Met foto's en in alle talen van Emkay.",
+  loud_btn: "Lees Emkay Out Loud",
+  alpha: "<b>Emkay en alles eromheen is een vroege alfa.</b> Het meeste werkt, er komt steeds iets nieuws bij, en af en toe gaat er iets stuk of moet je na een update een instelling opnieuw kiezen. <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Laat het ons weten</a> – zo wordt het beter.",
 
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "De handleiding",
@@ -904,6 +924,11 @@ TEXTS.nl = {
 TEXTS.fr = {
   _name: "Français",
 
+  // Added Dec 2026: the magazine, and that it is all an alpha
+  loud_p: "Le magazine sur Emkay : les nouveautés, comment ça marche et les idées derrière. Avec des images, et dans toutes les langues d'Emkay.",
+  loud_btn: "Lire Emkay Out Loud",
+  alpha: "<b>Emkay et tout ce qui l'entoure est une alpha précoce.</b> L'essentiel fonctionne, il y a sans cesse du nouveau, et de temps en temps quelque chose casse ou un réglage est à refaire après une mise à jour. <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Dites-le-nous</a> : c'est ainsi que ça s'améliore.",
+
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "Le manuel",
   start_jump: "Comment commencer ↓",
@@ -1123,6 +1148,11 @@ TEXTS.fr = {
 
 TEXTS.es = {
   _name: "Español",
+
+  // Added Dec 2026: the magazine, and that it is all an alpha
+  loud_p: "La revista sobre Emkay: qué hay de nuevo, cómo funciona y las ideas que hay detrás. Con imágenes y en todos los idiomas de Emkay.",
+  loud_btn: "Leer Emkay Out Loud",
+  alpha: "<b>Emkay y todo lo que lo rodea es una alfa temprana.</b> La mayor parte funciona, siempre llega algo nuevo, y de vez en cuando algo se rompe o hay que volver a elegir un ajuste tras una actualización. <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Cuéntanoslo cuando pase</a>: así va mejorando.",
 
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "El manual",
@@ -1344,6 +1374,11 @@ TEXTS.es = {
 TEXTS.it = {
   _name: "Italiano",
 
+  // Added Dec 2026: the magazine, and that it is all an alpha
+  loud_p: "La rivista su Emkay: le novità, come funziona e le idee che ci stanno dietro. Con immagini e in tutte le lingue di Emkay.",
+  loud_btn: "Leggi Emkay Out Loud",
+  alpha: "<b>Emkay e tutto ciò che gli sta intorno è una alpha iniziale.</b> Quasi tutto funziona, arriva sempre qualcosa di nuovo, e ogni tanto qualcosa si rompe o un'impostazione va scelta di nuovo dopo un aggiornamento. <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Faccelo sapere</a>: è così che migliora.",
+
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "Il manuale",
   start_jump: "Come iniziare ↓",
@@ -1563,6 +1598,11 @@ TEXTS.it = {
 
 TEXTS["pt-BR"] = {
   _name: "Português (Brasil)",
+
+  // Added Dec 2026: the magazine, and that it is all an alpha
+  loud_p: "A revista sobre o Emkay: o que há de novo, como funciona e as ideias por trás. Com imagens e em todos os idiomas do Emkay.",
+  loud_btn: "Ler o Emkay Out Loud",
+  alpha: "<b>O Emkay e tudo em volta dele é uma alfa inicial.</b> A maior parte funciona, sempre chega algo novo, e de vez em quando algo quebra ou é preciso escolher de novo uma configuração depois de uma atualização. <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Conte para a gente</a> – é assim que ele melhora.",
 
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "O manual",
@@ -1784,6 +1824,11 @@ TEXTS["pt-BR"] = {
 TEXTS["pt-PT"] = {
   _name: "Português (Portugal)",
 
+  // Added Dec 2026: the magazine, and that it is all an alpha
+  loud_p: "A revista sobre o Emkay: o que há de novo, como funciona e as ideias por trás. Com imagens e em todas as línguas do Emkay.",
+  loud_btn: "Ler o Emkay Out Loud",
+  alpha: "<b>O Emkay e tudo à sua volta é uma alfa inicial.</b> A maior parte funciona, está sempre a chegar algo novo, e de vez em quando algo avaria ou é preciso voltar a escolher uma definição depois de uma atualização. <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Diga-nos quando acontecer</a> – é assim que melhora.",
+
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "O manual",
   start_jump: "Como começar ↓",
@@ -2003,6 +2048,11 @@ TEXTS["pt-PT"] = {
 
 TEXTS.ca = {
   _name: "Català",
+
+  // Added Dec 2026: the magazine, and that it is all an alpha
+  loud_p: "La revista sobre Emkay: què hi ha de nou, com funciona i les idees que hi ha al darrere. Amb imatges i en totes les llengües d'Emkay.",
+  loud_btn: "Llegeix Emkay Out Loud",
+  alpha: "<b>Emkay i tot el que l'envolta és una alfa inicial.</b> La major part funciona, sempre arriba alguna cosa nova, i de tant en tant alguna cosa s'espatlla o cal tornar a triar un ajust després d'una actualització. <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Digues-nos-ho quan passi</a>: així va millorant.",
 
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "El manual",
@@ -2224,6 +2274,11 @@ TEXTS.ca = {
 TEXTS.gl = {
   _name: "Galego",
 
+  // Added Dec 2026: the magazine, and that it is all an alpha
+  loud_p: "A revista sobre Emkay: que hai de novo, como funciona e as ideas que hai detrás. Con imaxes e en todas as linguas de Emkay.",
+  loud_btn: "Ler Emkay Out Loud",
+  alpha: "<b>Emkay e todo o que o rodea é unha alfa temperá.</b> A maior parte funciona, sempre chega algo novo, e de cando en vez algo rompe ou hai que volver escoller un axuste despois dunha actualización. <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Cóntanolo cando pase</a>: así vai mellorando.",
+
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "O manual",
   start_jump: "Como comezar ↓",
@@ -2444,6 +2499,11 @@ TEXTS.gl = {
 TEXTS.eu = {
   _name: "Euskara",
 
+  // Added Dec 2026: the magazine, and that it is all an alpha
+  loud_p: "Emkayri buruzko aldizkaria: zer berri dagoen, nola dabilen eta atzean dauden ideiak. Irudiekin eta Emkayren hizkuntza guztietan.",
+  loud_btn: "Irakurri Emkay Out Loud",
+  alpha: "<b>Emkay eta haren inguruko guztia alfa goiztiarra da.</b> Gehiena badabil, etengabe iristen da zerbait berria, eta noizean behin zerbait hondatzen da, edo ezarpen bat berriro aukeratu behar da eguneratze baten ondoren. <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Esan iezaguzu gertatzen denean</a>: horrela hobetzen da.",
+
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "Eskuliburua",
   start_jump: "Nola hasi ↓",
@@ -2663,6 +2723,11 @@ TEXTS.eu = {
 
 TEXTS.sv = {
   _name: "Svenska",
+
+  // Added Dec 2026: the magazine, and that it is all an alpha
+  loud_p: "Magasinet om Emkay: vad som är nytt, hur det fungerar och tankarna bakom. Med bilder och på alla Emkays språk.",
+  loud_btn: "Läs Emkay Out Loud",
+  alpha: "<b>Emkay och allt runt omkring är en tidig alfa.</b> Det mesta fungerar, det kommer hela tiden nytt, och då och då går något sönder eller så måste en inställning väljas om efter en uppdatering. <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Säg till när det händer</a> – det är så den blir bättre.",
 
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "Manualen",
@@ -2889,6 +2954,11 @@ TEXTS.sv = {
 
 TEXTS.nb = {
   _name: "Norsk bokmål",
+
+  // Added Dec 2026: the magazine, and that it is all an alpha
+  loud_p: "Magasinet om Emkay: hva som er nytt, hvordan det virker, og tankene bak. Med bilder og på alle Emkays språk.",
+  loud_btn: "Les Emkay Out Loud",
+  alpha: "<b>Emkay og alt rundt den er en tidlig alfa.</b> Det meste virker, det kommer stadig noe nytt, og av og til går noe i stykker, eller en innstilling må velges på nytt etter en oppdatering. <a href=\"https://github.com/orgs/emkay-voice/discussions/categories/emkay-help\">Si fra når det skjer</a> – det er slik den blir bedre.",
 
   // Added Dec 2026: the manual at the top, the store as its own section, the technical manual
   man_hero: "Manualen",
