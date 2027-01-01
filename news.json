@@ -55,6 +55,44 @@
  ],
  "items": [
   {
+   "id": 488,
+   "group": "announcements",
+   "title": "Emkay Out Loud, issue 1: Give the old phone in the drawer a new life",
+   "url": "https://github.com/orgs/emkay-voice/discussions/488",
+   "created": "2027-01-01T10:29:40Z",
+   "speak": {
+    "en": "There is a new issue of my magazine, Emkay Out Loud, at emkay dot AI slash news. This is what is in it: Give the old phone in the drawer a new life. Learn how it works, not just the answer. Your house, one tap away. What’s worth staying up for tonight? Just ask. How loud are we, really? That one brick you can’t find. Build a home for Emkay out of bricks.",
+    "ca": "Ja ha sortit un número nou de la meva revista, Emkay Out Loud. El tens a emkay punt AI barra news, i hi trobaràs això: Dona una nova vida al mòbil vell del calaix. No et quedis només amb la resposta: aprèn com es fa. Tota la casa amb un sol toc. Aquesta nit fan res de bo per quedar-se despert? Pregunta-ho. Quant soroll fem, de debò? Aquella peça que no hi ha manera de trobar. Fes-li una casa de peces a l’Emkay.",
+    "da": "Der er kommet et nyt nummer af mit magasin, Emkay Out Loud, på emkay punktum AI skråstreg news. Det kan du læse om: Giv den gamle telefon i skuffen nyt liv. Få forklaringen med, ikke kun svaret. Hele huset med et enkelt tryk. Er der noget i aften, der er værd at blive oppe for? Bare spørg. Hvor meget larmer vi egentlig? Den ene klods, du ikke kan finde. Byg et hjem til Emkay af klodser.",
+    "de": "Die neue Ausgabe meines Magazins Emkay Out Loud ist da. Du findest sie auf emkay Punkt AI Schrägstrich news. Das steht drin: Ein neues Leben für das alte Handy in der Schublade. Verstehen, wie es geht, statt nur die Lösung zu hören. Dein Zuhause auf Knopfdruck. Wofür lohnt es sich heute, länger aufzubleiben? Frag einfach. Wie laut sind wir eigentlich? Der eine Stein, der einfach nicht auftaucht. Bau Emkay ein Zuhause aus Steinen.",
+    "es": "Ya ha salido un nuevo número de mi revista, Emkay Out Loud. Lo tienes en emkay punto AI barra news, y esto es lo que trae: Dale una segunda vida al móvil viejo del cajón. Aprende cómo se hace, no solo el resultado. Tu casa, a un toque. ¿Qué ponen esta noche como para quedarse despierto? Solo tienes que preguntar. ¿Cuánto ruido hacemos de verdad? Esa pieza que no aparece por ningún lado. Constrúyele a Emkay una casa de piezas.",
+    "eu": "Nire aldizkariak, Emkay Out Loud-ek, ale berria du emkay puntu AI barra news helbidean. Hau dakar: Eman bizitza berri bat tiraderako telefono zaharrari. Ikasi nola egiten den, ez erantzuna bakarrik. Zure etxea, ukitu bakar batean. Zerk merezi du gaur berandu oheratzea? Galdetu, besterik gabe. Zenbat zarata ateratzen dugu, benetan? Inon agertzen ez den pieza hori. Eraiki etxe bat Emkayri, piezaz pieza.",
+    "fr": "Un nouveau numéro de mon magazine, Emkay Out Loud, est sorti sur emkay point AI slash news. Voici ce que tu y trouveras : Offre une nouvelle vie au vieux téléphone du tiroir. Ne te contente pas de la réponse, comprends comment ça marche. Ta maison au bout des doigts. Qu’est-ce qui mérite qu’on veille ce soir ? Tu n’as qu’à demander. On fait tant de bruit que ça ? La brique qui reste introuvable. Construis une maison en briques pour Emkay.",
+    "gl": "Xa hai un número novo da miña revista, Emkay Out Loud, en emkay punto AI barra news. Isto é o que trae: Dálle unha nova vida ao móbil vello do caixón. Aprende como se fai e non quedes só co resultado. A túa casa, a un toque. Botan algo esta noite polo que pague a pena trasnoitar? Ti pregunta. Canto ruído facemos de verdade? Esa peza que non aparece. Constrúelle a Emkay unha casa de pezas.",
+    "it": "È uscito un nuovo numero della mia rivista, Emkay Out Loud. Lo trovi su emkay punto AI barra news. Ecco cosa c'è dentro: Una nuova vita per il vecchio telefono nel cassetto. Impara come si fa, non solo quanto fa. La tua casa a portata di dito. Per cosa vale la pena fare tardi stasera? Basta chiedere. Ma quanto rumore facciamo, davvero? Quel mattoncino che proprio non si trova. Costruisci una casa di mattoncini per Emkay.",
+    "nb": "Det har kommet et nytt nummer av magasinet mitt, Emkay Out Loud, på emkay punktum AI skråstrek news. Dette kan du lese om: Gi den gamle mobilen i skuffen nytt liv. Forstå hvordan det fungerer, ikke bare hva svaret er. Styr huset med ett trykk. Er det noe å sitte oppe for i kveld? Bare spør. Hvor mye bråker vi egentlig? Den ene klossen du ikke finner. Bygg et hjem til Emkay av klosser.",
+    "nl": "Er is een nieuw nummer van mijn tijdschrift, Emkay Out Loud, op emkay punt AI slash news. Dit staat erin: Geef die oude telefoon uit de la een nieuw leven. Leer hoe het werkt, niet alleen wat het antwoord is. Je huis met één tik bij de hand. Waar blijf je vanavond voor op? Vraag het gewoon. Hoe luid zijn we nou eigenlijk? Dat ene steentje dat je maar niet kunt vinden. Bouw van steentjes een huis voor Emkay.",
+    "pt-BR": "Saiu uma edição nova da minha revista, a Emkay Out Loud, em emkay ponto AI barra news. Olha só o que tem nela: Dê vida nova ao celular esquecido na gaveta. Entenda como se faz, em vez de só receber a resposta. Sua casa a um toque de distância. O que tem na TV hoje à noite que vale a pena dormir mais tarde para ver? É só perguntar. Afinal, quanto barulho a gente faz? Aquela pecinha que você não acha de jeito nenhum. Monte uma casinha de peças para o Emkay.",
+    "pt-PT": "Já saiu um novo número da minha revista, a Emkay Out Loud, em emkay ponto AI barra news. Desta vez, traz isto: Dá uma nova vida ao telemóvel esquecido na gaveta. Aprende como se faz, não só o resultado. A tua casa à distância de um toque. O que é que dá hoje que mereça deitares-te mais tarde? É só perguntares. Afinal, quanto barulho fazemos? Aquela peça que nunca aparece. Constrói uma casa de peças para o Emkay.",
+    "sv": "Nu finns ett nytt nummer av min tidning, Emkay Out Loud, på emkay punkt AI snedstreck news. Det här kan du läsa om: Ge den gamla mobilen i lådan ett nytt liv. Lär dig hur det funkar, inte bara vad svaret blir. Hela huset, ett tryck bort. Något att hålla sig vaken för i kväll? Det är bara att fråga. Hur mycket låter vi egentligen? Den där klossen som aldrig går att hitta. Bygg ett hem åt Emkay av klossar."
+   },
+   "titles": {
+    "ca": "Emkay Out Loud: Dona una nova vida al mòbil vell del calaix",
+    "da": "Emkay Out Loud: Giv den gamle telefon i skuffen nyt liv",
+    "de": "Emkay Out Loud: Ein neues Leben für das alte Handy in der Schublade",
+    "es": "Emkay Out Loud: Dale una segunda vida al móvil viejo del cajón",
+    "eu": "Emkay Out Loud: Eman bizitza berri bat tiraderako telefono zaharrari",
+    "fr": "Emkay Out Loud: Offre une nouvelle vie au vieux téléphone du tiroir",
+    "gl": "Emkay Out Loud: Dálle unha nova vida ao móbil vello do caixón",
+    "it": "Emkay Out Loud: Una nuova vita per il vecchio telefono nel cassetto",
+    "nb": "Emkay Out Loud: Gi den gamle mobilen i skuffen nytt liv",
+    "nl": "Emkay Out Loud: Geef die oude telefoon uit de la een nieuw leven",
+    "pt-BR": "Emkay Out Loud: Dê vida nova ao celular esquecido na gaveta",
+    "pt-PT": "Emkay Out Loud: Dá uma nova vida ao telemóvel esquecido na gaveta",
+    "sv": "Emkay Out Loud: Ge den gamla mobilen i lådan ett nytt liv"
+   }
+  },
+  {
    "id": 462,
    "group": "store-skills",
    "title": "TV and Radio: ask what's on, and then watch or hear it",
